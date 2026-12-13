@@ -2,6 +2,16 @@
 
 All notable changes to this integration are documented here.
 
+## v1.3.2
+
+No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.
+
+### Added
+- **A website with the documentation and a live demo of the card.** At [somansch.github.io/tomtom](https://somansch.github.io/tomtom/) you can try the card and its visual editor in the browser, on the roads of a made-up town, before installing anything. The documentation moved there too, in all 30 languages of the integration.
+
+### Changed
+- **The README is short now.** It keeps the overview, the quick start and the installation, and links to the website for everything else. A new badge in the header leads there.
+
 ## v1.3.1
 
 ### Fixed
@@ -116,4 +126,4 @@ All notable changes to this integration are documented here.
 
 ## v1.0.0
 
-Initial release: TomTom traffic reports for an area, a device tracker or a live route as `geo_location` entities, the travel time of a route, and a dashboard card of its own. Everything it does is described in the [README](README.md).
+Initial release: TomTom traffic reports for an area, a device tracker or a live route as `geo_location` entities, the travel time of a route, and a dashboard card of its own. Everything it does is described in the [documentation](https://somansch.github.io/tomtom/docs/).
