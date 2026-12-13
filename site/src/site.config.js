@@ -18,7 +18,7 @@ export const SITE = {
 // without pages is not shown. Each entry is a file of that name in
 // src/content/docs/<language>/; "overview" is the documentation's first page.
 export const SIDEBAR = [
-  { group: "start", pages: ["overview", "api-key", "installation", "setup"] },
+  { group: "start", pages: ["overview", "api-key", "installation", "setup", "moving"] },
   { group: "features", pages: ["area", "route", "kinds", "data-sources", "coverage", "quota"] },
   { group: "entities", pages: ["entities"] },
   { group: "automations", pages: ["blueprint", "automations"] },
