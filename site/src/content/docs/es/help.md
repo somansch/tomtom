@@ -5,7 +5,7 @@ description: "Dónde notificar un problema, cómo contribuir y el aviso legal."
 
 ## Ayuda y contribuciones
 
-Si encuentras un problema, no dudes en abrir una [incidencia en GitHub](https://github.com/somansch/tomtom/issues) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda es muy bienvenida! Si quieres añadir una función nueva, abre primero una pull request para que podamos hablar de los detalles.
+Si encuentras un problema, no dudes en abrir una [incidencia en GitHub](https://github.com/somansch/tomtom/issues) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda es muy bienvenida! Si quieres añadir una función nueva, abre primero una incidencia para que podamos hablar de los detalles.
 
 ## Aviso legal
 

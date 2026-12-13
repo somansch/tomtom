@@ -5,7 +5,7 @@ description: "Waar je een probleem meldt, hoe je bijdraagt, en de disclaimer."
 
 ## Hulp en bijdragen
 
-Vind je een probleem, open dan gerust een [issue](https://github.com/somansch/tomtom/issues) en ik doe mijn best om te helpen. Heb je iets bij te dragen, dan wordt je hulp zeer gewaardeerd! Wil je een nieuwe functie toevoegen, open dan eerst een pull request, zodat we de details kunnen bespreken.
+Vind je een probleem, open dan gerust een [issue](https://github.com/somansch/tomtom/issues) en ik doe mijn best om te helpen. Heb je iets bij te dragen, dan wordt je hulp zeer gewaardeerd! Wil je een nieuwe functie toevoegen, open dan eerst een issue, zodat we de details kunnen bespreken.
 
 ## Disclaimer
 

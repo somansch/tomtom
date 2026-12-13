@@ -5,7 +5,7 @@ description: "Kus probleemist teatada, kuidas kaasa aidata ja vastutusest loobum
 
 ## Abi ja kaasaaitamine
 
-Kui leiad probleemi, ava julgelt [issue](https://github.com/somansch/tomtom/issues) ja ma teen oma parima, et aidata. Kui sul on midagi lisada, on sinu abi väga teretulnud! Kui soovid lisada uue funktsiooni, ava palun enne pull request, et saaksime üksikasju arutada.
+Kui leiad probleemi, ava julgelt [issue](https://github.com/somansch/tomtom/issues) ja ma teen oma parima, et aidata. Kui sul on midagi lisada, on sinu abi väga teretulnud! Kui soovid lisada uue funktsiooni, ava palun enne issue, et saaksime üksikasju arutada.
 
 ## Vastutusest loobumine
 

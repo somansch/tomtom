@@ -5,7 +5,7 @@ description: "Wo du ein Problem meldest, wie du beitragen kannst, und der Haftun
 
 ## Hilfe und Mitarbeit
 
-Wenn du ein Problem findest, eröffne gern ein [Issue](https://github.com/somansch/tomtom/issues), und ich tue mein Bestes, um zu helfen. Wenn du etwas beitragen möchtest, ist deine Hilfe sehr willkommen! Wenn du eine neue Funktion hinzufügen möchtest, eröffne bitte zuerst einen Pull Request, damit wir die Details besprechen können.
+Wenn du ein Problem findest, eröffne gern ein [Issue](https://github.com/somansch/tomtom/issues), und ich tue mein Bestes, um zu helfen. Wenn du etwas beitragen möchtest, ist deine Hilfe sehr willkommen! Wenn du eine neue Funktion hinzufügen möchtest, eröffne bitte zuerst ein Issue, damit wir die Details besprechen können.
 
 ## Haftungsausschluss
 

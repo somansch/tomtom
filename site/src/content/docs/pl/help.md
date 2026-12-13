@@ -5,7 +5,7 @@ description: "Gdzie zgłosić problem, jak wnieść swój wkład i zastrzeżenie
 
 ## Pomoc i współpraca
 
-Jeśli znajdziesz problem, śmiało otwórz [zgłoszenie](https://github.com/somansch/tomtom/issues), a zrobię, co w mojej mocy, aby pomóc. Jeśli chcesz coś wnieść, twoja pomoc jest bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw pull request, abyśmy mogli omówić szczegóły.
+Jeśli znajdziesz problem, śmiało otwórz [zgłoszenie](https://github.com/somansch/tomtom/issues), a zrobię, co w mojej mocy, aby pomóc. Jeśli chcesz coś wnieść, twoja pomoc jest bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw zgłoszenie, abyśmy mogli omówić szczegóły.
 
 ## Zastrzeżenie
 

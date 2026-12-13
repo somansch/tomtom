@@ -5,7 +5,7 @@ description: "Kur pranešti apie problemą, kaip prisidėti ir atsakomybės apri
 
 ## Pagalba ir prisidėjimas
 
-Jei radote problemą, drąsiai sukurkite [problemos įrašą](https://github.com/somansch/tomtom/issues), ir aš pasistengsiu padėti. Jei turite kuo prisidėti, jūsų pagalba labai vertinama! Jei norite pridėti naują funkciją, pirmiausia atverkite pull request, kad galėtume aptarti detales.
+Jei radote problemą, drąsiai sukurkite [problemos įrašą](https://github.com/somansch/tomtom/issues), ir aš pasistengsiu padėti. Jei turite kuo prisidėti, jūsų pagalba labai vertinama! Jei norite pridėti naują funkciją, pirmiausia sukurkite problemos įrašą, kad galėtume aptarti detales.
 
 ## Atsakomybės apribojimas
 

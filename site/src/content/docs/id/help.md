@@ -5,7 +5,7 @@ description: "Di mana melaporkan masalah, cara berkontribusi, dan penafian."
 
 ## Bantuan dan kontribusi
 
-Jika Anda menemukan masalah, silakan buka [issue](https://github.com/somansch/tomtom/issues) dan saya akan berusaha sebaik mungkin membantu. Jika Anda punya sesuatu untuk disumbangkan, bantuan Anda sangat dihargai! Jika Anda ingin menambahkan fitur baru, silakan buka pull request lebih dulu agar kita bisa membahas detailnya.
+Jika Anda menemukan masalah, silakan buka [issue](https://github.com/somansch/tomtom/issues) dan saya akan berusaha sebaik mungkin membantu. Jika Anda punya sesuatu untuk disumbangkan, bantuan Anda sangat dihargai! Jika Anda ingin menambahkan fitur baru, silakan buka issue lebih dulu agar kita bisa membahas detailnya.
 
 ## Penafian
 

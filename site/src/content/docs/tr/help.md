@@ -5,7 +5,7 @@ description: "Bir sorunun nerede bildirileceği, nasıl katkıda bulunulacağı 
 
 ## Yardım ve katkı
 
-Bir sorun bulursanız bir [issue](https://github.com/somansch/tomtom/issues) açmaktan çekinmeyin; yardımcı olmak için elimden geleni yaparım. Katkıda bulunacak bir şeyiniz varsa yardımınız çok değerlidir! Yeni bir özellik eklemek istiyorsanız, ayrıntıları konuşabilmemiz için lütfen önce bir pull request açın.
+Bir sorun bulursanız bir [issue](https://github.com/somansch/tomtom/issues) açmaktan çekinmeyin; yardımcı olmak için elimden geleni yaparım. Katkıda bulunacak bir şeyiniz varsa yardımınız çok değerlidir! Yeni bir özellik eklemek istiyorsanız, ayrıntıları konuşabilmemiz için lütfen önce bir issue açın.
 
 ## Sorumluluk reddi
 

@@ -5,7 +5,7 @@ description: "Unde raportezi o problemă, cum poți contribui și declinarea res
 
 ## Ajutor și contribuții
 
-Dacă găsești o problemă, deschide fără ezitare un [issue](https://github.com/somansch/tomtom/issues) și voi face tot posibilul să ajut. Dacă ai ceva de adăugat, ajutorul tău este foarte apreciat! Dacă vrei să adaugi o funcție nouă, te rog să deschizi mai întâi un pull request, ca să putem discuta detaliile.
+Dacă găsești o problemă, deschide fără ezitare un [issue](https://github.com/somansch/tomtom/issues) și voi face tot posibilul să ajut. Dacă ai ceva de adăugat, ajutorul tău este foarte apreciat! Dacă vrei să adaugi o funcție nouă, te rog să deschizi mai întâi un issue, ca să putem discuta detaliile.
 
 ## Declinarea responsabilității
 

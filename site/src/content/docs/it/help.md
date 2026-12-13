@@ -5,7 +5,7 @@ description: "Dove segnalare un problema, come contribuire e l'esclusione di res
 
 ## Aiuto e contributi
 
-Se trovi un problema, apri pure una [issue](https://github.com/somansch/tomtom/issues) e farò del mio meglio per aiutarti. Se hai qualcosa con cui contribuire, il tuo aiuto è molto apprezzato! Se vuoi aggiungere una nuova funzione, apri prima una pull request così possiamo discuterne i dettagli.
+Se trovi un problema, apri pure una [issue](https://github.com/somansch/tomtom/issues) e farò del mio meglio per aiutarti. Se hai qualcosa con cui contribuire, il tuo aiuto è molto apprezzato! Se vuoi aggiungere una nuova funzione, apri prima una issue così possiamo discuterne i dettagli.
 
 ## Esclusione di responsabilità
 

@@ -5,7 +5,7 @@ description: "Hol jelenthetsz be egy hibát, hogyan járulhatsz hozzá, és a fe
 
 ## Segítség és közreműködés
 
-Ha hibát találsz, nyugodtan nyiss egy [hibajegyet](https://github.com/somansch/tomtom/issues), és igyekszem segíteni. Ha van mivel hozzájárulnod, a segítségedet nagyon megköszönöm! Ha új funkciót szeretnél hozzáadni, kérlek, előbb nyiss egy pull requestet, hogy megbeszélhessük a részleteket.
+Ha hibát találsz, nyugodtan nyiss egy [hibajegyet](https://github.com/somansch/tomtom/issues), és igyekszem segíteni. Ha van mivel hozzájárulnod, a segítségedet nagyon megköszönöm! Ha új funkciót szeretnél hozzáadni, kérlek, előbb nyiss egy hibajegyet, hogy megbeszélhessük a részleteket.
 
 ## Felelősségkizárás
 

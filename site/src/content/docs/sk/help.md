@@ -5,7 +5,7 @@ description: "Kde nahlásiť problém, ako prispieť a vylúčenie zodpovednosti
 
 ## Pomoc a prispievanie
 
-Ak nájdete problém, pokojne otvorte [issue](https://github.com/somansch/tomtom/issues) a urobím, čo bude v mojich silách, aby som pomohol. Ak máte čím prispieť, vaša pomoc je veľmi vítaná! Ak chcete pridať novú funkciu, najprv otvorte pull request, aby sme mohli prebrať podrobnosti.
+Ak nájdete problém, pokojne otvorte [issue](https://github.com/somansch/tomtom/issues) a urobím, čo bude v mojich silách, aby som pomohol. Ak máte čím prispieť, vaša pomoc je veľmi vítaná! Ak chcete pridať novú funkciu, najprv otvorte issue, aby sme mohli prebrať podrobnosti.
 
 ## Vylúčenie zodpovednosti
 

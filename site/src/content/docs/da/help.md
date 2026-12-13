@@ -5,7 +5,7 @@ description: "Hvor du melder et problem, hvordan du bidrager, og ansvarsfraskriv
 
 ## Hjælp og bidrag
 
-Hvis du finder et problem, er du velkommen til at oprette et [issue](https://github.com/somansch/tomtom/issues), så gør jeg mit bedste for at hjælpe. Hvis du har noget at bidrage med, sætter jeg stor pris på din hjælp! Hvis du vil tilføje en ny funktion, så åbn først en pull request, så vi kan drøfte detaljerne.
+Hvis du finder et problem, er du velkommen til at oprette et [issue](https://github.com/somansch/tomtom/issues), så gør jeg mit bedste for at hjælpe. Hvis du har noget at bidrage med, sætter jeg stor pris på din hjælp! Hvis du vil tilføje en ny funktion, så åbn først et issue, så vi kan drøfte detaljerne.
 
 ## Ansvarsfraskrivelse
 

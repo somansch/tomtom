@@ -5,7 +5,7 @@ description: "Mihin ilmoittaa ongelmasta, miten osallistua, ja vastuuvapauslause
 
 ## Apu ja osallistuminen
 
-Jos löydät ongelman, avaa vapaasti [issue](https://github.com/somansch/tomtom/issues), niin teen parhaani auttaakseni. Jos sinulla on jotain annettavaa, apuasi arvostetaan suuresti! Jos haluat lisätä uuden ominaisuuden, avaa ensin pull request, jotta voimme keskustella yksityiskohdista.
+Jos löydät ongelman, avaa vapaasti [issue](https://github.com/somansch/tomtom/issues), niin teen parhaani auttaakseni. Jos sinulla on jotain annettavaa, apuasi arvostetaan suuresti! Jos haluat lisätä uuden ominaisuuden, avaa ensin issue, jotta voimme keskustella yksityiskohdista.
 
 ## Vastuuvapauslauseke
 

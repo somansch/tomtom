@@ -5,7 +5,7 @@ description: "On informar d'un problema, com contribuir i l'avís legal."
 
 ## Ajuda i contribucions
 
-Si trobes un problema, obre una [incidència](https://github.com/somansch/tomtom/issues) a GitHub i faré tot el possible per ajudar-te. Si tens alguna cosa per aportar, la teva ajuda és molt benvinguda! Si vols afegir una funció nova, obre primer una pull request perquè en puguem parlar els detalls.
+Si trobes un problema, obre una [incidència](https://github.com/somansch/tomtom/issues) a GitHub i faré tot el possible per ajudar-te. Si tens alguna cosa per aportar, la teva ajuda és molt benvinguda! Si vols afegir una funció nova, obre primer una incidència perquè en puguem parlar els detalls.
 
 ## Avís legal
 

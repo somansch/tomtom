@@ -5,7 +5,7 @@ description: "Onde comunicar um problema, como contribuir e a declaração de ex
 
 ## Ajuda e contribuição
 
-Se encontrar um problema, pode abrir um [issue](https://github.com/somansch/tomtom/issues) e farei o meu melhor para ajudar. Se tiver algo com que contribuir, a sua ajuda é muito bem-vinda! Se quiser acrescentar uma nova funcionalidade, abra primeiro um pull request para podermos discutir os pormenores.
+Se encontrar um problema, pode abrir um [issue](https://github.com/somansch/tomtom/issues) e farei o meu melhor para ajudar. Se tiver algo com que contribuir, a sua ajuda é muito bem-vinda! Se quiser acrescentar uma nova funcionalidade, abra primeiro um issue para podermos discutir os pormenores.
 
 ## Exoneração de responsabilidade
 
