@@ -716,7 +716,6 @@ The recommended way. TomTom is in the default list of the Marketplace - the stor
 
 1. Click the button above, or open Marketplace (HACS) in Home Assistant and search for "TomTom"
 2. Click **Download**
-3. Restart Home Assistant
 
 ### Manual
 
