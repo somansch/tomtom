@@ -231,6 +231,12 @@ def blitzer_item(poi: dict, language: str | None) -> dict | None:
     key = BLITZER_CODE_KINDS.get(code)
     if key is None:
         return None
+    # A trailer is asked for as "ts" but never answered as one: it comes as
+    # a mobile camera - type 7 - with "partly_fixed" set to 1. Read by its
+    # type alone it was a mobile one, and left out where those are off. The
+    # value counts, not the key: blitzer.de sends "partly_fixed": "0" too.
+    if key == "camera_mobile" and str(info.get("partly_fixed", "")) == "1":
+        code, key = "ts", "camera_trailer"
     points = [(lat, lng)]
     start = _stamp(poi.get("create_date"))
     end = ""
@@ -597,6 +603,14 @@ class LufopSource:
 SAME_CAMERA_M = 40.0
 
 
+def _same_kind(blitzer: int, lufop: int) -> bool:
+    """Whether the two sources mean the same camera by these kinds: the
+    same one, or blitzer.de's trailer, which Lufop can only call mobile."""
+    return blitzer == lufop or (
+        blitzer == CATEGORIES["camera_trailer"] and lufop == CATEGORIES["camera_mobile"]
+    )
+
+
 def merge_sources(items: list[dict]) -> list[dict]:
     """One camera once: where blitzer.de and Lufop both report one - the
     same kind, within a few dozen metres - blitzer.de's report is kept,
@@ -612,7 +626,7 @@ def merge_sources(items: list[dict]) -> list[dict]:
             (
                 item for item in kept
                 if item.get("provider") == SOURCE_BLITZER
-                and item["category"] == candidate["category"]
+                and _same_kind(item["category"], candidate["category"])
                 and (location_util.distance(item["lat"], item["lng"], candidate["lat"], candidate["lng"]) or 0.0) <= SAME_CAMERA_M
             ),
             None,

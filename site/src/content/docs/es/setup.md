@@ -23,11 +23,12 @@ Todos los campos se pueden cambiar más tarde. Abre **Configuración → Disposi
 
 ## TomTom Ajustes
 
-**⚙ TomTom Ajustes** es una entrada que la configuración crea por sí sola, antes de cualquier área o ruta. Su **Configurar** tiene cuatro cosas:
+**⚙ TomTom Ajustes** es una entrada que la configuración crea por sí sola, antes de cualquier área o ruta. Su **Configurar** tiene cinco cosas:
 
 - **La clave de API**, para todas las entradas; consulta [La clave de API](../api-key/).
 - **Valores predeterminados para rutas nuevas**: los días y las horas en que una ruta se mantiene al día, si se crea con ella el camino de vuelta, los tipos de aviso y los ajustes opcionales con los que empieza cada ruta nueva, y la entidad desde la que parte una ruta planificada en la tarjeta.
 - **Aviso de cuota**: consulta [Cuota](../quota/).
 - **Fuentes de datos**: consulta [Fuentes de datos](../data-sources/).
+- **Unidad de distancia**: kilómetros o millas para todas las entradas a la vez, mida lo que mida el resto de Home Assistant: las distancias de las incidencias, su `summary`, los eventos y todo lo que hay en la tarjeta. **Unidad de Home Assistant** es el valor predeterminado. El sensor **Longitud de la ruta** tiene su propia unidad, que se cambia en los ajustes de la entidad.
 
 ![Configurar en la entrada TomTom Ajustes: cambiar la clave de API, los valores predeterminados para rutas nuevas, el aviso de cuota y las fuentes de datos](../../../assets/docs/tomtom-config.png)

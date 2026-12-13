@@ -241,7 +241,8 @@
         "edit_key": "Alterar a chave de API",
         "route_defaults": "Predefinições para novas rotas",
         "quota_warning": "Aviso de quota",
-        "sources": "Fontes de dados"
+        "sources": "Fontes de dados",
+        "distance_unit": "Unidade de distância"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Concluir a configuração",
         "add_entry": "Adicionar já a primeira área, rastreador ou rota"
+      }
+    },
+    "distance_unit": {
+      "title": "Unidade de distância",
+      "description": "Para todas as entradas de uma vez: as distâncias nas ocorrências, no seu resumo e nos seus eventos, e no cartão.",
+      "data": {
+        "distance_unit": "Distâncias em"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Suíça",
     "ae": "Emirados Árabes Unidos",
     "gb": "Reino Unido"
+  },
+  "distanceUnits": {
+    "auto": "Unidade do Home Assistant",
+    "km": "Quilómetros",
+    "mi": "Milhas"
   }
 }

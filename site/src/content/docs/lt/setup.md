@@ -23,11 +23,12 @@ Kiekvieną lauką galima pakeisti vėliau. Atverkite **Nustatymai → Prietaisai
 
 ## TomTom Nustatymai
 
-**⚙ TomTom Nustatymai** yra įrašas, kurį sąranka sukuria pati, prieš bet kurią sritį ar maršrutą. Jo mygtukas **Konfigūruoti** siūlo keturis dalykus:
+**⚙ TomTom Nustatymai** yra įrašas, kurį sąranka sukuria pati, prieš bet kurią sritį ar maršrutą. Jo mygtukas **Konfigūruoti** siūlo penkis dalykus:
 
 - **API raktas** visiems įrašams – žr. [API raktas](../api-key/).
 - **Numatytosios reikšmės naujiems maršrutams** – dienos ir valandos, kuriomis maršrutas atnaujinamas, ar kartu sukuriamas kelias atgal, pranešimų rūšys ir papildomi nustatymai, su kuriais pradeda kiekvienas naujas maršrutas, ir subjektas, nuo kurio prasideda kortelėje planuojamas maršrutas.
 - **Kvotos įspėjimas** – žr. [Kvota](../quota/).
 - **Duomenų šaltiniai** – žr. [Duomenų šaltiniai](../data-sources/).
+- **Atstumo vienetas** – kilometrai arba mylios visiems įrašams iš karto, kad ir kokiais vienetais matuotų likusi Home Assistant dalis: pranešimų atstumai, jų `summary`, įvykiai ir viskas kortelėje. **Home Assistant vienetas** yra numatytoji parinktis. Jutiklis **Maršruto ilgis** turi savo vienetą, kuris keičiamas subjekto nustatymuose.
 
 ![Įrašo TomTom Nustatymai mygtukas Konfigūruoti: keisti API raktą, numatytąsias reikšmes naujiems maršrutams, kvotos įspėjimą ir duomenų šaltinius](../../../assets/docs/tomtom-config.png)

@@ -241,7 +241,8 @@
         "edit_key": "Changer la clé API",
         "route_defaults": "Valeurs par défaut des nouveaux itinéraires",
         "quota_warning": "Alerte de quota",
-        "sources": "Sources de données"
+        "sources": "Sources de données",
+        "distance_unit": "Unité de distance"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Terminer la configuration",
         "add_entry": "Ajouter maintenant le premier secteur, traqueur ou itinéraire"
+      }
+    },
+    "distance_unit": {
+      "title": "Unité de distance",
+      "description": "Pour toutes les entrées à la fois : les distances dans les signalements, dans leur résumé et leurs événements, et sur la carte.",
+      "data": {
+        "distance_unit": "Distances en"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Suisse",
     "ae": "Émirats arabes unis",
     "gb": "Royaume-Uni"
+  },
+  "distanceUnits": {
+    "auto": "Unité de Home Assistant",
+    "km": "Kilomètres",
+    "mi": "Miles"
   }
 }

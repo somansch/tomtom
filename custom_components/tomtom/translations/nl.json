@@ -71,6 +71,13 @@
                 "ae": "Verenigde Arabische Emiraten",
                 "gb": "Verenigd Koninkrijk"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Eenheid van Home Assistant",
+                "km": "Kilometers",
+                "mi": "Mijlen"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "De API-sleutel wijzigen",
                     "route_defaults": "Standaardwaarden voor nieuwe routes",
                     "quota_warning": "Quotumwaarschuwing",
-                    "sources": "Gegevensbronnen"
+                    "sources": "Gegevensbronnen",
+                    "distance_unit": "Afstandseenheid"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Gecontroleerd als hij wordt opgegeven en als Lufop wordt ingeschakeld; een al opgeslagen sleutel blijft behouden als je het veld leeg laat.",
                     "lufop_country": "Het ene land waarnaar elk item Lufop vraagt - het gratis abonnement staat Frankrijk, België en Zwitserland toe."
+                }
+            },
+            "distance_unit": {
+                "title": "Afstandseenheid",
+                "description": "Voor alle items tegelijk: de afstanden in de meldingen, in hun samenvatting en gebeurtenissen, en op de kaart.",
+                "data": {
+                    "distance_unit": "Afstanden in"
                 }
             },
             "key": {

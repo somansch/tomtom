@@ -7,7 +7,7 @@ De eigen kaart van de integratie. Eén lijst die antwoord geeft op "wat is er op
 
 Ze wordt met de integratie meegeleverd. Er is niets te downloaden, niets naar `www` te kopiëren en niets als dashboardbron te registreren: de kaart staat er, onder **TomTom** in de kaartkiezer. De bron die onder **Instellingen → Dashboards → Bronnen** verschijnt, is die van de integratie zelf.
 
-Alles wat ze tekent, staat al in de eigen toestand van de frontend: de meldingen zijn `geo_location`-entiteiten, de namen van de items en hun zoekmodus komen uit het apparaatregister, het moment "laatst bijgewerkt" en de reistijd uit de sensor **Meldingen** van het item, en wat nog als nieuw telt uit de eigen periode van het item. Afstanden staan in het eenhedenstelsel van je Home Assistant, km of mijl, en getallen, tijden en datums worden geschreven zoals je profiel zegt - zijn getal-, tijd- en datumnotatie, en zijn tijdzone.
+Alles wat ze tekent, staat al in de eigen toestand van de frontend: de meldingen zijn `geo_location`-entiteiten, de namen van de items en hun zoekmodus komen uit het apparaatregister, het moment "laatst bijgewerkt" en de reistijd uit de sensor **Meldingen** van het item, en wat nog als nieuw telt uit de eigen periode van het item. Afstanden staan in km of mijl, zoals ingesteld onder [TomTom Instellingen](../setup/#tomtom-instellingen) of volgens het eenhedenstelsel van je Home Assistant, en getallen, tijden en datums worden geschreven zoals je profiel zegt - zijn getal-, tijd- en datumnotatie, en zijn tijdzone.
 
 Je kunt de kaart, met haar editor, uitproberen op de [startpagina](../../#playground) van deze site.
 

@@ -241,7 +241,8 @@
         "edit_key": "Muuda API võtit",
         "route_defaults": "Uute marsruutide vaikeväärtused",
         "quota_warning": "Kvoodihoiatus",
-        "sources": "Andmeallikad"
+        "sources": "Andmeallikad",
+        "distance_unit": "Kauguse ühik"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Lõpeta seadistamine",
         "add_entry": "Lisa esimene ala, jälgija või marsruut kohe"
+      }
+    },
+    "distance_unit": {
+      "title": "Kauguse ühik",
+      "description": "Kõigi kirjete jaoks korraga: kaugused teadetes, nende kokkuvõttes ja sündmustes ning kaardil.",
+      "data": {
+        "distance_unit": "Kaugused ühikus"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Šveits",
     "ae": "Araabia Ühendemiraadid",
     "gb": "Ühendkuningriik"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistanti ühik",
+    "km": "Kilomeetrid",
+    "mi": "Miilid"
   }
 }

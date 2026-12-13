@@ -241,7 +241,8 @@
         "edit_key": "API-Key ändern",
         "route_defaults": "Standard für neue Routen",
         "quota_warning": "Kontingent-Warnung",
-        "sources": "Datenquellen"
+        "sources": "Datenquellen",
+        "distance_unit": "Entfernungseinheit"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Einrichtung abschließen",
         "add_entry": "Jetzt den ersten Bereich, Tracker oder die erste Route anlegen"
+      }
+    },
+    "distance_unit": {
+      "title": "Entfernungseinheit",
+      "description": "Für alle Einträge zugleich: die Entfernungen in den Meldungen, in ihrer Zusammenfassung und ihren Ereignissen und auf der Karte.",
+      "data": {
+        "distance_unit": "Entfernungen in"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Schweiz",
     "ae": "Vereinigte Arabische Emirate",
     "gb": "Vereinigtes Königreich"
+  },
+  "distanceUnits": {
+    "auto": "Einheit von Home Assistant",
+    "km": "Kilometer",
+    "mi": "Meilen"
   }
 }

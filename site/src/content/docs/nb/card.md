@@ -7,7 +7,7 @@ Integrasjonens eget kort. Én liste som svarer på «hva er på veien min akkura
 
 Det følger med integrasjonen. Det er ingenting å laste ned, ingenting å kopiere til `www` og ingenting å registrere som dashbordressurs: kortet er der, under **TomTom** i kortvelgeren. Ressursen som dukker opp under **Innstillinger → Dashbord → Ressurser**, er integrasjonens egen.
 
-Alt det tegner, finnes allerede i frontendens egen tilstand: meldingene er `geo_location`-entiteter, oppføringsnavnene og søkemodusen kommer fra enhetsregisteret, tidspunktet for siste oppdatering og reisetiden fra oppføringens sensor **Meldinger**, og hva som fortsatt regnes som nytt, fra oppføringens eget tidsvindu. Avstander vises i enhetssystemet til Home Assistant, km eller miles, og tall, klokkeslett og datoer skrives slik profilen din sier – med tall-, tids- og datoformatet og tidssonen derfra.
+Alt det tegner, finnes allerede i frontendens egen tilstand: meldingene er `geo_location`-entiteter, oppføringsnavnene og søkemodusen kommer fra enhetsregisteret, tidspunktet for siste oppdatering og reisetiden fra oppføringens sensor **Meldinger**, og hva som fortsatt regnes som nytt, fra oppføringens eget tidsvindu. Avstander vises i km eller miles, slik det er valgt under [TomTom Innstillinger](../setup/#tomtom-innstillinger) eller etter enhetssystemet til Home Assistant, og tall, klokkeslett og datoer skrives slik profilen din sier – med tall-, tids- og datoformatet og tidssonen derfra.
 
 Du kan prøve kortet, med editoren, på [startsiden](../../#playground) til dette nettstedet.
 

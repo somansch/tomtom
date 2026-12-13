@@ -71,6 +71,13 @@
                 "ae": "Jungtiniai Arabų Emyratai",
                 "gb": "Jungtinė Karalystė"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistant vienetas",
+                "km": "Kilometrai",
+                "mi": "Mylios"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Keisti API raktą",
                     "route_defaults": "Numatytosios reikšmės naujiems maršrutams",
                     "quota_warning": "Kvotos įspėjimas",
-                    "sources": "Duomenų šaltiniai"
+                    "sources": "Duomenų šaltiniai",
+                    "distance_unit": "Atstumo vienetas"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Tikrinamas, kai įvedamas ir kai Lufop įjungiamas; jau išsaugotas paliekamas, jei laukas paliktas tuščias.",
                     "lufop_country": "Viena šalis, kurios kiekvienas įrašas klausia Lufop – nemokamas planas leidžia Prancūziją, Belgiją ir Šveicariją."
+                }
+            },
+            "distance_unit": {
+                "title": "Atstumo vienetas",
+                "description": "Visiems įrašams iš karto: atstumai pranešimuose, jų santraukoje ir įvykiuose bei kortelėje.",
+                "data": {
+                    "distance_unit": "Atstumai"
                 }
             },
             "key": {

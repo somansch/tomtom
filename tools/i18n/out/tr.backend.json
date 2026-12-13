@@ -241,7 +241,8 @@
         "edit_key": "API anahtarını değiştir",
         "route_defaults": "Yeni rotalar için varsayılanlar",
         "quota_warning": "Kota uyarısı",
-        "sources": "Veri kaynakları"
+        "sources": "Veri kaynakları",
+        "distance_unit": "Mesafe birimi"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Kurulumu bitir",
         "add_entry": "İlk alanı, takipçiyi veya rotayı şimdi ekle"
+      }
+    },
+    "distance_unit": {
+      "title": "Mesafe birimi",
+      "description": "Tüm girdiler için bir kerede: bildirimlerdeki, özetlerindeki ve olaylarındaki mesafeler ile karttaki mesafeler.",
+      "data": {
+        "distance_unit": "Mesafelerin birimi"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "İsviçre",
     "ae": "Birleşik Arap Emirlikleri",
     "gb": "Birleşik Krallık"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant'ın birimi",
+    "km": "Kilometre",
+    "mi": "Mil"
   }
 }

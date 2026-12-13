@@ -43,7 +43,7 @@ blueprint:
     - `{{ delay_minutes }}` - how many minutes it costs, where TomTom says; `0` otherwise
     - `{{ magnitude }}` - `minor`, `moderate`, `major`, `indefinite` or `unknown`
     - `{{ latitude }}`, `{{ longitude }}` - where it starts
-    - `{{ distance }}` - how far from the reference point set under Proximity, in the unit your Home Assistant measures distance in (`{{ unit }}` names it: km, or mi). Without one, the report's own figure: on a route the way along it from its start ("km 23"), otherwise the distance from the area's centre or the tracker
+    - `{{ distance }}` - how far from the reference point set under Proximity, in the unit your reports are in (`{{ unit }}` names it: km, or mi). Without one, the report's own figure: on a route the way along it from its start ("km 23"), otherwise the distance from the area's centre or the tracker
 
     **A digest** additionally has:
 
@@ -245,9 +245,9 @@ blueprint:
         radius:
           name: Only within
           description: >-
-            Skip anything further away than this, in the unit your Home
-            Assistant measures distance in - km, or miles on an imperial
-            system. `0` means no limit, which is useful when you only want
+            Skip anything further away than this, in the unit your reports
+            are in: km or miles, as set under TomTom Settings or by your
+            Home Assistant. `0` means no limit, which is useful when you only want
             the sorting.
           default: 0
           selector:
@@ -427,15 +427,19 @@ variables:
   all_reports: >-
     {%- set ns = namespace(rows=[]) -%}
     {%- if not is_live -%}
+    {#- A degree of latitude tells which unit distance() answers in. -#}
+    {%- set in_km = distance(0.0, 0.0, 1.0, 0.0) > 100 -%}
     {%- for s in states.geo_location -%}
     {%- set src = s.attributes.source | default('', true) -%}
     {%- if src.startswith('tomtom_') and s.state not in ['unavailable', 'unknown'] -%}
     {%- set a = s.attributes.area | default('', true) -%}
     {%- set t = s.attributes.type | default('', true) -%}
     {%- set dm = s.attributes.delay_minutes | default(0, true) | int(0) -%}
-    {%- set d = ((distance(ref_lat | float, ref_lng | float,
-                           s.attributes.latitude | float,
-                           s.attributes.longitude | float) or 0) | round(1))
+    {%- set u = s.attributes.unit_of_measurement | default('km', true) -%}
+    {%- set factor = 1 if (u == 'km') == in_km else (0.621371 if in_km else 1.609344) -%}
+    {%- set d = (((distance(ref_lat | float, ref_lng | float,
+                            s.attributes.latitude | float,
+                            s.attributes.longitude | float) or 0) * factor) | round(1))
                 if ref_lat is not none else (s.state | float(9999)) -%}
     {%- if (not area_names or a in area_names)
            and (not in_types or t in in_types)
@@ -456,7 +460,7 @@ variables:
           'latitude': s.attributes.latitude,
           'longitude': s.attributes.longitude,
           'distance': d,
-          'unit': s.attributes.unit_of_measurement | default('km', true),
+          'unit': u,
           'entity_id': s.entity_id
         }] -%}
     {%- endif -%}
@@ -473,8 +477,10 @@ variables:
   # variable rendered before it would shadow that function.
   distance: >-
     {%- if is_live and ref_lat is not none -%}
-    {{ (distance(ref_lat | float, ref_lng | float,
-                 latitude | float, longitude | float) or 0) | round(1) }}
+    {%- set in_km = distance(0.0, 0.0, 1.0, 0.0) > 100 -%}
+    {%- set factor = 1 if (unit == 'km') == in_km else (0.621371 if in_km else 1.609344) -%}
+    {{ ((distance(ref_lat | float, ref_lng | float,
+                  latitude | float, longitude | float) or 0) * factor) | round(1) }}
     {%- elif is_live -%}{{ trigger.event.data.distance | default('unknown', true) }}{%- else -%}{%- endif -%}
 
   # --- whether this run has anything to say --------------------------------

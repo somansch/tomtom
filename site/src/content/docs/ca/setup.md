@@ -23,11 +23,12 @@ Tots els camps es poden canviar més endavant. Obre **Configuració → Disposit
 
 ## TomTom Configuració
 
-**⚙ TomTom Configuració** és una entrada que la configuració crea sola, abans de qualsevol àrea o ruta. El seu **Configura** té quatre coses:
+**⚙ TomTom Configuració** és una entrada que la configuració crea sola, abans de qualsevol àrea o ruta. El seu **Configura** té cinc coses:
 
 - **La clau d'API**, per a totes les entrades - vegeu [La clau d'API](../api-key/).
 - **Valors per defecte per a rutes noves** - els dies i les hores en què una ruta es manté actualitzada, si el camí de tornada es crea juntament amb ella, els tipus d'incidència i la configuració opcional amb què comença cada ruta nova, i l'entitat des d'on surt una ruta planificada a la targeta.
 - **Avís de quota** - vegeu [Quota](../quota/).
 - **Fonts de dades** - vegeu [Fonts de dades](../data-sources/).
+- **Unitat de distància** - quilòmetres o milles per a totes les entrades alhora, mesuri el que mesuri la resta de Home Assistant: les distàncies de les incidències, el seu `summary`, els esdeveniments i tot el que hi ha a la targeta. **Unitat de Home Assistant** és el valor per defecte. El sensor **Longitud de la ruta** té una unitat pròpia, que es canvia a la configuració de l'entitat.
 
 ![Configura a l'entrada TomTom Configuració: canviar la clau d'API, els valors per defecte per a rutes noves, l'avís de quota i les fonts de dades](../../../assets/docs/tomtom-config.png)

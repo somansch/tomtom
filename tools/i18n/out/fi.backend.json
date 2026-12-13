@@ -241,7 +241,8 @@
         "edit_key": "Vaihda API-avain",
         "route_defaults": "Uusien reittien oletukset",
         "quota_warning": "Kiintiövaroitus",
-        "sources": "Tietolähteet"
+        "sources": "Tietolähteet",
+        "distance_unit": "Etäisyyden yksikkö"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Viimeistele määritys",
         "add_entry": "Lisää ensimmäinen alue, seurain tai reitti nyt"
+      }
+    },
+    "distance_unit": {
+      "title": "Etäisyyden yksikkö",
+      "description": "Kaikille kohteille kerralla: etäisyydet ilmoituksissa, niiden yhteenvedossa ja tapahtumissa sekä kortilla.",
+      "data": {
+        "distance_unit": "Etäisyydet"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Sveitsi",
     "ae": "Arabiemiirikunnat",
     "gb": "Yhdistynyt kuningaskunta"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistantin yksikkö",
+    "km": "Kilometrit",
+    "mi": "Mailit"
   }
 }

@@ -26,6 +26,7 @@ from .coordinator import (
     magnitude_key,
     magnitude_label,
 )
+from .units import report_units
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -291,7 +292,7 @@ def _report_distance(hass, coordinator, lat, lng) -> float | None:
     meters = coordinator.report_distance(lat, lng)
     if meters is None:
         return None
-    return hass.config.units.length(meters, UnitOfLength.METERS)
+    return report_units(hass).length(meters, UnitOfLength.METERS)
 
 
 def event_payload(hass: HomeAssistant, coordinator: TomTomCoordinator, item: dict) -> dict:
@@ -306,7 +307,7 @@ def event_payload(hass: HomeAssistant, coordinator: TomTomCoordinator, item: dic
         "id": item["id"],
         "type": category_key(item),
         "type_name": category_label(item, language),
-        "summary": summary_text(item, language, hass.config.units),
+        "summary": summary_text(item, language, report_units(hass)),
         "description": item.get("description") or "",
         "from": item.get("from") or "",
         "to": item.get("to") or "",
@@ -319,7 +320,7 @@ def event_payload(hass: HomeAssistant, coordinator: TomTomCoordinator, item: dic
         "latitude": item["lat"],
         "longitude": item["lng"],
         "distance": round(value, 1) if value is not None else None,
-        "distance_unit": hass.config.units.length_unit,
+        "distance_unit": report_units(hass).length_unit,
     }
 
 
@@ -434,13 +435,13 @@ class TomTomReportEvent(GeolocationEvent):
 
     @property
     def _units(self):
-        return self._coordinator.hass.config.units
+        return report_units(self._coordinator.hass)
 
     @property
     def unit_of_measurement(self) -> str:
-        """The unit the installation measures distance in - km, or miles on
-        an imperial one - read live, the way the state is computed, so a
-        changed unit system never leaves a mile under a "km"."""
+        """The unit distances are given in - Home Assistant's, or the one
+        set under TomTom Settings - read live, the way the state is
+        computed, so a changed unit never leaves a mile under a "km"."""
         return self._units.length_unit
 
     def _apply(self, item: dict) -> None:

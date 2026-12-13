@@ -71,6 +71,13 @@
                 "ae": "Vereinigte Arabische Emirate",
                 "gb": "Vereinigtes Königreich"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Einheit von Home Assistant",
+                "km": "Kilometer",
+                "mi": "Meilen"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "API-Key ändern",
                     "route_defaults": "Standard für neue Routen",
                     "quota_warning": "Kontingent-Warnung",
-                    "sources": "Datenquellen"
+                    "sources": "Datenquellen",
+                    "distance_unit": "Entfernungseinheit"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Wird geprüft, wenn er angegeben wird und wenn Lufop eingeschaltet wird; ein gespeicherter bleibt, wenn das Feld leer bleibt.",
                     "lufop_country": "Das eine Land, für das jeder Eintrag Lufop fragt - der freie Tarif erlaubt Frankreich, Belgien und die Schweiz."
+                }
+            },
+            "distance_unit": {
+                "title": "Entfernungseinheit",
+                "description": "Für alle Einträge zugleich: die Entfernungen in den Meldungen, in ihrer Zusammenfassung und ihren Ereignissen und auf der Karte.",
+                "data": {
+                    "distance_unit": "Entfernungen in"
                 }
             },
             "key": {

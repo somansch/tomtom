@@ -241,7 +241,8 @@
         "edit_key": "De API-sleutel wijzigen",
         "route_defaults": "Standaardwaarden voor nieuwe routes",
         "quota_warning": "Quotumwaarschuwing",
-        "sources": "Gegevensbronnen"
+        "sources": "Gegevensbronnen",
+        "distance_unit": "Afstandseenheid"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Instellen voltooien",
         "add_entry": "Nu het eerste gebied, de eerste tracker of route toevoegen"
+      }
+    },
+    "distance_unit": {
+      "title": "Afstandseenheid",
+      "description": "Voor alle items tegelijk: de afstanden in de meldingen, in hun samenvatting en gebeurtenissen, en op de kaart.",
+      "data": {
+        "distance_unit": "Afstanden in"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Zwitserland",
     "ae": "Verenigde Arabische Emiraten",
     "gb": "Verenigd Koninkrijk"
+  },
+  "distanceUnits": {
+    "auto": "Eenheid van Home Assistant",
+    "km": "Kilometers",
+    "mi": "Mijlen"
   }
 }

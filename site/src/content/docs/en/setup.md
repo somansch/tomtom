@@ -23,11 +23,12 @@ Every field can be changed later. Open **Settings → Devices & Services**, find
 
 ## TomTom Settings
 
-**⚙ TomTom Settings** is an entry the setup makes by itself, before any area or route. Its **Configure** has four things:
+**⚙ TomTom Settings** is an entry the setup makes by itself, before any area or route. Its **Configure** has five things:
 
 - **The API key**, for every entry - see [The API key](../api-key/).
 - **Defaults for new routes** - the days and hours a route is kept up to date in, whether the way back is made along with it, the kinds of report and the optional settings every new route starts with, and the entity a route planned on the card starts from.
 - **Quota warning** - see [Quota](../quota/).
 - **Data sources** - see [Data sources](../data-sources/).
+- **Distance unit** - kilometres or miles for every entry at once, whatever the rest of Home Assistant measures in: the distances of the reports, their `summary`, the events, and everything on the card. **Home Assistant's unit** is the default. The **Route length** sensor has a unit of its own, changed in the entity's settings.
 
 ![Configure on the TomTom Settings entry: change the API key, the defaults for new routes, the quota warning and the data sources](../../../assets/docs/tomtom-config.png)

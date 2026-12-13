@@ -241,7 +241,8 @@
         "edit_key": "API 키 변경",
         "route_defaults": "새 경로의 기본값",
         "quota_warning": "할당량 경고",
-        "sources": "데이터 소스"
+        "sources": "데이터 소스",
+        "distance_unit": "거리 단위"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "설정 마치기",
         "add_entry": "첫 지역, 추적기 또는 경로를 지금 추가"
+      }
+    },
+    "distance_unit": {
+      "title": "거리 단위",
+      "description": "모든 항목에 한꺼번에 적용됩니다: 교통 정보의 거리, 그 요약과 이벤트, 그리고 카드의 거리입니다.",
+      "data": {
+        "distance_unit": "거리 표시"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "스위스",
     "ae": "아랍에미리트",
     "gb": "영국"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant의 단위",
+    "km": "킬로미터",
+    "mi": "마일"
   }
 }

@@ -71,6 +71,13 @@
                 "ae": "Arabiemiirikunnat",
                 "gb": "Yhdistynyt kuningaskunta"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistantin yksikkö",
+                "km": "Kilometrit",
+                "mi": "Mailit"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Vaihda API-avain",
                     "route_defaults": "Uusien reittien oletukset",
                     "quota_warning": "Kiintiövaroitus",
-                    "sources": "Tietolähteet"
+                    "sources": "Tietolähteet",
+                    "distance_unit": "Etäisyyden yksikkö"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Tarkistetaan, kun se annetaan ja kun Lufop kytketään päälle; jo tallennettu säilyy, kun kenttä jätetään tyhjäksi.",
                     "lufop_country": "Se yksi maa, jota jokainen merkintä kysyy Lufopilta - ilmaispaketti sallii Ranskan, Belgian ja Sveitsin."
+                }
+            },
+            "distance_unit": {
+                "title": "Etäisyyden yksikkö",
+                "description": "Kaikille kohteille kerralla: etäisyydet ilmoituksissa, niiden yhteenvedossa ja tapahtumissa sekä kortilla.",
+                "data": {
+                    "distance_unit": "Etäisyydet"
                 }
             },
             "key": {

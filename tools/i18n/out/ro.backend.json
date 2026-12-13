@@ -241,7 +241,8 @@
         "edit_key": "Schimbă cheia API",
         "route_defaults": "Valori implicite pentru rutele noi",
         "quota_warning": "Avertizare de cotă",
-        "sources": "Surse de date"
+        "sources": "Surse de date",
+        "distance_unit": "Unitate de distanță"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Finalizează configurarea",
         "add_entry": "Adaugă acum prima zonă, primul tracker sau prima rută"
+      }
+    },
+    "distance_unit": {
+      "title": "Unitate de distanță",
+      "description": "Pentru toate intrările deodată: distanțele din rapoarte, din rezumatul și evenimentele lor și de pe card.",
+      "data": {
+        "distance_unit": "Distanțe în"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Elveția",
     "ae": "Emiratele Arabe Unite",
     "gb": "Regatul Unit"
+  },
+  "distanceUnits": {
+    "auto": "Unitatea Home Assistant",
+    "km": "Kilometri",
+    "mi": "Mile"
   }
 }

@@ -23,11 +23,12 @@ Katru lauku var mainīt vēlāk. Atver **Konfigurācija → Ierīces un pakalpoj
 
 ## TomTom Iestatījumi
 
-**⚙ TomTom Iestatījumi** ir ieraksts, ko iestatīšana izveido pati, pirms jebkura apgabala vai maršruta. Tā **Konfigurēt** ietver četras lietas:
+**⚙ TomTom Iestatījumi** ir ieraksts, ko iestatīšana izveido pati, pirms jebkura apgabala vai maršruta. Tā **Konfigurēt** ietver piecas lietas:
 
 - **API atslēga** visiem ierakstiem – skat. [API atslēga](../api-key/).
 - **Noklusējumi jauniem maršrutiem** – dienas un stundas, kurās maršruts tiek uzturēts aktuāls, vai līdz ar to izveidot atpakaļceļu, ziņojumu veidi un papildu iestatījumi, ar kuriem sākas katrs jauns maršruts, un entītija, no kuras sākas kartītē plānots maršruts.
 - **Kvotas brīdinājums** – skat. [Kvota](../quota/).
 - **Datu avoti** – skat. [Datu avoti](../data-sources/).
+- **Attāluma mērvienība** – kilometri vai jūdzes visiem ierakstiem uzreiz, lai kādās vienībās mērītu pārējā Home Assistant: ziņojumu attālumi, to `summary`, notikumi un viss kartītē. **Home Assistant mērvienība** ir noklusējums. Sensoram **Maršruta garums** ir sava mērvienība, ko maina entītijas iestatījumos.
 
 ![Konfigurēt pie ieraksta TomTom Iestatījumi: mainīt API atslēgu, noklusējumi jauniem maršrutiem, kvotas brīdinājums un datu avoti](../../../assets/docs/tomtom-config.png)

@@ -7,7 +7,7 @@ La tarjeta propia de la integración. Una lista que responde a «qué hay en mi 
 
 Viene con la integración. No hay nada que descargar, nada que copiar en `www` y nada que registrar como recurso del panel: la tarjeta está ahí, como **TomTom** en el selector de tarjetas. El recurso que aparece en **Configuración → Paneles de control → Recursos** es el de la propia integración.
 
-Todo lo que dibuja está ya en el estado del propio frontend: las incidencias son entidades `geo_location`, los nombres de las entradas y su modo de búsqueda vienen del registro de dispositivos, el momento de la última actualización y el tiempo de viaje del sensor **Incidencias** de la entrada, y lo que todavía cuenta como nuevo del periodo de la propia entrada. Las distancias vienen en el sistema de unidades de tu Home Assistant, km o millas, y los números, las horas y las fechas se escriben como dice tu perfil: su formato de número, de hora y de fecha, y su zona horaria.
+Todo lo que dibuja está ya en el estado del propio frontend: las incidencias son entidades `geo_location`, los nombres de las entradas y su modo de búsqueda vienen del registro de dispositivos, el momento de la última actualización y el tiempo de viaje del sensor **Incidencias** de la entrada, y lo que todavía cuenta como nuevo del periodo de la propia entrada. Las distancias vienen en km o millas, según [TomTom Ajustes](../setup/#tomtom-ajustes) o el sistema de unidades de tu Home Assistant, y los números, las horas y las fechas se escriben como dice tu perfil: su formato de número, de hora y de fecha, y su zona horaria.
 
 Puedes probar la tarjeta, con su editor, en la [página de inicio](../../#playground) de este sitio.
 

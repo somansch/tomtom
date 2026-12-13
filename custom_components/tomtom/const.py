@@ -404,3 +404,10 @@ ATTR_CONFIG_ENTRY_ID = "config_entry_id"
 FLOW_STYLES = ("relative0", "relative0-dark", "absolute", "relative", "relative-delay", "reduced-sensitivity")
 DEFAULT_FLOW_STYLE = "relative0"
 FLOW_TILE_URL_BASE = f"/{DOMAIN}_tiles"
+
+# The unit distances are given in, for the whole installation, under TomTom
+# Settings: Home Assistant's own, or always the one picked. Britain drives
+# in miles and keeps the rest of its home metric.
+CONF_DISTANCE_UNIT = "distance_unit"
+DISTANCE_UNIT_AUTO = "auto"
+DISTANCE_UNITS = [DISTANCE_UNIT_AUTO, "km", "mi"]

@@ -71,6 +71,13 @@
                 "ae": "Spojené arabské emiráty",
                 "gb": "Spojené kráľovstvo"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Jednotka Home Assistant",
+                "km": "Kilometre",
+                "mi": "Míle"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Zmeniť API kľúč",
                     "route_defaults": "Predvolené nastavenia nových trás",
                     "quota_warning": "Upozornenie na kvótu",
-                    "sources": "Zdroje údajov"
+                    "sources": "Zdroje údajov",
+                    "distance_unit": "Jednotka vzdialenosti"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Overí sa pri zadaní a pri zapnutí Lufopu; už uložený zostane, keď pole necháte prázdne.",
                     "lufop_country": "Jediná krajina, na ktorú sa každý záznam pýta Lufopu - bezplatný plán povoľuje Francúzsko, Belgicko a Švajčiarsko."
+                }
+            },
+            "distance_unit": {
+                "title": "Jednotka vzdialenosti",
+                "description": "Pre všetky záznamy naraz: vzdialenosti v hláseniach, v ich zhrnutí a udalostiach a na karte.",
+                "data": {
+                    "distance_unit": "Vzdialenosti v"
                 }
             },
             "key": {

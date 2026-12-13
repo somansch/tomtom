@@ -7,7 +7,7 @@ La targeta pròpia de la integració. Una llista que respon «què hi ha ara mat
 
 Ve amb la integració. No hi ha res a baixar, res a copiar a `www` ni res a registrar com a recurs del panell: la targeta ja hi és, com a **TomTom** al selector de targetes. El recurs que apareix a **Configuració → Panells → Recursos** és el de la mateixa integració.
 
-Tot el que dibuixa ja és a l'estat de la interfície: les incidències són entitats `geo_location`, els noms de les entrades i el seu mode de cerca venen del registre de dispositius, el moment de l'última actualització i el temps de viatge del sensor **Incidències** de l'entrada, i el que encara compta com a nou del termini de la mateixa entrada. Les distàncies surten en el sistema d'unitats del teu Home Assistant, km o milles, i els nombres, les hores i les dates s'escriuen com diu el teu perfil - el seu format de nombres, d'hora i de data, i la seva zona horària.
+Tot el que dibuixa ja és a l'estat de la interfície: les incidències són entitats `geo_location`, els noms de les entrades i el seu mode de cerca venen del registre de dispositius, el moment de l'última actualització i el temps de viatge del sensor **Incidències** de l'entrada, i el que encara compta com a nou del termini de la mateixa entrada. Les distàncies surten en km o milles, segons [TomTom Configuració](../setup/#tomtom-configuració) o el sistema d'unitats del teu Home Assistant, i els nombres, les hores i les dates s'escriuen com diu el teu perfil - el seu format de nombres, d'hora i de data, i la seva zona horària.
 
 Pots provar la targeta, amb el seu editor, a la [pàgina d'inici](../../#playground) d'aquest lloc web.
 

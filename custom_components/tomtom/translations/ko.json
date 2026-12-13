@@ -71,6 +71,13 @@
                 "ae": "아랍에미리트",
                 "gb": "영국"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistant의 단위",
+                "km": "킬로미터",
+                "mi": "마일"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "API 키 변경",
                     "route_defaults": "새 경로의 기본값",
                     "quota_warning": "할당량 경고",
-                    "sources": "데이터 소스"
+                    "sources": "데이터 소스",
+                    "distance_unit": "거리 단위"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "입력할 때와 Lufop을 켤 때 확인합니다. 이미 저장된 키는 필드를 비워 두면 유지됩니다.",
                     "lufop_country": "모든 항목이 Lufop에 요청하는 단 하나의 국가. 무료 요금제는 프랑스, 벨기에, 스위스를 허용합니다."
+                }
+            },
+            "distance_unit": {
+                "title": "거리 단위",
+                "description": "모든 항목에 한꺼번에 적용됩니다: 교통 정보의 거리, 그 요약과 이벤트, 그리고 카드의 거리입니다.",
+                "data": {
+                    "distance_unit": "거리 표시"
                 }
             },
             "key": {

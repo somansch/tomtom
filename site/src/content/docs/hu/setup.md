@@ -23,11 +23,12 @@ Minden mező módosítható később. Nyisd meg a **Beállítások → Eszközö
 
 ## TomTom Beállítások
 
-A **⚙ TomTom Beállítások** egy bejegyzés, amelyet a beállítás magától hoz létre, minden terület és útvonal előtt. A **Konfigurálás** gombja négy dolgot tartalmaz:
+A **⚙ TomTom Beállítások** egy bejegyzés, amelyet a beállítás magától hoz létre, minden terület és útvonal előtt. A **Konfigurálás** gombja öt dolgot tartalmaz:
 
 - **Az API-kulcs**, minden bejegyzéshez - lásd: [Az API-kulcs](../api-key/).
 - **Alapértelmezések az új útvonalakhoz** - a napok és órák, amelyeken egy útvonal naprakészen marad, hogy a visszaút is létrejöjjön-e vele, a jelentésfajták és a választható beállítások, amelyekkel minden új útvonal indul, és az entitás, amelytől a kártyán tervezett útvonal indul.
 - **Kvótafigyelmeztetés** - lásd: [Kvóta](../quota/).
 - **Adatforrások** - lásd: [Adatforrások](../data-sources/).
+- **Távolság mértékegysége** - kilométer vagy mérföld minden bejegyzésre egyszerre, bármiben mér is a Home Assistant többi része: a jelentések távolságai, a `summary`, az események és minden a kártyán. Az alapértelmezés: **A Home Assistant mértékegysége**. A(z) **Útvonal hossza** szenzornak saját mértékegysége van, amely az entitás beállításaiban módosítható.
 
 ![Konfigurálás a TomTom Beállítások bejegyzésen: az API-kulcs módosítása, az új útvonalak alapértelmezései, a kvótafigyelmeztetés és az adatforrások](../../../assets/docs/tomtom-config.png)

@@ -2,6 +2,15 @@
 
 All notable changes to this integration are documented here.
 
+## v1.4.0
+
+### Added
+- **Kilometres or miles, whatever Home Assistant measures in** ([#1](https://github.com/somansch/tomtom/issues/1)). **TomTom Settings → Configure → Distance unit** sets it for every entry at once: the distances of the reports, their summary, the events and the blueprint, and on the card the list, the route's length, the planner and the map's scale. Made for Britain, where roads are measured in miles and the rest of the home is metric. **Home Assistant's unit** is the default, so nothing changes by itself. A change takes effect at once and costs no request. **Route length** is a sensor of its own with a unit of its own: that one is changed in the entity's settings.
+- **`distance_unit` on the Reports sensor**: `km` or `mi`, the unit the entry's distances are in.
+
+### Fixed
+- **Speed camera trailers are shown as what they are** ([#2](https://github.com/somansch/tomtom/issues/2)). blitzer.de answers a trailer as a mobile camera with a flag beside it, and the flag was not read. A trailer therefore went missing on an entry with **Mobile speed camera** switched off, and was called a mobile one everywhere else - also where trailers were switched off. It now has its own name, symbol and kind, `camera_trailer`, and follows its own switch. An automation that filters on `camera_mobile` no longer gets trailers.
+
 ## v1.3.2
 
 No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.

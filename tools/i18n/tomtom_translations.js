@@ -89,6 +89,7 @@ function build(s) {
       route_defaults: defaultsStep,
       quota_warning: { ...plain(s.steps.quota_warning), sections: s.steps.quota_warning.sections },
       sources: plain(s.steps.sources),
+      distance_unit: plain(s.steps.distance_unit),
       key: plain(s.steps.key),
       area: typeStep(s.steps.area, s.budgetArea),
       tracker: typeStep(s.steps.tracker, s.budgetArea),
@@ -116,6 +117,7 @@ function build(s) {
       live_days: { options: s.days },
       category: { options: s.categories },
       lufop_country: { options: s.lufopCountries },
+      distance_unit: { options: s.distanceUnits },
     },
     // The two things the integration names itself: the settings entry's
     // device, and - through the same table - that entry.

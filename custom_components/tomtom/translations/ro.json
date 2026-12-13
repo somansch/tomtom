@@ -71,6 +71,13 @@
                 "ae": "Emiratele Arabe Unite",
                 "gb": "Regatul Unit"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Unitatea Home Assistant",
+                "km": "Kilometri",
+                "mi": "Mile"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Schimbă cheia API",
                     "route_defaults": "Valori implicite pentru rutele noi",
                     "quota_warning": "Avertizare de cotă",
-                    "sources": "Surse de date"
+                    "sources": "Surse de date",
+                    "distance_unit": "Unitate de distanță"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Verificată când este introdusă și când Lufop este pornit; una deja salvată se păstrează lăsând câmpul gol.",
                     "lufop_country": "Singura țară pentru care fiecare intrare întreabă Lufop - planul gratuit permite Franța, Belgia și Elveția."
+                }
+            },
+            "distance_unit": {
+                "title": "Unitate de distanță",
+                "description": "Pentru toate intrările deodată: distanțele din rapoarte, din rezumatul și evenimentele lor și de pe card.",
+                "data": {
+                    "distance_unit": "Distanțe în"
                 }
             },
             "key": {

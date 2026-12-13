@@ -71,6 +71,13 @@
                 "ae": "Birleşik Arap Emirlikleri",
                 "gb": "Birleşik Krallık"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistant'ın birimi",
+                "km": "Kilometre",
+                "mi": "Mil"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "API anahtarını değiştir",
                     "route_defaults": "Yeni rotalar için varsayılanlar",
                     "quota_warning": "Kota uyarısı",
-                    "sources": "Veri kaynakları"
+                    "sources": "Veri kaynakları",
+                    "distance_unit": "Mesafe birimi"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Girildiğinde ve Lufop açıldığında denetlenir; zaten kayıtlı olan, kutu boş bırakılarak korunur.",
                     "lufop_country": "Her girdinin Lufop'a sorduğu tek ülke; ücretsiz plan Fransa, Belçika ve İsviçre'ye izin verir."
+                }
+            },
+            "distance_unit": {
+                "title": "Mesafe birimi",
+                "description": "Tüm girdiler için bir kerede: bildirimlerdeki, özetlerindeki ve olaylarındaki mesafeler ile karttaki mesafeler.",
+                "data": {
+                    "distance_unit": "Mesafelerin birimi"
                 }
             },
             "key": {

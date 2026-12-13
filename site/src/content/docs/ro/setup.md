@@ -23,11 +23,12 @@ Fiecare câmp poate fi modificat ulterior. Deschide **Configurare → Dispozitiv
 
 ## TomTom Setări
 
-**⚙ TomTom Setări** este o intrare pe care configurarea o creează singură, înaintea oricărei zone sau rute. **Configurare** de pe ea are patru lucruri:
+**⚙ TomTom Setări** este o intrare pe care configurarea o creează singură, înaintea oricărei zone sau rute. **Configurare** de pe ea are cinci lucruri:
 
 - **Cheia API**, pentru toate intrările - vezi [Cheia API](../api-key/).
 - **Valori implicite pentru rutele noi** - zilele și orele în care o rută este ținută la zi, dacă drumul de întoarcere este creat odată cu ea, tipurile de raport și setările opționale cu care pornește fiecare rută nouă și entitatea de la care pornește o rută planificată pe card.
 - **Avertizare de cotă** - vezi [Cotă](../quota/).
 - **Surse de date** - vezi [Surse de date](../data-sources/).
+- **Unitate de distanță** - kilometri sau mile pentru toate intrările deodată, indiferent în ce măsoară restul Home Assistant: distanțele rapoartelor, `summary`, evenimentele și tot ce e pe card. **Unitatea Home Assistant** este valoarea implicită. Senzorul **Lungimea rutei** are propria unitate, schimbată în setările entității.
 
 ![Configurare de pe intrarea TomTom Setări: schimbarea cheii API, valorile implicite pentru rutele noi, avertizarea de cotă și sursele de date](../../../assets/docs/tomtom-config.png)

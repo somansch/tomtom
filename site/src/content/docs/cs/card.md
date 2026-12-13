@@ -7,7 +7,7 @@ Vlastní karta integrace. Jeden seznam, který pro každý záznam odpovídá na
 
 Dodává se s integrací. Není co stahovat, nic se nekopíruje do `www` a nic se neregistruje jako zdroj dashboardu: karta tam je, ve výběru karet pod **TomTom**. Zdroj, který se objeví pod **Nastavení → Ovládací panely → Zdroje**, patří samotné integraci.
 
-Vše, co kreslí, už je ve stavu samotného frontendu: hlášení jsou entity `geo_location`, názvy záznamů a jejich režim hledání pocházejí z registru zařízení, okamžik poslední aktualizace a doba jízdy ze senzoru **Hlášení** daného záznamu a to, co ještě platí za nové, z vlastního okna záznamu. Vzdálenosti jsou v jednotkách vašeho Home Assistantu, km nebo mílích, a čísla, časy a data se píší tak, jak říká váš profil – jeho formát čísel, času a data a jeho časové pásmo.
+Vše, co kreslí, už je ve stavu samotného frontendu: hlášení jsou entity `geo_location`, názvy záznamů a jejich režim hledání pocházejí z registru zařízení, okamžik poslední aktualizace a doba jízdy ze senzoru **Hlášení** daného záznamu a to, co ještě platí za nové, z vlastního okna záznamu. Vzdálenosti jsou v km nebo mílích, podle [TomTom Nastavení](../setup/#tomtom-nastavení) nebo podle jednotek vašeho Home Assistantu, a čísla, časy a data se píší tak, jak říká váš profil – jeho formát čísel, času a data a jeho časové pásmo.
 
 Kartu i s jejím editorem si můžete vyzkoušet na [úvodní stránce](../../#playground) tohoto webu.
 

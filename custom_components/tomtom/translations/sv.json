@@ -71,6 +71,13 @@
                 "ae": "Förenade Arabemiraten",
                 "gb": "Storbritannien"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistants enhet",
+                "km": "Kilometer",
+                "mi": "Miles"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Byt API-nyckel",
                     "route_defaults": "Standardvärden för nya rutter",
                     "quota_warning": "Kvotvarning",
-                    "sources": "Datakällor"
+                    "sources": "Datakällor",
+                    "distance_unit": "Avståndsenhet"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Kontrolleras när den anges och när Lufop slås på; en redan sparad behålls genom att lämna fältet tomt.",
                     "lufop_country": "Det enda land som varje post frågar Lufop om - gratisplanen tillåter Frankrike, Belgien och Schweiz."
+                }
+            },
+            "distance_unit": {
+                "title": "Avståndsenhet",
+                "description": "För alla poster på en gång: avstånden i rapporterna, i deras sammanfattning och händelser och på kortet.",
+                "data": {
+                    "distance_unit": "Avstånd i"
                 }
             },
             "key": {

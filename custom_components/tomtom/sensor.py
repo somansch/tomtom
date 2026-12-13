@@ -32,6 +32,7 @@ from .const import (
 )
 from .coordinator import TomTomCoordinator, category_key
 from .geo_location import local_stamp, reported_at
+from .units import report_units
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -154,6 +155,9 @@ class SensorReportCount(CoordinatorEntity, SensorEntity):
             "last_update": _iso(coordinator.last_update),
             "search_mode": coordinator.search_mode,
             "new_minutes": coordinator.new_minutes,
+            # What the card reads its unit from: km or mi, as set under
+            # TomTom Settings, or Home Assistant's own.
+            "distance_unit": report_units(coordinator.hass).length_unit,
             "in_range": len(coordinator.data.reports),
             # False while this entry goes without Incident Details for want
             # of requests - none left at TomTom, or the day's own limit

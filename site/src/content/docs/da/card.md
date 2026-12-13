@@ -7,7 +7,7 @@ Integrationens eget kort. Én liste, der svarer på "hvad er der på min vej lig
 
 Det følger med integrationen. Der er intet at downloade, intet at kopiere til `www` og intet at registrere som ressource til betjeningspanelet: kortet er der, under **TomTom** i kortvælgeren. Den ressource, der står under **Indstillinger → Betjeningspaneler → Ressourcer**, er integrationens egen.
 
-Alt, hvad det tegner, findes allerede i frontendens egen tilstand: meldingerne er `geo_location`-entiteter, posternes navne og deres søgetilstand kommer fra enhedsregistret, tidspunktet "senest opdateret" og rejsetiden fra postens sensor **Meldinger**, og hvad der stadig tæller som nyt, fra postens eget tidsrum. Afstande vises i din Home Assistants enhedssystem, km eller miles, og tal, klokkeslæt og datoer skrives, som din profil siger - dens tal-, tids- og datoformat og dens tidszone.
+Alt, hvad det tegner, findes allerede i frontendens egen tilstand: meldingerne er `geo_location`-entiteter, posternes navne og deres søgetilstand kommer fra enhedsregistret, tidspunktet "senest opdateret" og rejsetiden fra postens sensor **Meldinger**, og hvad der stadig tæller som nyt, fra postens eget tidsrum. Afstande vises i km eller miles, som valgt under [TomTom Indstillinger](../setup/#tomtom-indstillinger) eller efter din Home Assistants enhedssystem, og tal, klokkeslæt og datoer skrives, som din profil siger - dens tal-, tids- og datoformat og dens tidszone.
 
 Du kan prøve kortet med dets editor på dette websteds [startside](../../#playground).
 

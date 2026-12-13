@@ -7,7 +7,7 @@ Az integráció saját kártyája. Egyetlen lista, amely arra válaszol, hogy �
 
 Az integrációval együtt érkezik. Nincs mit letölteni, nincs mit a `www` mappába másolni, és nincs mit irányítópult-erőforrásként regisztrálni: a kártya ott van **TomTom** néven a kártyaválasztóban. A **Beállítások → Irányítópultok → Erőforrások** alatt megjelenő erőforrás az integráció sajátja.
 
-Minden, amit kirajzol, már benne van a felület saját állapotában: a jelentések `geo_location` entitások, a bejegyzések neve és keresési módja az eszköznyilvántartásból jön, az utolsó frissítés ideje és a menetidő a bejegyzés **Jelentések** érzékelőjéből, az pedig, hogy mi számít még újnak, a bejegyzés saját időablakából. A távolságok a Home Assistantod mértékegységrendszerében jelennek meg, km-ben vagy mérföldben, a számok, az időpontok és a dátumok pedig úgy, ahogy a profilod előírja - a szám-, idő- és dátumformátuma és az időzónája szerint.
+Minden, amit kirajzol, már benne van a felület saját állapotában: a jelentések `geo_location` entitások, a bejegyzések neve és keresési módja az eszköznyilvántartásból jön, az utolsó frissítés ideje és a menetidő a bejegyzés **Jelentések** érzékelőjéből, az pedig, hogy mi számít még újnak, a bejegyzés saját időablakából. A távolságok km-ben vagy mérföldben jelennek meg, ahogy a [TomTom Beállítások](../setup/#tomtom-beállítások) bejegyzésben be van állítva, vagy a Home Assistantod mértékegységrendszere szerint, a számok, az időpontok és a dátumok pedig úgy, ahogy a profilod előírja - a szám-, idő- és dátumformátuma és az időzónája szerint.
 
 A kártyát a szerkesztőjével együtt kipróbálhatod ennek az oldalnak a [kezdőlapján](../../#playground).
 

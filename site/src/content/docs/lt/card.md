@@ -7,7 +7,7 @@ Pačios integracijos kortelė. Vienas sąrašas, atsakantis į klausimą „kas 
 
 Ji pateikiama kartu su integracija. Nieko nereikia atsisiųsti, nieko kopijuoti į `www` ir nieko registruoti kaip prietaisų skydelio ištekliaus: kortelė jau yra kortelių parinkiklyje pavadinimu **TomTom**. Skiltyje **Nustatymai → Prietaisų skydeliai → Ištekliai** matomas išteklius priklauso pačiai integracijai.
 
-Viskas, ką ji piešia, jau yra sąsajos būsenoje: pranešimai yra `geo_location` subjektai, įrašų pavadinimai ir paieškos režimas imami iš įrenginių registro, paskutinio atnaujinimo laikas ir kelionės laikas – iš įrašo jutiklio **Pranešimai**, o tai, kas dar laikoma nauja, – iš paties įrašo lango. Atstumai pateikiami jūsų Home Assistant vienetų sistema, kilometrais arba myliomis, o skaičiai, laikai ir datos rašomi taip, kaip nurodyta jūsų profilyje – pagal jo skaičių, laiko ir datos formatą bei laiko juostą.
+Viskas, ką ji piešia, jau yra sąsajos būsenoje: pranešimai yra `geo_location` subjektai, įrašų pavadinimai ir paieškos režimas imami iš įrenginių registro, paskutinio atnaujinimo laikas ir kelionės laikas – iš įrašo jutiklio **Pranešimai**, o tai, kas dar laikoma nauja, – iš paties įrašo lango. Atstumai pateikiami kilometrais arba myliomis, kaip nustatyta įraše [TomTom Nustatymai](../setup/#tomtom-nustatymai) arba pagal jūsų Home Assistant vienetų sistemą, o skaičiai, laikai ir datos rašomi taip, kaip nurodyta jūsų profilyje – pagal jo skaičių, laiko ir datos formatą bei laiko juostą.
 
 Kortelę kartu su jos redaktoriumi galite išbandyti šios svetainės [pradžios puslapyje](../../#playground).
 

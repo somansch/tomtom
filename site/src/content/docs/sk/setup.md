@@ -23,11 +23,12 @@ Každé pole sa dá neskôr zmeniť. Otvorte **Nastavenia → Zariadenia a služ
 
 ## TomTom Nastavenia
 
-**⚙ TomTom Nastavenia** je záznam, ktorý nastavenie vytvorí samo, skôr než akúkoľvek oblasť alebo trasu. Jeho **Konfigurovať** má štyri veci:
+**⚙ TomTom Nastavenia** je záznam, ktorý nastavenie vytvorí samo, skôr než akúkoľvek oblasť alebo trasu. Jeho **Konfigurovať** má päť vecí:
 
 - **API kľúč**, pre všetky záznamy - pozri [API kľúč](../api-key/).
 - **Predvolené nastavenia nových trás** - dni a hodiny, v ktorých sa trasa udržiava aktuálna, či sa spolu s ňou vytvorí cesta späť, druhy hlásení a voliteľné nastavenia, s ktorými začína každá nová trasa, a entita, od ktorej začína trasa plánovaná na karte.
 - **Upozornenie na kvótu** - pozri [Kvóta](../quota/).
 - **Zdroje údajov** - pozri [Zdroje údajov](../data-sources/).
+- **Jednotka vzdialenosti** - kilometre alebo míle pre všetky záznamy naraz, nech zvyšok Home Assistant meria v čomkoľvek: vzdialenosti hlásení, ich `summary`, udalosti a všetko na karte. **Jednotka Home Assistant** je predvolená. Senzor **Dĺžka trasy** má vlastnú jednotku, ktorá sa mení v nastaveniach entity.
 
 ![Konfigurovať na zázname TomTom Nastavenia: zmena API kľúča, predvolené nastavenia nových trás, upozornenie na kvótu a zdroje údajov](../../../assets/docs/tomtom-config.png)

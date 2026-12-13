@@ -71,6 +71,13 @@
                 "ae": "De Forenede Arabiske Emirater",
                 "gb": "Storbritannien"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistants enhed",
+                "km": "Kilometer",
+                "mi": "Miles"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Skift API-nøglen",
                     "route_defaults": "Standardværdier for nye ruter",
                     "quota_warning": "Kvoteadvarsel",
-                    "sources": "Datakilder"
+                    "sources": "Datakilder",
+                    "distance_unit": "Afstandsenhed"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Kontrolleres, når den angives, og når Lufop slås til; en allerede gemt nøgle beholdes ved at lade feltet stå tomt.",
                     "lufop_country": "Det ene land, hver post spørger Lufop om - den gratis plan tillader Frankrig, Belgien og Schweiz."
+                }
+            },
+            "distance_unit": {
+                "title": "Afstandsenhed",
+                "description": "For alle poster på én gang: afstandene i meldingerne, i deres opsummering og hændelser og på kortet.",
+                "data": {
+                    "distance_unit": "Afstande i"
                 }
             },
             "key": {

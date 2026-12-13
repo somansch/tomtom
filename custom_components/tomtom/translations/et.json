@@ -71,6 +71,13 @@
                 "ae": "Araabia Ühendemiraadid",
                 "gb": "Ühendkuningriik"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistanti ühik",
+                "km": "Kilomeetrid",
+                "mi": "Miilid"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Muuda API võtit",
                     "route_defaults": "Uute marsruutide vaikeväärtused",
                     "quota_warning": "Kvoodihoiatus",
-                    "sources": "Andmeallikad"
+                    "sources": "Andmeallikad",
+                    "distance_unit": "Kauguse ühik"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Kontrollitakse, kui see sisestatakse ja kui Lufop sisse lülitatakse; juba salvestatud võti jääb alles, kui väli jäetakse tühjaks.",
                     "lufop_country": "See üks riik, mille kohta iga kirje Lufopilt küsib – tasuta pakett lubab Prantsusmaad, Belgiat ja Šveitsi."
+                }
+            },
+            "distance_unit": {
+                "title": "Kauguse ühik",
+                "description": "Kõigi kirjete jaoks korraga: kaugused teadetes, nende kokkuvõttes ja sündmustes ning kaardil.",
+                "data": {
+                    "distance_unit": "Kaugused ühikus"
                 }
             },
             "key": {

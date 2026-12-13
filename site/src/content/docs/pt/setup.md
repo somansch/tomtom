@@ -23,11 +23,12 @@ Todos os campos podem ser alterados mais tarde. Abra **Configuração → Dispos
 
 ## TomTom Definições
 
-**⚙ TomTom Definições** é uma entrada que a configuração cria sozinha, antes de qualquer área ou rota. O seu **Configurar** tem quatro coisas:
+**⚙ TomTom Definições** é uma entrada que a configuração cria sozinha, antes de qualquer área ou rota. O seu **Configurar** tem cinco coisas:
 
 - **A chave de API**, para todas as entradas - ver [A chave de API](../api-key/).
 - **Predefinições para novas rotas** - os dias e as horas em que uma rota é mantida atualizada, se o regresso é criado com ela, os tipos de ocorrência e as definições opcionais com que cada nova rota começa, e a entidade de onde parte uma rota planeada no cartão.
 - **Aviso de quota** - ver [Quota](../quota/).
 - **Fontes de dados** - ver [Fontes de dados](../data-sources/).
+- **Unidade de distância** - quilómetros ou milhas para todas as entradas de uma vez, seja qual for a medida do resto do Home Assistant: as distâncias das ocorrências, o seu `summary`, os eventos e tudo o que está no cartão. **Unidade do Home Assistant** é a predefinição. O sensor **Comprimento da rota** tem uma unidade própria, que se altera nas definições da entidade.
 
 ![Configurar na entrada TomTom Definições: alterar a chave de API, as predefinições para novas rotas, o aviso de quota e as fontes de dados](../../../assets/docs/tomtom-config.png)

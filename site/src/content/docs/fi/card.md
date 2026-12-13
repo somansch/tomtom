@@ -7,7 +7,7 @@ Integraation oma kortti. Yksi lista, joka vastaa merkintäkohtaisesti kysymyksee
 
 Se tulee integraation mukana. Mitään ei tarvitse ladata, mitään ei tarvitse kopioida kansioon `www` eikä mitään rekisteröidä kojelaudan resurssiksi: kortti on valmiina korttivalitsimessa nimellä **TomTom**. Kohdassa **Asetukset → Kojelaudat → Resurssit** näkyvä resurssi on integraation oma.
 
-Kaikki, mitä se piirtää, on jo käyttöliittymän omassa tilassa: ilmoitukset ovat `geo_location`-entiteettejä, merkintöjen nimet ja hakutapa tulevat laiterekisteristä, viimeisimmän päivityksen hetki ja matka-aika merkinnän anturista **Ilmoitukset**, ja se, mikä lasketaan vielä uudeksi, merkinnän omasta aikaikkunasta. Etäisyydet näytetään Home Assistantisi yksikköjärjestelmässä, kilometreinä tai maileina, ja luvut, kellonajat ja päivämäärät kirjoitetaan niin kuin profiilisi määrää - sen luku-, aika- ja päivämäärämuodossa ja aikavyöhykkeellä.
+Kaikki, mitä se piirtää, on jo käyttöliittymän omassa tilassa: ilmoitukset ovat `geo_location`-entiteettejä, merkintöjen nimet ja hakutapa tulevat laiterekisteristä, viimeisimmän päivityksen hetki ja matka-aika merkinnän anturista **Ilmoitukset**, ja se, mikä lasketaan vielä uudeksi, merkinnän omasta aikaikkunasta. Etäisyydet näytetään kilometreinä tai maileina sen mukaan, mitä kohdassa [TomTom Asetukset](../setup/#tomtom-asetukset) on valittu tai mikä Home Assistantisi yksikköjärjestelmä on, ja luvut, kellonajat ja päivämäärät kirjoitetaan niin kuin profiilisi määrää - sen luku-, aika- ja päivämäärämuodossa ja aikavyöhykkeellä.
 
 Voit kokeilla korttia editoreineen tämän sivuston [aloitussivulla](../../#playground).
 

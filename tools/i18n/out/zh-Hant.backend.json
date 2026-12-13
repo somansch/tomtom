@@ -241,7 +241,8 @@
         "edit_key": "更改 API 金鑰",
         "route_defaults": "新路線的預設值",
         "quota_warning": "額度警告",
-        "sources": "資料來源"
+        "sources": "資料來源",
+        "distance_unit": "距離單位"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "完成設定",
         "add_entry": "立即加入第一個範圍、追蹤器或路線"
+      }
+    },
+    "distance_unit": {
+      "title": "距離單位",
+      "description": "一次套用到所有項目：通報中的距離、其摘要與事件中的距離，以及卡片上的距離。",
+      "data": {
+        "distance_unit": "距離顯示為"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "瑞士",
     "ae": "阿拉伯聯合大公國",
     "gb": "英國"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant 的單位",
+    "km": "公里",
+    "mi": "英里"
   }
 }

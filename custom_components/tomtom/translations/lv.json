@@ -71,6 +71,13 @@
                 "ae": "Apvienotie Arābu Emirāti",
                 "gb": "Apvienotā Karaliste"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistant mērvienība",
+                "km": "Kilometri",
+                "mi": "Jūdzes"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Mainīt API atslēgu",
                     "route_defaults": "Noklusējumi jauniem maršrutiem",
                     "quota_warning": "Kvotas brīdinājums",
-                    "sources": "Datu avoti"
+                    "sources": "Datu avoti",
+                    "distance_unit": "Attāluma mērvienība"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Tiek pārbaudīta, kad to ievada un kad Lufop tiek ieslēgts; jau saglabātā tiek paturēta, ja lauku atstāj tukšu.",
                     "lufop_country": "Vienīgā valsts, par kuru katrs ieraksts vaicā Lufop - bezmaksas plāns atļauj Franciju, Beļģiju un Šveici."
+                }
+            },
+            "distance_unit": {
+                "title": "Attāluma mērvienība",
+                "description": "Visiem ierakstiem uzreiz: attālumi ziņojumos, to kopsavilkumā un notikumos, kā arī kartītē.",
+                "data": {
+                    "distance_unit": "Attālumi"
                 }
             },
             "key": {

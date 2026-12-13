@@ -2150,7 +2150,7 @@
   // taken from the entity: the integration measures to the area's own centre,
   // which answers "how far into the area is it", not "how far is it from me".
   function reportsFor(hass, deviceId, reference, sort) {
-    const imperial = hass.config && hass.config.unit_system && hass.config.unit_system.length === "mi";
+    const imperial = usesMiles(hass, deviceId);
     const rows = [];
     for (const [entityId, state] of Object.entries(hass.states)) {
       if (!entityId.startsWith("geo_location.")) continue;
@@ -2255,6 +2255,7 @@
         SENSOR_MEMORY.set(deviceId, {
           last_update: state.attributes.last_update,
           new_minutes: state.attributes.new_minutes,
+          distance_unit: state.attributes.distance_unit,
         });
         return state;
       }
@@ -2262,6 +2263,15 @@
     }
     if (!unavailable) return null;
     return { ...unavailable, attributes: { ...unavailable.attributes, ...(SENSOR_MEMORY.get(deviceId) || {}) } };
+  }
+
+  // Whether distances are in miles: what the integration says, which has a
+  // setting of its own for it under TomTom Settings - an older one says
+  // nothing, and then Home Assistant's unit system decides.
+  function usesMiles(hass, deviceId) {
+    const said = ((deviceId && totalSensor(hass, deviceId)) || { attributes: {} }).attributes.distance_unit;
+    if (said) return said === "mi";
+    return !!(hass && hass.config && hass.config.unit_system && hass.config.unit_system.length === "mi");
   }
 
   // The window that decides what is still new, in minutes. It belongs to
@@ -4219,8 +4229,7 @@
     _routeLength(km) {
       const value = Number(km);
       if (km === null || km === undefined || !Number.isFinite(value)) return "";
-      const imperial =
-        this._hass.config && this._hass.config.unit_system && this._hass.config.unit_system.length === "mi";
+      const imperial = usesMiles(this._hass, this._areaId());
       const amount = imperial ? value * 0.621371 : value;
       return `${fmtNumber(amount, amount >= 100 ? 0 : 1)} ${imperial ? "mi" : "km"}`;
     }
@@ -5026,15 +5035,15 @@
       const bar = slot === "pop" ? "_popScale" : "_scale";
       const h = this[handles];
       const wanted = !!h && this._config.map_scale !== false;
-      if (this[bar] && !wanted) {
+      const imperial = wanted && usesMiles(this._hass, this._areaId());
+      // Another unit is another bar.
+      if (this[bar] && (!wanted || this[bar].imperial !== imperial)) {
         this[bar].remove();
         this[bar] = undefined;
       }
       if (wanted && !this[bar]) {
-        const imperial =
-          !!this._hass && !!this._hass.config && !!this._hass.config.unit_system &&
-          this._hass.config.unit_system.length === "mi";
         this[bar] = scaleBar(h, imperial);
+        if (this[bar]) this[bar].imperial = imperial;
       }
     }
 

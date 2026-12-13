@@ -241,7 +241,8 @@
         "edit_key": "Keisti API raktą",
         "route_defaults": "Numatytosios reikšmės naujiems maršrutams",
         "quota_warning": "Kvotos įspėjimas",
-        "sources": "Duomenų šaltiniai"
+        "sources": "Duomenų šaltiniai",
+        "distance_unit": "Atstumo vienetas"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Užbaigti sąranką",
         "add_entry": "Pridėti pirmą sritį, seklį ar maršrutą dabar"
+      }
+    },
+    "distance_unit": {
+      "title": "Atstumo vienetas",
+      "description": "Visiems įrašams iš karto: atstumai pranešimuose, jų santraukoje ir įvykiuose bei kortelėje.",
+      "data": {
+        "distance_unit": "Atstumai"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Šveicarija",
     "ae": "Jungtiniai Arabų Emyratai",
     "gb": "Jungtinė Karalystė"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant vienetas",
+    "km": "Kilometrai",
+    "mi": "Mylios"
   }
 }

@@ -71,6 +71,13 @@
                 "ae": "Émirats arabes unis",
                 "gb": "Royaume-Uni"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Unité de Home Assistant",
+                "km": "Kilomètres",
+                "mi": "Miles"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Changer la clé API",
                     "route_defaults": "Valeurs par défaut des nouveaux itinéraires",
                     "quota_warning": "Alerte de quota",
-                    "sources": "Sources de données"
+                    "sources": "Sources de données",
+                    "distance_unit": "Unité de distance"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Vérifiée quand elle est saisie et quand Lufop est activé ; une clé déjà enregistrée est conservée en laissant le champ vide.",
                     "lufop_country": "Le seul pays pour lequel chaque entrée interroge Lufop - l'offre gratuite permet la France, la Belgique et la Suisse."
+                }
+            },
+            "distance_unit": {
+                "title": "Unité de distance",
+                "description": "Pour toutes les entrées à la fois : les distances dans les signalements, dans leur résumé et leurs événements, et sur la carte.",
+                "data": {
+                    "distance_unit": "Distances en"
                 }
             },
             "key": {

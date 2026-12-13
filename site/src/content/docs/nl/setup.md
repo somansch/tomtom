@@ -23,11 +23,12 @@ Elk veld kan later worden gewijzigd. Open **Instellingen → Apparaten en dienst
 
 ## TomTom Instellingen
 
-**⚙ TomTom Instellingen** is een item dat bij het instellen vanzelf wordt aangemaakt, vóór elk gebied of elke route. Onder **Configureer** staan vier dingen:
+**⚙ TomTom Instellingen** is een item dat bij het instellen vanzelf wordt aangemaakt, vóór elk gebied of elke route. Onder **Configureer** staan vijf dingen:
 
 - **De API-sleutel**, voor elk item - zie [De API-sleutel](../api-key/).
 - **Standaardwaarden voor nieuwe routes** - de dagen en uren waarin een route wordt bijgehouden, of de terugweg meteen wordt aangemaakt, de soorten melding en de optionele instellingen waarmee elke nieuwe route begint, en de entiteit waar een op de kaart geplande route start.
 - **Quotumwaarschuwing** - zie [Quotum](../quota/).
 - **Gegevensbronnen** - zie [Gegevensbronnen](../data-sources/).
+- **Afstandseenheid** - kilometers of mijlen voor alle items tegelijk, waarin de rest van Home Assistant ook meet: de afstanden van de meldingen, hun `summary`, de gebeurtenissen en alles op de kaart. **Eenheid van Home Assistant** is de standaard. De sensor **Routelengte** heeft een eigen eenheid, die je in de instellingen van de entiteit wijzigt.
 
 ![Configureer op het item TomTom Instellingen: de API-sleutel wijzigen, de standaardwaarden voor nieuwe routes, de quotumwaarschuwing en de gegevensbronnen](../../../assets/docs/tomtom-config.png)

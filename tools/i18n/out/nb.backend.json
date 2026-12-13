@@ -241,7 +241,8 @@
         "edit_key": "Bytt API-nøkkel",
         "route_defaults": "Standardverdier for nye ruter",
         "quota_warning": "Kvotevarsel",
-        "sources": "Datakilder"
+        "sources": "Datakilder",
+        "distance_unit": "Avstandsenhet"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Fullfør oppsettet",
         "add_entry": "Legg til det første området, sporeren eller ruten nå"
+      }
+    },
+    "distance_unit": {
+      "title": "Avstandsenhet",
+      "description": "For alle oppføringer på én gang: avstandene i meldingene, i sammendraget og hendelsene deres, og på kortet.",
+      "data": {
+        "distance_unit": "Avstander i"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Sveits",
     "ae": "De forente arabiske emirater",
     "gb": "Storbritannia"
+  },
+  "distanceUnits": {
+    "auto": "Enheten til Home Assistant",
+    "km": "Kilometer",
+    "mi": "Miles"
   }
 }

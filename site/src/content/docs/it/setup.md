@@ -23,11 +23,12 @@ Ogni campo può essere cambiato in seguito. Apri **Impostazioni → Dispositivi 
 
 ## TomTom Impostazioni
 
-**⚙ TomTom Impostazioni** è una voce che la configurazione crea da sola, prima di ogni area o percorso. Il suo **Configura** ha quattro cose:
+**⚙ TomTom Impostazioni** è una voce che la configurazione crea da sola, prima di ogni area o percorso. Il suo **Configura** ha cinque cose:
 
 - **La chiave API**, per ogni voce - vedi [La chiave API](../api-key/).
 - **Valori predefiniti per i nuovi percorsi** - i giorni e le ore in cui un percorso viene tenuto aggiornato, se il ritorno viene creato insieme a esso, i tipi di segnalazione e le impostazioni opzionali con cui inizia ogni nuovo percorso, e l'entità da cui parte un percorso pianificato sulla scheda.
 - **Avviso di quota** - vedi [Quota](../quota/).
 - **Fonti di dati** - vedi [Fonti di dati](../data-sources/).
+- **Unità di distanza** - chilometri o miglia per tutte le voci insieme, qualunque unità usi il resto di Home Assistant: le distanze delle segnalazioni, il loro `summary`, gli eventi e tutto ciò che è sulla scheda. **Unità di Home Assistant** è l'impostazione predefinita. Il sensore **Lunghezza del percorso** ha un'unità propria, che si cambia nelle impostazioni dell'entità.
 
 ![Configura nella voce TomTom Impostazioni: cambiare la chiave API, i valori predefiniti per i nuovi percorsi, l'avviso di quota e le fonti di dati](../../../assets/docs/tomtom-config.png)

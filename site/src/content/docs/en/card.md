@@ -7,7 +7,7 @@ The integration's own card. One list answering "what is on my way right now", pe
 
 It comes with the integration. There is nothing to download, nothing to copy into `www` and nothing to register as a dashboard resource: the card is there, under **TomTom** in the card picker. The resource that shows up under **Settings → Dashboards → Resources** is the integration's own.
 
-Everything it draws is already in the frontend's own state: the reports are `geo_location` entities, the entry names and their search mode come from the device registry, the "last updated" moment and the travel time from the entry's **Reports** sensor, and what still counts as new from the entry's own window. Distances come in the unit system of your Home Assistant, km or miles, and numbers, times and dates are written the way your profile says - its number, time and date format, and its time zone.
+Everything it draws is already in the frontend's own state: the reports are `geo_location` entities, the entry names and their search mode come from the device registry, the "last updated" moment and the travel time from the entry's **Reports** sensor, and what still counts as new from the entry's own window. Distances come in km or miles, as set under [TomTom Settings](../setup/#tomtom-settings) or by your Home Assistant's unit system, and numbers, times and dates are written the way your profile says - its number, time and date format, and its time zone.
 
 You can try the card, with its editor, on this site's [start page](../../#playground).
 

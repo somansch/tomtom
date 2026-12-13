@@ -241,7 +241,8 @@
         "edit_key": "Mainīt API atslēgu",
         "route_defaults": "Noklusējumi jauniem maršrutiem",
         "quota_warning": "Kvotas brīdinājums",
-        "sources": "Datu avoti"
+        "sources": "Datu avoti",
+        "distance_unit": "Attāluma mērvienība"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Pabeigt iestatīšanu",
         "add_entry": "Pievienot pirmo apgabalu, izsekotāju vai maršrutu tagad"
+      }
+    },
+    "distance_unit": {
+      "title": "Attāluma mērvienība",
+      "description": "Visiem ierakstiem uzreiz: attālumi ziņojumos, to kopsavilkumā un notikumos, kā arī kartītē.",
+      "data": {
+        "distance_unit": "Attālumi"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Šveice",
     "ae": "Apvienotie Arābu Emirāti",
     "gb": "Apvienotā Karaliste"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant mērvienība",
+    "km": "Kilometri",
+    "mi": "Jūdzes"
   }
 }

@@ -7,7 +7,7 @@ Die eigene Karte der Integration. Eine Liste, die „Was ist gerade auf meinem W
 
 Sie kommt mit der Integration. Es gibt nichts herunterzuladen, nichts nach `www` zu kopieren und nichts als Dashboard-Ressource einzutragen: Die Karte ist da, unter **TomTom** in der Kartenauswahl. Die Ressource, die unter **Einstellungen → Dashboards → Ressourcen** auftaucht, ist die der Integration selbst.
 
-Alles, was sie zeichnet, liegt schon im Zustand des Frontends: Die Meldungen sind `geo_location`-Entitäten, die Namen der Einträge und ihr Suchmodus kommen aus der Geräteregistrierung, der Zeitpunkt der letzten Aktualisierung und die Fahrzeit vom Sensor **Meldungen** des Eintrags, und was noch als neu gilt, aus dem eigenen Zeitfenster des Eintrags. Entfernungen kommen im Einheitensystem deines Home Assistant, km oder Meilen, und Zahlen, Uhrzeiten und Daten werden so geschrieben, wie es dein Profil vorgibt – mit seinem Zahlen-, Zeit- und Datumsformat und seiner Zeitzone.
+Alles, was sie zeichnet, liegt schon im Zustand des Frontends: Die Meldungen sind `geo_location`-Entitäten, die Namen der Einträge und ihr Suchmodus kommen aus der Geräteregistrierung, der Zeitpunkt der letzten Aktualisierung und die Fahrzeit vom Sensor **Meldungen** des Eintrags, und was noch als neu gilt, aus dem eigenen Zeitfenster des Eintrags. Entfernungen kommen in km oder Meilen, wie unter [TomTom Einstellungen](../setup/#tomtom-einstellungen) gewählt oder nach dem Einheitensystem deines Home Assistant, und Zahlen, Uhrzeiten und Daten werden so geschrieben, wie es dein Profil vorgibt – mit seinem Zahlen-, Zeit- und Datumsformat und seiner Zeitzone.
 
 Du kannst die Karte mit ihrem Editor auf der [Startseite](../../#playground) dieser Website ausprobieren.
 

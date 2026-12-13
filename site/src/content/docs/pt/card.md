@@ -7,7 +7,7 @@ O cartão da própria integração. Uma lista que responde a "o que há no meu c
 
 Vem com a integração. Não há nada para descarregar, nada para copiar para `www` e nada para registar como recurso do dashboard: o cartão está lá, em **TomTom** na escolha de cartões. O recurso que aparece em **Configuração → Painéis → Recursos externos** é o da própria integração.
 
-Tudo o que desenha já está no estado do próprio frontend: as ocorrências são entidades `geo_location`, os nomes das entradas e o seu modo de pesquisa vêm do registo de dispositivos, o momento da "última atualização" e o tempo de viagem do sensor **Ocorrências** da entrada, e o que ainda conta como novo da janela da própria entrada. As distâncias vêm no sistema de unidades do seu Home Assistant, km ou milhas, e os números, as horas e as datas escrevem-se como diz o seu perfil - o seu formato de números, de horas e de datas, e o seu fuso horário.
+Tudo o que desenha já está no estado do próprio frontend: as ocorrências são entidades `geo_location`, os nomes das entradas e o seu modo de pesquisa vêm do registo de dispositivos, o momento da "última atualização" e o tempo de viagem do sensor **Ocorrências** da entrada, e o que ainda conta como novo da janela da própria entrada. As distâncias vêm em km ou milhas, conforme [TomTom Definições](../setup/#tomtom-definições) ou o sistema de unidades do seu Home Assistant, e os números, as horas e as datas escrevem-se como diz o seu perfil - o seu formato de números, de horas e de datas, e o seu fuso horário.
 
 Pode experimentar o cartão, com o seu editor, na [página inicial](../../#playground) deste site.
 

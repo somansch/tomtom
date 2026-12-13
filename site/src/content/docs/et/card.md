@@ -7,7 +7,7 @@ Sidumise enda kaart. Üks loend, mis vastab iga kirje kohta küsimusele „mis p
 
 See on sidumisega kaasas. Pole midagi alla laadida, midagi kausta `www` kopeerida ega midagi vaate ressursina registreerida: kaart on kaardivalijas olemas nime **TomTom** all. Ressurss, mis ilmub jaotises **Seaded → Vaated → Ressursid**, on sidumise enda oma.
 
-Kõik, mida see joonistab, on kasutajaliidese enda olekus juba olemas: teated on `geo_location` olemid, kirjete nimed ja nende otsingurežiim tulevad seadmeregistrist, „viimati uuendatud“ hetk ja sõiduaeg kirje andurilt **Teated** ning see, mis veel uuena loeb, kirje enda ajavahemikust. Kaugused on sinu Home Assistanti mõõtühikute süsteemis, km või miilid, ning arvud, kellaajad ja kuupäevad kirjutatakse nii, nagu ütleb sinu profiil – selle arvu-, aja- ja kuupäevavorming ning ajavöönd.
+Kõik, mida see joonistab, on kasutajaliidese enda olekus juba olemas: teated on `geo_location` olemid, kirjete nimed ja nende otsingurežiim tulevad seadmeregistrist, „viimati uuendatud“ hetk ja sõiduaeg kirje andurilt **Teated** ning see, mis veel uuena loeb, kirje enda ajavahemikust. Kaugused on kilomeetrites või miilides, nagu on valitud kirjes [TomTom Seaded](../setup/#tomtom-seaded) või sinu Home Assistanti mõõtühikute süsteemi järgi, ning arvud, kellaajad ja kuupäevad kirjutatakse nii, nagu ütleb sinu profiil – selle arvu-, aja- ja kuupäevavorming ning ajavöönd.
 
 Kaarti koos selle redaktoriga saad proovida selle saidi [avalehel](../../#playground).
 

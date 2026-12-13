@@ -7,7 +7,7 @@ Kartu milik integrasi itu sendiri. Satu daftar yang menjawab "apa yang ada di ja
 
 Kartu disertakan dengan integrasi. Tidak ada yang harus diunduh, tidak ada yang harus disalin ke `www`, dan tidak ada yang harus didaftarkan sebagai sumber daya dasbor: kartunya sudah ada, dengan nama **TomTom** di pemilih kartu. Sumber daya yang muncul di **Pengaturan → Dasbor → Sumber Daya** adalah milik integrasi sendiri.
 
-Semua yang digambarnya sudah ada di status milik frontend sendiri: laporan adalah entitas `geo_location`, nama entri dan mode pencariannya berasal dari registri perangkat, waktu "terakhir diperbarui" dan waktu tempuh dari sensor **Laporan** milik entri, dan apa yang masih dianggap baru dari jendela waktu milik entri sendiri. Jarak memakai sistem satuan Home Assistant Anda, km atau mil, dan angka, waktu, serta tanggal ditulis seperti yang ditentukan profil Anda - format angka, waktu, dan tanggalnya, serta zona waktunya.
+Semua yang digambarnya sudah ada di status milik frontend sendiri: laporan adalah entitas `geo_location`, nama entri dan mode pencariannya berasal dari registri perangkat, waktu "terakhir diperbarui" dan waktu tempuh dari sensor **Laporan** milik entri, dan apa yang masih dianggap baru dari jendela waktu milik entri sendiri. Jarak ditampilkan dalam km atau mil, sesuai [TomTom Pengaturan](../setup/#tomtom-pengaturan) atau sistem satuan Home Assistant Anda, dan angka, waktu, serta tanggal ditulis seperti yang ditentukan profil Anda - format angka, waktu, dan tanggalnya, serta zona waktunya.
 
 Anda bisa mencoba kartu ini, dengan editornya, di [halaman awal](../../#playground) situs ini.
 

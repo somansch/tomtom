@@ -71,6 +71,13 @@
                 "ae": "アラブ首長国連邦",
                 "gb": "イギリス"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Home Assistantの単位",
+                "km": "キロメートル",
+                "mi": "マイル"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "APIキーを変更",
                     "route_defaults": "新しいルートのデフォルト設定",
                     "quota_warning": "割り当ての警告",
-                    "sources": "データソース"
+                    "sources": "データソース",
+                    "distance_unit": "距離の単位"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "入力時とLufopをオンにしたときに確認されます。保存済みのキーは、空のままにすると保持されます。",
                     "lufop_country": "すべてのエントリがLufopに問い合わせる1つの国。無料プランではフランス、ベルギー、スイスを選べます。"
+                }
+            },
+            "distance_unit": {
+                "title": "距離の単位",
+                "description": "すべてのエントリに一度に適用されます。報告の距離、その概要とイベント、そしてカードの距離です。",
+                "data": {
+                    "distance_unit": "距離の表示"
                 }
             },
             "key": {

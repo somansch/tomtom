@@ -28,6 +28,7 @@ from .bundle import (
     async_register_card,
 )
 from .const import (
+    CONF_DISTANCE_UNIT,
     CONF_DEFAULT_START,
     CONF_LUFOP_API_KEY,
     CONF_LUFOP_COUNTRY,
@@ -61,6 +62,7 @@ from .planner import async_register as async_register_planner, route_defaults
 from .sources import active_kinds, enabled_source_keys
 from .quota import QUOTA_DATA_KEY, QuotaWatch
 from .tiles import TILE_CACHE, TILE_CLIENT, TILE_TOKEN, FlowTileView
+from .units import report_units
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -278,6 +280,7 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> b
         watch = domain[QUOTA_DATA_KEY] = QuotaWatch(hass, config_entry, await async_get_usage(hass))
         watch.start()
         domain.setdefault(_SOURCES_SIGNATURE, _sources_signature(config_entry))
+        domain.setdefault(_DISTANCE_UNIT, config_entry.options.get(CONF_DISTANCE_UNIT))
         await hass.config_entries.async_forward_entry_setups(config_entry, SETTINGS_PLATFORMS)
         return True
 
@@ -335,7 +338,7 @@ def _items_response(hass: HomeAssistant, coordinator: TomTomCoordinator, items) 
         {
             "id": item["id"],
             "type": category_key(item),
-            "summary": summary_text(item, language, hass.config.units),
+            "summary": summary_text(item, language, report_units(hass)),
             "description": item.get("description") or "",
             "road": " / ".join(item.get("roads") or []),
             "from": item.get("from") or "",
@@ -360,6 +363,8 @@ async def _async_handle_refresh(call: ServiceCall) -> ServiceResponse:
 # Where the settings entry's source settings are remembered between two
 # saves of its options - see _async_update_listener.
 _SOURCES_SIGNATURE = "sources_signature"
+# And the distance unit it last had, for the same reason.
+_DISTANCE_UNIT = "distance_unit"
 
 
 def _sources_signature(config_entry) -> tuple:
@@ -384,6 +389,14 @@ async def _async_update_listener(hass: HomeAssistant, config_entry):
         # every entry as well - a Routing request per route and an Incident
         # Details request per area, for a changed percentage.
         domain = hass.data.get(DOMAIN, {})
+        # Another distance unit asks nothing of anybody: every entry only
+        # writes what it has anew.
+        unit = config_entry.options.get(CONF_DISTANCE_UNIT)
+        if domain.get(_DISTANCE_UNIT) != unit:
+            domain[_DISTANCE_UNIT] = unit
+            for other in list(domain.values()):
+                if isinstance(other, RuntimeData) and other.coordinator is not None:
+                    other.coordinator.async_update_listeners()
         signature = _sources_signature(config_entry)
         if domain.get(_SOURCES_SIGNATURE) == signature:
             return

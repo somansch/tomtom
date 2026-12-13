@@ -23,11 +23,12 @@ Jedes Feld lässt sich später ändern. Öffne **Einstellungen → Geräte & Die
 
 ## TomTom Einstellungen
 
-**⚙ TomTom Einstellungen** ist ein Eintrag, den die Einrichtung von selbst anlegt, vor jedem Bereich und jeder Route. Unter **Konfigurieren** stehen dort vier Dinge:
+**⚙ TomTom Einstellungen** ist ein Eintrag, den die Einrichtung von selbst anlegt, vor jedem Bereich und jeder Route. Unter **Konfigurieren** stehen dort fünf Dinge:
 
 - **Der API-Key**, für jeden Eintrag – siehe [Der API-Schlüssel](../api-key/).
 - **Standard für neue Routen** – die Tage und Stunden, in denen eine Route aktuell gehalten wird, ob der Rückweg gleich mit angelegt wird, die Meldungsarten und die optionalen Einstellungen, mit denen jede neue Route beginnt, und die Entität, an der eine auf der Karte geplante Route startet.
 - **Kontingent-Warnung** – siehe [Kontingent](../quota/).
 - **Datenquellen** – siehe [Datenquellen](../data-sources/).
+- **Entfernungseinheit** – Kilometer oder Meilen für alle Einträge zugleich, egal worin Home Assistant sonst misst: die Entfernungen der Meldungen, ihre `summary`, die Ereignisse und alles auf der Karte. **Einheit von Home Assistant** ist der Standard. Der Sensor **Routenlänge** hat eine eigene Einheit, die du in den Einstellungen der Entität änderst.
 
 ![Konfigurieren am Eintrag TomTom Einstellungen: den API-Key ändern, der Standard für neue Routen, die Kontingent-Warnung und die Datenquellen](../../../assets/docs/tomtom-config.png)

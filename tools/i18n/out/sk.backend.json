@@ -241,7 +241,8 @@
         "edit_key": "Zmeniť API kľúč",
         "route_defaults": "Predvolené nastavenia nových trás",
         "quota_warning": "Upozornenie na kvótu",
-        "sources": "Zdroje údajov"
+        "sources": "Zdroje údajov",
+        "distance_unit": "Jednotka vzdialenosti"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Dokončiť nastavenie",
         "add_entry": "Pridať teraz prvú oblasť, sledovač alebo trasu"
+      }
+    },
+    "distance_unit": {
+      "title": "Jednotka vzdialenosti",
+      "description": "Pre všetky záznamy naraz: vzdialenosti v hláseniach, v ich zhrnutí a udalostiach a na karte.",
+      "data": {
+        "distance_unit": "Vzdialenosti v"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Švajčiarsko",
     "ae": "Spojené arabské emiráty",
     "gb": "Spojené kráľovstvo"
+  },
+  "distanceUnits": {
+    "auto": "Jednotka Home Assistant",
+    "km": "Kilometre",
+    "mi": "Míle"
   }
 }

@@ -71,6 +71,13 @@
                 "ae": "Zjednoczone Emiraty Arabskie",
                 "gb": "Wielka Brytania"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Jednostka Home Assistant",
+                "km": "Kilometry",
+                "mi": "Mile"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Zmień klucz API",
                     "route_defaults": "Ustawienia domyślne nowych tras",
                     "quota_warning": "Ostrzeżenie o limicie",
-                    "sources": "Źródła danych"
+                    "sources": "Źródła danych",
+                    "distance_unit": "Jednostka odległości"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Sprawdzany przy podaniu i przy włączeniu Lufop; już zapisany zostaje, gdy pole pozostanie puste.",
                     "lufop_country": "Jeden kraj, o który każdy wpis pyta Lufop - darmowy plan pozwala na Francję, Belgię i Szwajcarię."
+                }
+            },
+            "distance_unit": {
+                "title": "Jednostka odległości",
+                "description": "Dla wszystkich wpisów naraz: odległości w zgłoszeniach, w ich podsumowaniu i zdarzeniach oraz na karcie.",
+                "data": {
+                    "distance_unit": "Odległości w"
                 }
             },
             "key": {

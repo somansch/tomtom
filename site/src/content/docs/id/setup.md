@@ -23,11 +23,12 @@ Setiap kolom bisa diubah nanti. Buka **Pengaturan → Perangkat & layanan**, tem
 
 ## TomTom Pengaturan
 
-**⚙ TomTom Pengaturan** adalah entri yang dibuat penyiapan dengan sendirinya, sebelum area atau rute mana pun. **Konfigurasikan** miliknya berisi empat hal:
+**⚙ TomTom Pengaturan** adalah entri yang dibuat penyiapan dengan sendirinya, sebelum area atau rute mana pun. **Konfigurasikan** miliknya berisi lima hal:
 
 - **Kunci API**, untuk semua entri - lihat [Kunci API](../api-key/).
 - **Bawaan untuk rute baru** - hari dan jam saat rute terus diperbarui, apakah rute pulang dibuat bersamanya, jenis laporan dan pengaturan opsional yang menjadi titik awal setiap rute baru, dan entitas tempat rute yang direncanakan di kartu dimulai.
 - **Peringatan kuota** - lihat [Kuota](../quota/).
 - **Sumber data** - lihat [Sumber data](../data-sources/).
+- **Satuan jarak** - kilometer atau mil untuk semua entri sekaligus, apa pun satuan yang dipakai bagian lain Home Assistant: jarak laporan, `summary`-nya, peristiwa, dan semua yang ada di kartu. **Satuan Home Assistant** adalah bawaannya. Sensor **Panjang rute** punya satuannya sendiri, yang diubah di pengaturan entitas.
 
 ![Konfigurasikan pada entri TomTom Pengaturan: ubah kunci API, bawaan untuk rute baru, peringatan kuota, dan sumber data](../../../assets/docs/tomtom-config.png)

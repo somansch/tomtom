@@ -7,7 +7,7 @@ Integrationens eget kort. En lista som svarar på ”vad finns på min väg just
 
 Det följer med integrationen. Det finns inget att ladda ner, inget att kopiera till `www` och inget att registrera som dashboardresurs: kortet finns där, under **TomTom** i kortväljaren. Resursen som dyker upp under **Inställningar → Kontrollpaneler → Resurser** är integrationens egen.
 
-Allt det ritar finns redan i gränssnittets egna tillstånd: rapporterna är `geo_location`-entiteter, postnamnen och deras sökläge kommer från enhetsregistret, ögonblicket för ”senast uppdaterad” och restiden från postens sensor **Rapporter**, och vad som fortfarande räknas som nytt från postens eget tidsfönster. Avstånd visas i enhetssystemet i din Home Assistant, km eller miles, och tal, tider och datum skrivs så som din profil säger - dess tal-, tids- och datumformat och dess tidszon.
+Allt det ritar finns redan i gränssnittets egna tillstånd: rapporterna är `geo_location`-entiteter, postnamnen och deras sökläge kommer från enhetsregistret, ögonblicket för ”senast uppdaterad” och restiden från postens sensor **Rapporter**, och vad som fortfarande räknas som nytt från postens eget tidsfönster. Avstånd visas i km eller miles, enligt [TomTom Inställningar](../setup/#tomtom-inställningar) eller enhetssystemet i din Home Assistant, och tal, tider och datum skrivs så som din profil säger - dess tal-, tids- och datumformat och dess tidszon.
 
 Du kan prova kortet, med dess redigerare, på den här webbplatsens [startsida](../../#playground).
 

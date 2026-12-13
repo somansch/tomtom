@@ -23,11 +23,12 @@ Varje fält kan ändras senare. Öppna **Inställningar → Enheter och tjänste
 
 ## TomTom Inställningar
 
-**⚙ TomTom Inställningar** är en post som konfigurationen skapar av sig själv, före något område eller någon rutt. Dess **Konfigurera** har fyra saker:
+**⚙ TomTom Inställningar** är en post som konfigurationen skapar av sig själv, före något område eller någon rutt. Dess **Konfigurera** har fem saker:
 
 - **API-nyckeln**, för alla poster - se [API-nyckeln](../api-key/).
 - **Standardvärden för nya rutter** - dagarna och timmarna som en rutt hålls uppdaterad i, om vägen tillbaka skapas tillsammans med den, typerna av rapport och de valfria inställningarna som varje ny rutt börjar med, och entiteten som en rutt planerad på kortet börjar från.
 - **Kvotvarning** - se [Kvot](../quota/).
 - **Datakällor** - se [Datakällor](../data-sources/).
+- **Avståndsenhet** - kilometer eller miles för alla poster på en gång, vad resten av Home Assistant än mäter i: rapporternas avstånd, deras `summary`, händelserna och allt på kortet. **Home Assistants enhet** är standard. Sensorn **Ruttlängd** har en egen enhet, som ändras i entitetens inställningar.
 
 ![Konfigurera på posten TomTom Inställningar: byt API-nyckel, standardvärdena för nya rutter, kvotvarningen och datakällorna](../../../assets/docs/tomtom-config.png)

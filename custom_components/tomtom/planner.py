@@ -31,6 +31,7 @@ from .api import (
 from .geo_location import describe_report
 from .route_match import RouteLine
 from .sources import SourceError, enabled_sources, merge_sources
+from .units import report_units
 from .const import (
     CATEGORIES,
     CATEGORY_DEFAULTS,
@@ -309,7 +310,7 @@ async def _plan_reports(hass: HomeAssistant, client: TomTomClient, route: dict) 
 def _plan_report_out(hass: HomeAssistant, item: dict, line: RouteLine | None) -> dict:
     """One report of the preview, worded like an entity's, with the way
     along the route from its start."""
-    units = hass.config.units
+    units = report_units(hass)
     name, icon, attrs = describe_report(hass.config.language, units, item, "")
     metres = line.nearest((item["lat"], item["lng"]))[1] if line else 0.0
     return {

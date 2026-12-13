@@ -7,7 +7,7 @@ Integrācijas pašas kartīte. Viens saraksts, kas atbild uz jautājumu „kas p
 
 Tā nāk līdzi integrācijai. Nekas nav jālejupielādē, nekas nav jākopē uz `www` un nekas nav jāreģistrē kā infopaneļa resurss: kartīte jau ir kartīšu atlasītājā ar nosaukumu **TomTom**. Resurss, kas redzams sadaļā **Konfigurācija → Infopaneļi → Resursi**, pieder integrācijai.
 
-Viss, ko tā zīmē, jau ir lietotāja saskarnes stāvoklī: ziņojumi ir `geo_location` entītijas, ierakstu nosaukumi un to meklēšanas režīms nāk no ierīču reģistra, pēdējās atjaunināšanas brīdis un brauciena laiks no ieraksta sensora **Ziņojumi**, un tas, kas vēl skaitās jauns, no ieraksta paša laika loga. Attālumi ir tavas Home Assistant mērvienību sistēmā, km vai jūdzēs, un skaitļi, laiki un datumi ir rakstīti tā, kā nosaka tavs profils – tā skaitļu, laika un datuma formāts un laika josla.
+Viss, ko tā zīmē, jau ir lietotāja saskarnes stāvoklī: ziņojumi ir `geo_location` entītijas, ierakstu nosaukumi un to meklēšanas režīms nāk no ierīču reģistra, pēdējās atjaunināšanas brīdis un brauciena laiks no ieraksta sensora **Ziņojumi**, un tas, kas vēl skaitās jauns, no ieraksta paša laika loga. Attālumi ir km vai jūdzēs, kā iestatīts ierakstā [TomTom Iestatījumi](../setup/#tomtom-iestatījumi) vai pēc tavas Home Assistant mērvienību sistēmas, un skaitļi, laiki un datumi ir rakstīti tā, kā nosaka tavs profils – tā skaitļu, laika un datuma formāts un laika josla.
 
 Kartīti ar tās redaktoru vari izmēģināt šīs vietnes [sākumlapā](../../#playground).
 

@@ -7,7 +7,7 @@ Cardul propriu al integrării. O singură listă care răspunde la „ce e pe dr
 
 Vine cu integrarea. Nu e nimic de descărcat, nimic de copiat în `www` și nimic de înregistrat ca resursă de dashboard: cardul este acolo, la **TomTom** în selectorul de carduri. Resursa care apare în **Configurare → Tablouri de bord → Resurse** este cea proprie a integrării.
 
-Tot ce desenează se află deja în starea frontendului: rapoartele sunt entități `geo_location`, numele intrărilor și modul lor de căutare vin din registrul dispozitivelor, momentul „ultimei actualizări” și timpul de călătorie din senzorul **Rapoarte** al intrării, iar ce contează încă drept nou din fereastra proprie a intrării. Distanțele vin în sistemul de unități al Home Assistant, km sau mile, iar numerele, orele și datele sunt scrise așa cum spune profilul tău - formatul lui de număr, oră și dată și fusul lui orar.
+Tot ce desenează se află deja în starea frontendului: rapoartele sunt entități `geo_location`, numele intrărilor și modul lor de căutare vin din registrul dispozitivelor, momentul „ultimei actualizări” și timpul de călătorie din senzorul **Rapoarte** al intrării, iar ce contează încă drept nou din fereastra proprie a intrării. Distanțele vin în km sau mile, după cum e setat în [TomTom Setări](../setup/#tomtom-setări) sau după sistemul de unități al Home Assistant, iar numerele, orele și datele sunt scrise așa cum spune profilul tău - formatul lui de număr, oră și dată și fusul lui orar.
 
 Poți încerca cardul, cu editorul lui, pe [pagina de start](../../#playground) a acestui site.
 

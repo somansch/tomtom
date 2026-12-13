@@ -23,11 +23,12 @@ Hvert felt kan endres senere. Åpne **Innstillinger → Enheter og tjenester**, 
 
 ## TomTom Innstillinger
 
-**⚙ TomTom Innstillinger** er en oppføring oppsettet lager av seg selv, før noe område eller noen rute. **Konfigurer** på den har fire ting:
+**⚙ TomTom Innstillinger** er en oppføring oppsettet lager av seg selv, før noe område eller noen rute. **Konfigurer** på den har fem ting:
 
 - **API-nøkkelen**, for alle oppføringer – se [API-nøkkelen](../api-key/).
 - **Standardverdier for nye ruter** – dagene og timene en rute holdes oppdatert i, om returen opprettes sammen med den, typene melding og de valgfrie innstillingene hver ny rute starter med, og entiteten en rute planlagt på kortet starter fra.
 - **Kvotevarsel** – se [Kvote](../quota/).
 - **Datakilder** – se [Datakilder](../data-sources/).
+- **Avstandsenhet** – kilometer eller miles for alle oppføringer på én gang, uansett hva resten av Home Assistant måler i: avstandene i meldingene, `summary`, hendelsene og alt på kortet. **Enheten til Home Assistant** er standarden. Sensoren **Rutelengde** har sin egen enhet, som endres i innstillingene til entiteten.
 
 ![Konfigurer på oppføringen TomTom Innstillinger: bytt API-nøkkel, standardverdiene for nye ruter, kvotevarselet og datakildene](../../../assets/docs/tomtom-config.png)

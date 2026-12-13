@@ -32,7 +32,11 @@ from .api import (
 )
 from .planner import route_defaults
 from .sources import LufopKeyError, async_check_lufop_key
+from .units import report_units
 from .const import (
+    CONF_DISTANCE_UNIT,
+    DISTANCE_UNIT_AUTO,
+    DISTANCE_UNITS,
     CONF_API_KEY,
     CONF_DEFAULT_START,
     CONF_LUFOP_QUOTA_THRESHOLD,
@@ -816,8 +820,8 @@ class _LiveRouteSteps:
                 "destination": self._route_destination.get("label", ""),
                 "vias": str(len(self._route_vias or [])),
                 "distance": (
-                    f"{self.hass.config.units.length(distance, UnitOfLength.METERS):.1f} "
-                    f"{self.hass.config.units.length_unit}"
+                    f"{report_units(self.hass).length(distance, UnitOfLength.METERS):.1f} "
+                    f"{report_units(self.hass).length_unit}"
                     if distance is not None
                     else "?"
                 ),
@@ -1054,7 +1058,7 @@ class TomTomOptionsFlow(_KeyStep, _LiveRouteSteps, OptionsFlow):
             # longer offer since it is the installation's, and the
             # defaults every new route starts from.
             return self.async_show_menu(
-                step_id="init", menu_options=["edit_key", "route_defaults", "quota_warning", "sources"]
+                step_id="init", menu_options=["edit_key", "route_defaults", "quota_warning", "sources", "distance_unit"]
             )
         if mode == SEARCH_MODE_ROUTE_LIVE:
             self._route_load_saved()
@@ -1139,6 +1143,23 @@ class TomTomOptionsFlow(_KeyStep, _LiveRouteSteps, OptionsFlow):
             last_step=True,
             description_placeholders={"lufop_url": LUFOP_SIGNUP_URL},
         )
+
+    async def async_step_distance_unit(self, user_input=None):
+        """Kilometres or miles, for every entry and the card at once."""
+        options = dict(self.config_entry.options)
+        if user_input is not None:
+            options[CONF_DISTANCE_UNIT] = user_input[CONF_DISTANCE_UNIT]
+            return self.async_create_entry(title="", data=options)
+        schema = vol.Schema(
+            {
+                vol.Required(
+                    CONF_DISTANCE_UNIT, default=options.get(CONF_DISTANCE_UNIT) or DISTANCE_UNIT_AUTO
+                ): selector(
+                    {"select": {"options": DISTANCE_UNITS, "translation_key": "distance_unit", "mode": "list"}}
+                ),
+            }
+        )
+        return self.async_show_form(step_id="distance_unit", data_schema=schema, last_step=True)
 
     async def async_step_quota_warning(self, user_input=None):
         """Two sections, both folded until opened: TomTom's month on top -

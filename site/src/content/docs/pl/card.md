@@ -7,7 +7,7 @@ Własna karta integracji. Jedna lista, która odpowiada na pytanie „co jest te
 
 Jest dostarczana z integracją. Nie trzeba niczego pobierać, niczego kopiować do `www` ani rejestrować jako zasobu dashboardu: karta jest po prostu dostępna pod nazwą **TomTom** w wyborze kart. Zasób, który pojawia się w **Ustawienia → Panele → Zasoby**, należy do integracji.
 
-Wszystko, co rysuje, jest już w stanie interfejsu: zgłoszenia to encje `geo_location`, nazwy wpisów i ich tryb wyszukiwania pochodzą z rejestru urządzeń, chwila ostatniej aktualizacji i czas przejazdu z sensora **Zgłoszenia** wpisu, a to, co liczy się jeszcze jako nowe, z własnego okna czasowego wpisu. Odległości są w systemie jednostek twojego Home Assistant, w km lub milach, a liczby, godziny i daty są zapisane tak, jak mówi twój profil – według jego formatu liczb, godziny i daty oraz strefy czasowej.
+Wszystko, co rysuje, jest już w stanie interfejsu: zgłoszenia to encje `geo_location`, nazwy wpisów i ich tryb wyszukiwania pochodzą z rejestru urządzeń, chwila ostatniej aktualizacji i czas przejazdu z sensora **Zgłoszenia** wpisu, a to, co liczy się jeszcze jako nowe, z własnego okna czasowego wpisu. Odległości są w km lub milach, zgodnie z [TomTom Ustawienia](../setup/#tomtom-ustawienia) albo z systemem jednostek twojego Home Assistant, a liczby, godziny i daty są zapisane tak, jak mówi twój profil – według jego formatu liczb, godziny i daty oraz strefy czasowej.
 
 Kartę razem z edytorem możesz wypróbować na [stronie startowej](../../#playground) tej witryny.
 

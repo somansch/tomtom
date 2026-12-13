@@ -241,7 +241,8 @@
         "edit_key": "Canvia la clau d'API",
         "route_defaults": "Valors per defecte per a rutes noves",
         "quota_warning": "Avís de quota",
-        "sources": "Fonts de dades"
+        "sources": "Fonts de dades",
+        "distance_unit": "Unitat de distància"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Acaba la configuració",
         "add_entry": "Afegeix ara la primera àrea, rastrejador o ruta"
+      }
+    },
+    "distance_unit": {
+      "title": "Unitat de distància",
+      "description": "Per a totes les entrades alhora: les distàncies de les incidències, del seu resum i dels seus esdeveniments, i de la targeta.",
+      "data": {
+        "distance_unit": "Distàncies en"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Suïssa",
     "ae": "Emirats Àrabs Units",
     "gb": "Regne Unit"
+  },
+  "distanceUnits": {
+    "auto": "Unitat de Home Assistant",
+    "km": "Quilòmetres",
+    "mi": "Milles"
   }
 }

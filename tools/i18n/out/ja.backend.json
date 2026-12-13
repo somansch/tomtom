@@ -241,7 +241,8 @@
         "edit_key": "APIキーを変更",
         "route_defaults": "新しいルートのデフォルト設定",
         "quota_warning": "割り当ての警告",
-        "sources": "データソース"
+        "sources": "データソース",
+        "distance_unit": "距離の単位"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "セットアップを完了",
         "add_entry": "最初のエリア、トラッカー、またはルートを今すぐ追加"
+      }
+    },
+    "distance_unit": {
+      "title": "距離の単位",
+      "description": "すべてのエントリに一度に適用されます。報告の距離、その概要とイベント、そしてカードの距離です。",
+      "data": {
+        "distance_unit": "距離の表示"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "スイス",
     "ae": "アラブ首長国連邦",
     "gb": "イギリス"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistantの単位",
+    "km": "キロメートル",
+    "mi": "マイル"
   }
 }

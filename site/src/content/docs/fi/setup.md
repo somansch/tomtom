@@ -23,11 +23,12 @@ Jokaista kenttää voi muuttaa myöhemmin. Avaa **Asetukset → Laitteet & palve
 
 ## TomTom Asetukset
 
-**⚙ TomTom Asetukset** on merkintä, jonka määritys luo itse ennen ensimmäistäkään aluetta tai reittiä. Sen kohdassa **Määrittele** on neljä asiaa:
+**⚙ TomTom Asetukset** on merkintä, jonka määritys luo itse ennen ensimmäistäkään aluetta tai reittiä. Sen kohdassa **Määrittele** on viisi asiaa:
 
 - **API-avain**, jokaiselle merkinnälle - katso [API-avain](../api-key/).
 - **Uusien reittien oletukset** - päivät ja tunnit, joina reitti pidetään ajan tasalla, luodaanko paluumatka sen mukana, ilmoitustyypit ja valinnaiset asetukset, joista jokainen uusi reitti alkaa, sekä entiteetti, josta kortilla suunniteltu reitti lähtee.
 - **Kiintiövaroitus** - katso [Kiintiö](../quota/).
 - **Tietolähteet** - katso [Tietolähteet](../data-sources/).
+- **Etäisyyden yksikkö** - kilometrit tai mailit kaikille kohteille kerralla, mittasipa muu Home Assistant missä tahansa: ilmoitusten etäisyydet, niiden `summary`, tapahtumat ja kaikki kortilla. **Home Assistantin yksikkö** on oletus. Sensorilla **Reitin pituus** on oma yksikkönsä, joka vaihdetaan entiteetin asetuksissa.
 
 ![Määrittele-valikko merkinnässä TomTom Asetukset: vaihda API-avain, uusien reittien oletukset, kiintiövaroitus ja tietolähteet](../../../assets/docs/tomtom-config.png)

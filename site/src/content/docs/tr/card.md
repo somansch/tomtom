@@ -7,7 +7,7 @@ Entegrasyonun kendi kartı. Girdi başına "şu anda yolumda ne var" sorusunu ya
 
 Entegrasyonla birlikte gelir. İndirilecek, `www` içine kopyalanacak veya kontrol paneli kaynağı olarak kaydedilecek bir şey yoktur: kart orada, kart seçicide **TomTom** altındadır. **Ayarlar → Kontrol panelleri → Kaynaklar** altında görünen kaynak entegrasyonun kendisininkidir.
 
-Çizdiği her şey zaten arayüzün kendi durumundadır: bildirimler `geo_location` varlıklarıdır, girdi adları ve arama modları cihaz kaydından, "son güncelleme" anı ve yolculuk süresi girdinin **Bildirimler** sensöründen, hâlâ yeni sayılanlar ise girdinin kendi süresinden gelir. Mesafeler Home Assistant'ınızın birim sisteminde, km veya mil olarak gelir; sayılar, saatler ve tarihler profilinizin söylediği gibi yazılır - onun sayı, saat ve tarih biçimi ve saat dilimiyle.
+Çizdiği her şey zaten arayüzün kendi durumundadır: bildirimler `geo_location` varlıklarıdır, girdi adları ve arama modları cihaz kaydından, "son güncelleme" anı ve yolculuk süresi girdinin **Bildirimler** sensöründen, hâlâ yeni sayılanlar ise girdinin kendi süresinden gelir. Mesafeler [TomTom Ayarlar](../setup/#tomtom-ayarlar) altında ayarlandığı gibi ya da Home Assistant'ınızın birim sistemine göre km veya mil olarak gelir; sayılar, saatler ve tarihler profilinizin söylediği gibi yazılır - onun sayı, saat ve tarih biçimi ve saat dilimiyle.
 
 Kartı, düzenleyicisiyle birlikte, bu sitenin [başlangıç sayfasında](../../#playground) deneyebilirsiniz.
 

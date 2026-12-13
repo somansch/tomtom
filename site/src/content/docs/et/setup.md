@@ -23,11 +23,12 @@ Iga välja saab hiljem muuta. Ava **Seaded → Seadmed ja teenused**, leia kirje
 
 ## TomTom Seaded
 
-**⚙ TomTom Seaded** on kirje, mille seadistamine loob ise, enne ühtegi ala või marsruuti. Selle **Seadista** all on neli asja:
+**⚙ TomTom Seaded** on kirje, mille seadistamine loob ise, enne ühtegi ala või marsruuti. Selle **Seadista** all on viis asja:
 
 - **API võti** kõigi kirjete jaoks – vaata [API võti](../api-key/).
 - **Uute marsruutide vaikeväärtused** – päevad ja tunnid, mil marsruuti ajakohasena hoitakse, kas koos sellega luuakse ka tagasitee, teateliigid ja valikulised seaded, millega iga uus marsruut algab, ning olem, millest kaardil planeeritud marsruut algab.
 - **Kvoodihoiatus** – vaata [Kvoot](../quota/).
 - **Andmeallikad** – vaata [Andmeallikad](../data-sources/).
+- **Kauguse ühik** – kilomeetrid või miilid kõigi kirjete jaoks korraga, ükskõik milles ülejäänud Home Assistant mõõdab: teadete kaugused, nende `summary`, sündmused ja kõik kaardil. **Home Assistanti ühik** on vaikimisi. Anduril **Marsruudi pikkus** on oma ühik, mida muudetakse olemi seadetes.
 
 ![Kirje TomTom Seaded nupp Seadista: API võtme, uute marsruutide vaikeväärtuste, kvoodihoiatuse ja andmeallikate muutmine](../../../assets/docs/tomtom-config.png)

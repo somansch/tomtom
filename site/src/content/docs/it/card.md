@@ -7,7 +7,7 @@ La scheda propria dell'integrazione. Un solo elenco che risponde a "cosa c'è ad
 
 È inclusa nell'integrazione. Non c'è nulla da scaricare, nulla da copiare in `www` e nulla da registrare come risorsa della dashboard: la scheda è lì, sotto **TomTom** nel selettore delle schede. La risorsa che compare in **Impostazioni → Plance → Risorse** è quella dell'integrazione stessa.
 
-Tutto ciò che disegna è già nello stato del frontend: le segnalazioni sono entità `geo_location`, i nomi delle voci e la loro modalità di ricerca vengono dal registro dei dispositivi, il momento dell'ultimo aggiornamento e il tempo di percorrenza dal sensore **Segnalazioni** della voce, e ciò che conta ancora come nuovo dalla finestra propria della voce. Le distanze sono nel sistema di unità del tuo Home Assistant, km o miglia, e numeri, ore e date sono scritti come indica il tuo profilo - il suo formato di numeri, ora e data, e il suo fuso orario.
+Tutto ciò che disegna è già nello stato del frontend: le segnalazioni sono entità `geo_location`, i nomi delle voci e la loro modalità di ricerca vengono dal registro dei dispositivi, il momento dell'ultimo aggiornamento e il tempo di percorrenza dal sensore **Segnalazioni** della voce, e ciò che conta ancora come nuovo dalla finestra propria della voce. Le distanze sono in km o miglia, come impostato in [TomTom Impostazioni](../setup/#tomtom-impostazioni) o secondo il sistema di unità del tuo Home Assistant, e numeri, ore e date sono scritti come indica il tuo profilo - il suo formato di numeri, ora e data, e il suo fuso orario.
 
 Puoi provare la scheda, con il suo editor, nella [pagina iniziale](../../#playground) di questo sito.
 

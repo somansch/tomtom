@@ -23,11 +23,12 @@ Każde pole można później zmienić. Otwórz **Ustawienia → Urządzenia oraz
 
 ## TomTom Ustawienia
 
-**⚙ TomTom Ustawienia** to wpis, który konfiguracja tworzy sama, przed jakimkolwiek obszarem lub trasą. Jego **Konfiguruj** zawiera cztery rzeczy:
+**⚙ TomTom Ustawienia** to wpis, który konfiguracja tworzy sama, przed jakimkolwiek obszarem lub trasą. Jego **Konfiguruj** zawiera pięć rzeczy:
 
 - **Klucz API**, dla wszystkich wpisów – zobacz [Klucz API](../api-key/).
 - **Ustawienia domyślne nowych tras** – dni i godziny, w których trasa jest aktualizowana, czy razem z nią powstaje droga powrotna, rodzaje zgłoszeń i ustawienia opcjonalne, od których zaczyna każda nowa trasa, oraz encja, od której zaczyna się trasa planowana na karcie.
 - **Ostrzeżenie o limicie** – zobacz [Limit](../quota/).
 - **Źródła danych** – zobacz [Źródła danych](../data-sources/).
+- **Jednostka odległości** – kilometry lub mile dla wszystkich wpisów naraz, niezależnie od tego, w czym mierzy reszta Home Assistant: odległości zgłoszeń, ich `summary`, zdarzenia i wszystko na karcie. **Jednostka Home Assistant** to ustawienie domyślne. Sensor **Długość trasy** ma własną jednostkę, zmienianą w ustawieniach encji.
 
 ![Konfiguruj na wpisie TomTom Ustawienia: zmiana klucza API, ustawienia domyślne nowych tras, ostrzeżenie o limicie i źródła danych](../../../assets/docs/tomtom-config.png)

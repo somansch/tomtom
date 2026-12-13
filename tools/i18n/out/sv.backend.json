@@ -241,7 +241,8 @@
         "edit_key": "Byt API-nyckel",
         "route_defaults": "Standardvärden för nya rutter",
         "quota_warning": "Kvotvarning",
-        "sources": "Datakällor"
+        "sources": "Datakällor",
+        "distance_unit": "Avståndsenhet"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Slutför konfigurationen",
         "add_entry": "Lägg till det första området, den första spåraren eller rutten nu"
+      }
+    },
+    "distance_unit": {
+      "title": "Avståndsenhet",
+      "description": "För alla poster på en gång: avstånden i rapporterna, i deras sammanfattning och händelser och på kortet.",
+      "data": {
+        "distance_unit": "Avstånd i"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Schweiz",
     "ae": "Förenade Arabemiraten",
     "gb": "Storbritannien"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistants enhet",
+    "km": "Kilometer",
+    "mi": "Miles"
   }
 }

@@ -241,7 +241,8 @@
         "edit_key": "Change the API key",
         "route_defaults": "Defaults for new routes",
         "quota_warning": "Quota warning",
-        "sources": "Data sources"
+        "sources": "Data sources",
+        "distance_unit": "Distance unit"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Finish setup",
         "add_entry": "Add the first area, tracker or route now"
+      }
+    },
+    "distance_unit": {
+      "title": "Distance unit",
+      "description": "For every entry at once: the distances in the reports, in their summary and events, and on the card.",
+      "data": {
+        "distance_unit": "Distances in"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Switzerland",
     "ae": "United Arab Emirates",
     "gb": "United Kingdom"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistant's unit",
+    "km": "Kilometres",
+    "mi": "Miles"
   }
 }

@@ -241,7 +241,8 @@
         "edit_key": "Skift API-nøglen",
         "route_defaults": "Standardværdier for nye ruter",
         "quota_warning": "Kvoteadvarsel",
-        "sources": "Datakilder"
+        "sources": "Datakilder",
+        "distance_unit": "Afstandsenhed"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Afslut opsætningen",
         "add_entry": "Tilføj det første område, den første tracker eller rute nu"
+      }
+    },
+    "distance_unit": {
+      "title": "Afstandsenhed",
+      "description": "For alle poster på én gang: afstandene i meldingerne, i deres opsummering og hændelser og på kortet.",
+      "data": {
+        "distance_unit": "Afstande i"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Schweiz",
     "ae": "De Forenede Arabiske Emirater",
     "gb": "Storbritannien"
+  },
+  "distanceUnits": {
+    "auto": "Home Assistants enhed",
+    "km": "Kilometer",
+    "mi": "Miles"
   }
 }

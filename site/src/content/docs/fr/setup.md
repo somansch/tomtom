@@ -23,11 +23,12 @@ Chaque champ peut être modifié plus tard. Ouvrez **Paramètres → Appareils e
 
 ## TomTom Paramètres
 
-**⚙ TomTom Paramètres** est une entrée que la configuration crée d'elle-même, avant tout secteur ou itinéraire. Son **Configurer** propose quatre choses :
+**⚙ TomTom Paramètres** est une entrée que la configuration crée d'elle-même, avant tout secteur ou itinéraire. Son **Configurer** propose cinq choses :
 
 - **La clé API**, pour toutes les entrées - voir [La clé API](../api-key/).
 - **Valeurs par défaut des nouveaux itinéraires** - les jours et les heures où un itinéraire est tenu à jour, si le retour est créé avec lui, les types de signalement et les paramètres facultatifs avec lesquels chaque nouvel itinéraire commence, et l'entité dont part un itinéraire planifié sur la carte.
 - **Alerte de quota** - voir [Quota](../quota/).
 - **Sources de données** - voir [Sources de données](../data-sources/).
+- **Unité de distance** - kilomètres ou miles pour toutes les entrées à la fois, quelle que soit l'unité du reste de Home Assistant : les distances des signalements, leur `summary`, les événements et tout ce qui figure sur la carte. **Unité de Home Assistant** est la valeur par défaut. Le capteur **Longueur de l'itinéraire** a sa propre unité, à changer dans les paramètres de l'entité.
 
 ![Configurer sur l'entrée TomTom Paramètres : changer la clé API, les valeurs par défaut des nouveaux itinéraires, l'alerte de quota et les sources de données](../../../assets/docs/tomtom-config.png)

@@ -71,6 +71,13 @@
                 "ae": "Emirats Àrabs Units",
                 "gb": "Regne Unit"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "Unitat de Home Assistant",
+                "km": "Quilòmetres",
+                "mi": "Milles"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Canvia la clau d'API",
                     "route_defaults": "Valors per defecte per a rutes noves",
                     "quota_warning": "Avís de quota",
-                    "sources": "Fonts de dades"
+                    "sources": "Fonts de dades",
+                    "distance_unit": "Unitat de distància"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Es comprova quan s'introdueix i quan s'activa Lufop; una de ja desada es conserva deixant el camp buit.",
                     "lufop_country": "L'únic país pel qual cada entrada pregunta a Lufop - el pla gratuït permet França, Bèlgica i Suïssa."
+                }
+            },
+            "distance_unit": {
+                "title": "Unitat de distància",
+                "description": "Per a totes les entrades alhora: les distàncies de les incidències, del seu resum i dels seus esdeveniments, i de la targeta.",
+                "data": {
+                    "distance_unit": "Distàncies en"
                 }
             },
             "key": {

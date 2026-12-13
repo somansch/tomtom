@@ -71,6 +71,13 @@
                 "ae": "Egyesült Arab Emírségek",
                 "gb": "Egyesült Királyság"
             }
+        },
+        "distance_unit": {
+            "options": {
+                "auto": "A Home Assistant mértékegysége",
+                "km": "Kilométer",
+                "mi": "Mérföld"
+            }
         }
     },
     "device": {
@@ -560,7 +567,8 @@
                     "edit_key": "Az API-kulcs módosítása",
                     "route_defaults": "Alapértelmezések az új útvonalakhoz",
                     "quota_warning": "Kvótafigyelmeztetés",
-                    "sources": "Adatforrások"
+                    "sources": "Adatforrások",
+                    "distance_unit": "Távolság mértékegysége"
                 }
             },
             "route_defaults": {
@@ -674,6 +682,13 @@
                 "data_description": {
                     "lufop_api_key": "Ellenőrzésre kerül, amikor megadod, és amikor a Lufop bekapcsol; a már mentett kulcs megmarad, ha üresen hagyod a mezőt.",
                     "lufop_country": "Az az egy ország, amelyre minden bejegyzés a Lufopnál kérdez - az ingyenes csomag Franciaországot, Belgiumot és Svájcot engedi."
+                }
+            },
+            "distance_unit": {
+                "title": "Távolság mértékegysége",
+                "description": "Minden bejegyzésre egyszerre: a távolságok a jelentésekben, azok összefoglalójában és eseményeiben, valamint a kártyán.",
+                "data": {
+                    "distance_unit": "Távolságok"
                 }
             },
             "key": {

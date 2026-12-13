@@ -7,7 +7,7 @@ Vlastná karta integrácie. Jeden zoznam, ktorý pre každý záznam odpovedá n
 
 Je súčasťou integrácie. Nič sa nesťahuje, nič sa nekopíruje do `www` a nič sa neregistruje ako prostriedok panela: karta je tam, pod **TomTom** vo výbere kariet. Prostriedok, ktorý sa objaví v **Nastavenia → Panely → Prostriedky**, patrí samotnej integrácii.
 
-Všetko, čo kreslí, už je vo vlastnom stave frontendu: hlásenia sú entity `geo_location`, názvy záznamov a ich režim hľadania pochádzajú z registra zariadení, okamih poslednej aktualizácie a čas jazdy zo senzora **Hlásenia** záznamu a to, čo sa ešte počíta ako nové, z vlastného okna záznamu. Vzdialenosti sú v sústave jednotiek vášho Home Assistant, km alebo míle, a čísla, časy a dátumy sa píšu tak, ako hovorí váš profil - jeho formát čísel, času a dátumu a jeho časové pásmo.
+Všetko, čo kreslí, už je vo vlastnom stave frontendu: hlásenia sú entity `geo_location`, názvy záznamov a ich režim hľadania pochádzajú z registra zariadení, okamih poslednej aktualizácie a čas jazdy zo senzora **Hlásenia** záznamu a to, čo sa ešte počíta ako nové, z vlastného okna záznamu. Vzdialenosti sú v km alebo míľach, podľa [TomTom Nastavenia](../setup/#tomtom-nastavenia) alebo podľa sústavy jednotiek vášho Home Assistant, a čísla, časy a dátumy sa píšu tak, ako hovorí váš profil - jeho formát čísel, času a dátumu a jeho časové pásmo.
 
 Kartu aj s jej editorom si môžete vyskúšať na [úvodnej stránke](../../#playground) tohto webu.
 

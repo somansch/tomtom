@@ -241,7 +241,8 @@
         "edit_key": "Ubah kunci API",
         "route_defaults": "Bawaan untuk rute baru",
         "quota_warning": "Peringatan kuota",
-        "sources": "Sumber data"
+        "sources": "Sumber data",
+        "distance_unit": "Satuan jarak"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Selesaikan penyiapan",
         "add_entry": "Tambahkan area, pelacak atau rute pertama sekarang"
+      }
+    },
+    "distance_unit": {
+      "title": "Satuan jarak",
+      "description": "Untuk semua entri sekaligus: jarak dalam laporan, dalam ringkasan dan peristiwanya, serta di kartu.",
+      "data": {
+        "distance_unit": "Jarak dalam"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Swiss",
     "ae": "Uni Emirat Arab",
     "gb": "Britania Raya"
+  },
+  "distanceUnits": {
+    "auto": "Satuan Home Assistant",
+    "km": "Kilometer",
+    "mi": "Mil"
   }
 }

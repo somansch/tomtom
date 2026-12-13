@@ -241,7 +241,8 @@
         "edit_key": "Zmień klucz API",
         "route_defaults": "Ustawienia domyślne nowych tras",
         "quota_warning": "Ostrzeżenie o limicie",
-        "sources": "Źródła danych"
+        "sources": "Źródła danych",
+        "distance_unit": "Jednostka odległości"
       }
     },
     "route_defaults": {
@@ -301,6 +302,13 @@
       "menu": {
         "finish": "Zakończ konfigurację",
         "add_entry": "Dodaj teraz pierwszy obszar, lokalizator lub trasę"
+      }
+    },
+    "distance_unit": {
+      "title": "Jednostka odległości",
+      "description": "Dla wszystkich wpisów naraz: odległości w zgłoszeniach, w ich podsumowaniu i zdarzeniach oraz na karcie.",
+      "data": {
+        "distance_unit": "Odległości w"
       }
     }
   },
@@ -397,5 +405,10 @@
     "ch": "Szwajcaria",
     "ae": "Zjednoczone Emiraty Arabskie",
     "gb": "Wielka Brytania"
+  },
+  "distanceUnits": {
+    "auto": "Jednostka Home Assistant",
+    "km": "Kilometry",
+    "mi": "Mile"
   }
 }
