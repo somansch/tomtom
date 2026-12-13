@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom – integrasjon for Home Assistant",
+    "description": "Prøv dashbordkortet til integrasjonen TomTom for Home Assistant: det ekte kortet, på veiene i en oppdiktet by."
+  },
+  "nav": {
+    "label": "Seksjoner",
+    "try": "Prøv kortet live",
+    "install": "Installasjon",
+    "theme": "Bytt mellom lyst og mørkt",
+    "language": "Språket på denne siden",
+    "docs": "Dokumentasjon"
+  },
+  "suggest": {
+    "text": "Denne siden finnes også på norsk bokmål.",
+    "go": "Bytt",
+    "close": "Lukk"
+  },
+  "hero": {
+    "eyebrow": "Integrasjon for Home Assistant",
+    "title_before": "Hva som skjer på veien, ",
+    "title_em": "før du drar",
+    "title_after": ".",
+    "lede": "TomToms trafikkmeldinger og reisetiden på arbeidsveien din i Home Assistant: som sensorer, som varsler og på et kort med kart.",
+    "marketplace": "Åpne i Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Arbeidsveien din, akkurat nå",
+        "TomTom beregner ruten din på nytt ved hver henting: den raskeste veien i øyeblikket, minuttene den tar og hvor mange av dem som er trafikk."
+      ],
+      [
+        "13 typer",
+        "Hver melding på veien",
+        "Køer, stengte veier, veiarbeid, ulykker, havarerte kjøretøy og været på veien – hver type er en egen bryter."
+      ],
+      [
+        "+9",
+        "Få beskjed når noe er nytt",
+        "Blåkopien som følger med, sender et varsel, leser det opp eller lister opp alt som er meldt. Uten YAML."
+      ],
+      [
+        "A → B",
+        "Planlegg en rute på kortet",
+        "Velg start, stopp og destinasjon, se veien med trafikken på den, og lagre den som en rute."
+      ],
+      [
+        "1 nøkkel",
+        "En gratis API-nøkkel er nok",
+        "Ingen betalingsmåte kreves. Integrasjonen teller hver forespørsel og varsler før månedens kvote tar slutt."
+      ],
+      [
+        "Uten YAML",
+        "Gjør kortet til ditt eget",
+        "Hver farge, skrift, hvert symbol og hver bakgrunn stilles inn i kortets visuelle editor. Uten YAML og uten card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Lekeplass",
+    "title": "Endre det. Fyll veiene. Se det følge med.",
+    "text": "Til venstre står kortets egen visuelle editor, med alle valgene det har – uten YAML og uten card-mod. Den andre fanen er trafikken: hvor fulle veiene er, hva som står i veien, og hva kortet viser når TomTom ikke svarer.",
+    "tab_editor": "Korteditor",
+    "tab_station": "Trafikk",
+    "editor_hint": "Dette er kortets egen editor, slik Home Assistant viser den. Opplastede bilder blir i nettleseren din.",
+    "wrong": "Hva som skjer",
+    "ha_language": "Språket i Home Assistant",
+    "tip": "Klikk på en melding for å finne den på kartet. I nedtrekksmenyen øverst bytter du til byen eller planlegger en ny rute – som adresse kan du prøve «Ferry Hill», «Station» eller «Millbrook».",
+    "yaml_head": "Det dashbordet lagrer",
+    "reset": "Tilbakestill",
+    "copy": "Kopier",
+    "yaml_note": "Bare det du har endret. Alt annet følger kortets standardverdier, slik at en senere versjon kan forbedre dem.",
+    "note": "Kortet på denne siden er filen integrasjonen leverer. Byen, veiene, trafikken og meldingene er oppdiktet, og kartet tegnes i nettleseren din: verken TomTom, blitzer.de eller Lufop blir spurt om noe.",
+    "format": "Format",
+    "traffic": "Hvor fulle veiene er",
+    "sources": "Flere kilder",
+    "units": "Avstander i"
+  },
+  "scenarios": {
+    "rush": [
+      "Morgenrush",
+      "En kø og en ulykke på motorveien. Den er likevel den raskeste veien."
+    ],
+    "quiet": [
+      "Rolige veier",
+      "Nesten ingen trafikk. Bare et veiarbeid og en stengt gate er igjen."
+    ],
+    "closure": [
+      "Motorveien stengt",
+      "Motorveien er stengt etter en ulykke. Arbeidsveien går gjennom byen."
+    ],
+    "quota": [
+      "Kvoten brukt opp",
+      "Det er ingen Incident Details-forespørsler igjen. Ruten beholder meldingene sine, uten detaljene; byen viser bare meldingene fra de andre kildene."
+    ],
+    "failed": [
+      "Ikke noe svar",
+      "Den siste oppdateringen mislyktes. Kortet sier det og beholder meldingene fra før."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installer",
+    "title": "Fire steg til kortet.",
+    "steps": [
+      [
+        "Installer integrasjonen",
+        "Gjennom Marketplace (HACS), der den står i standardlisten, eller for hånd."
+      ],
+      [
+        "Skaff en gratis API-nøkkel",
+        "Registrer deg på developer.tomtom.com. Nøkkelen ligger klar i dashbordet der, og du blir ikke bedt om noen betalingsmåte."
+      ],
+      [
+        "Legg til et område eller en rute",
+        "{settings} → {devices_services} → {add_integration}: søk etter TomTom, lim inn nøkkelen og velg hva som skal følges."
+      ],
+      [
+        "Sett kortet på et dashbord",
+        "{add_card} → TomTom. Alt på denne siden stilles inn i den visuelle editoren."
+      ]
+    ],
+    "docs": "Les dokumentasjonen"
+  },
+  "foot": {
+    "unofficial": "Uoffisiell.",
+    "disclaimer": "Ikke tilknyttet, godkjent av eller støttet av TomTom, blitzer.de eller Lufop. «TomTom» og logoen er varemerker som tilhører TomTom International B.V.",
+    "simulated": "Byen på denne siden er oppdiktet: veiene, trafikken og meldingene er funnet på. Ingen data forlater nettleseren din.",
+    "more": "Flere integrasjoner:",
+    "more_text": "Ta en titt på {hub} for å utforske de andre integrasjonene mine.",
+    "thanks": "Hvis en av integrasjonene mine har hjulpet deg, blir jeg glad for en kaffe eller en øl.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopiert"
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom i gang",
+      "features": "Funksjoner",
+      "entities": "Entiteter",
+      "automations": "Automasjoner",
+      "card": "Dashbordkort",
+      "help": "Hjelp"
+    },
+    "menu": "Dokumentasjon",
+    "on_this_page": "På denne siden",
+    "prev": "Forrige",
+    "next": "Neste"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom dla Home Assistant",
+    "description": "Wypróbuj kartę dashboardu integracji TomTom dla Home Assistant: prawdziwą kartę, na drogach zmyślonego miasta."
+  },
+  "nav": {
+    "label": "Sekcje",
+    "try": "Wypróbuj kartę na żywo",
+    "install": "Instalacja",
+    "theme": "Przełącz między jasnym a ciemnym",
+    "language": "Język tej strony",
+    "docs": "Dokumentacja"
+  },
+  "suggest": {
+    "text": "Ta strona jest dostępna także po polsku.",
+    "go": "Przełącz",
+    "close": "Zamknij"
+  },
+  "hero": {
+    "eyebrow": "Integracja dla Home Assistant",
+    "title_before": "Co czeka na drodze, ",
+    "title_em": "zanim wyjedziesz",
+    "title_after": ".",
+    "lede": "Zgłoszenia drogowe TomTom i czas twojego dojazdu w Home Assistant: jako sensory, jako powiadomienia i na karcie z mapą.",
+    "marketplace": "Otwórz w Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Twój dojazd, właśnie teraz",
+        "TomTom wylicza twoją trasę na nowo przy każdym pobraniu: najszybszą w tej chwili drogę, ile minut zajmuje i ile z nich to ruch."
+      ],
+      [
+        "13 rodzajów",
+        "Każde zgłoszenie po drodze",
+        "Korki, zamknięcia, roboty drogowe, wypadki, unieruchomione pojazdy i pogoda na drodze – każdy rodzaj ma własny przełącznik."
+      ],
+      [
+        "+9",
+        "Wiadomość, gdy jest coś nowego",
+        "Dołączony schemat wysyła powiadomienie, odczytuje je na głos albo wymienia wszystko, co zgłoszono. Bez YAML."
+      ],
+      [
+        "A → B",
+        "Zaplanuj trasę na karcie",
+        "Wybierz start, punkty pośrednie i cel, zobacz drogę z jej ruchem i zapisz ją jako trasę."
+      ],
+      [
+        "1 klucz",
+        "Wystarczy darmowy klucz API",
+        "Bez metody płatności. Integracja liczy każde zapytanie i ostrzega, zanim skończy się miesięczny limit."
+      ],
+      [
+        "Bez YAML",
+        "Dostosuj kartę do siebie",
+        "Każdy kolor, czcionkę, symbol i tło ustawia się w edytorze wizualnym karty. Bez YAML i bez card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Plac zabaw",
+    "title": "Zmień ją. Zapełnij drogi. Patrz, jak za tym podąża.",
+    "text": "Po lewej jest własny edytor wizualny karty ze wszystkimi jej opcjami – bez YAML i bez card-mod. Druga karta to ruch: jak pełne są drogi, co stoi na przeszkodzie i co pokazuje karta, gdy TomTom nie odpowiada.",
+    "tab_editor": "Edytor karty",
+    "tab_station": "Ruch",
+    "editor_hint": "To własny edytor karty, taki, jakim pokazuje go Home Assistant. Przesłane obrazy zostają w twojej przeglądarce.",
+    "wrong": "Co się dzieje",
+    "ha_language": "Język Home Assistant",
+    "tip": "Kliknij zgłoszenie, aby znaleźć je na mapie. Na liście rozwijanej u góry przełącz na miasto albo zaplanuj nową trasę – jako adres wypróbuj „Ferry Hill”, „Station” lub „Millbrook”.",
+    "yaml_head": "Co zapisuje dashboard",
+    "reset": "Resetuj",
+    "copy": "Kopiuj",
+    "yaml_note": "Tylko to, co zmienisz. Cała reszta wynika z ustawień domyślnych karty, więc późniejsza wersja może je ulepszyć.",
+    "note": "Karta na tej stronie to plik, który dostarcza integracja. Miasto, jego drogi, ruch i zgłoszenia są zmyślone, a mapa jest rysowana w twojej przeglądarce: TomTom, blitzer.de ani Lufop nie są o nic pytane.",
+    "format": "Format",
+    "traffic": "Jak pełne są drogi",
+    "sources": "Dalsze źródła",
+    "units": "Odległości w"
+  },
+  "scenarios": {
+    "rush": [
+      "Poranny szczyt",
+      "Korek i wypadek na autostradzie. To wciąż najszybsza droga."
+    ],
+    "quiet": [
+      "Spokojne drogi",
+      "Prawie żadnego ruchu. Zostały tylko roboty drogowe i zamknięta ulica."
+    ],
+    "closure": [
+      "Autostrada zamknięta",
+      "Autostrada jest zamknięta po wypadku. Dojazd prowadzi przez miasto."
+    ],
+    "quota": [
+      "Limit wyczerpany",
+      "Nie ma już zapytań Incident Details. Trasa zachowuje swoje zgłoszenia, ale bez szczegółów; miasto pokazuje tylko zgłoszenia z dalszych źródeł."
+    ],
+    "failed": [
+      "Brak odpowiedzi",
+      "Ostatnia aktualizacja się nie powiodła. Karta o tym informuje i zachowuje wcześniejsze zgłoszenia."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalacja",
+    "title": "Cztery kroki do karty.",
+    "steps": [
+      [
+        "Zainstaluj integrację",
+        "Przez Marketplace (HACS), gdzie jest na liście domyślnej, albo ręcznie."
+      ],
+      [
+        "Zdobądź darmowy klucz API",
+        "Zarejestruj się na developer.tomtom.com. Klucz czeka już w panelu, a nikt nie pyta o metodę płatności."
+      ],
+      [
+        "Dodaj obszar lub trasę",
+        "{settings} → {devices_services} → {add_integration}: wyszukaj TomTom, wklej klucz i wybierz, co chcesz obserwować."
+      ],
+      [
+        "Umieść kartę na dashboardzie",
+        "{add_card} → TomTom. Wszystko, co widzisz na tej stronie, ustawia się w jej edytorze wizualnym."
+      ]
+    ],
+    "docs": "Przeczytaj dokumentację"
+  },
+  "foot": {
+    "unofficial": "Nieoficjalne.",
+    "disclaimer": "Projekt nie jest powiązany z TomTom, blitzer.de ani Lufop ani przez nie zatwierdzony czy wspierany. „TomTom” i jego logo są znakami towarowymi TomTom International B.V.",
+    "simulated": "Miasto na tej stronie jest zmyślone: jego drogi, ruch i zgłoszenia są wymyślone. Żadne dane nie opuszczają twojej przeglądarki.",
+    "more": "Więcej integracji:",
+    "more_text": "Zajrzyj na {hub}, aby poznać moje pozostałe integracje.",
+    "thanks": "Jeśli któraś z moich integracji ci pomogła, ucieszy mnie kawa albo piwo.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Skopiowano"
+  },
+  "docs": {
+    "groups": {
+      "start": "Pierwsze kroki",
+      "features": "Funkcje",
+      "entities": "Encje",
+      "automations": "Automatyzacje",
+      "card": "Karta dashboardu",
+      "help": "Pomoc"
+    },
+    "menu": "Dokumentacja",
+    "on_this_page": "Na tej stronie",
+    "prev": "Wstecz",
+    "next": "Dalej"
+  }
+}

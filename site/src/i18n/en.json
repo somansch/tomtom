@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom for Home Assistant",
+    "description": "Try the dashboard card of the TomTom integration for Home Assistant: the real card, on the roads of a made-up town."
+  },
+  "nav": {
+    "label": "Sections",
+    "try": "Try the card live",
+    "install": "Installation",
+    "theme": "Switch between light and dark",
+    "language": "Language of this page",
+    "docs": "Documentation"
+  },
+  "suggest": {
+    "text": "This page is also available in English.",
+    "go": "Switch",
+    "close": "Close"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant integration",
+    "title_before": "What is on the road ahead, ",
+    "title_em": "before you leave",
+    "title_after": ".",
+    "lede": "TomTom's traffic reports and your commute's travel time in Home Assistant: as sensors, as alerts, and on a card with a map.",
+    "marketplace": "Open in the Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Your commute, right now",
+        "TomTom works your route out again on every poll: the fastest way at this moment, the minutes it takes and how many of them are traffic."
+      ],
+      [
+        "13 kinds",
+        "Every report on the way",
+        "Jams, closures, roadworks, accidents, broken-down vehicles and the weather on the road – each kind is a switch of its own."
+      ],
+      [
+        "+9",
+        "Told when something is new",
+        "The bundled blueprint sends a notification, reads it out or lists everything that is reported. No YAML required."
+      ],
+      [
+        "A → B",
+        "Plan a route on the card",
+        "Pick a start, stops and a destination, see the way with its traffic, and save it as a route."
+      ],
+      [
+        "1 key",
+        "A free API key is enough",
+        "No payment method needed. The integration counts every request and warns before a month's quota runs out."
+      ],
+      [
+        "No YAML",
+        "Make the card your own",
+        "Every colour, font, symbol and background is set in the card's visual editor. No YAML and no card-mod required."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Playground",
+    "title": "Change it. Fill the roads. Watch it follow.",
+    "text": "On the left is the card's own visual editor, with every option it has – no YAML and no card-mod. The second tab is the traffic: how full the roads are, what stands in the way, and what the card shows when TomTom does not answer.",
+    "tab_editor": "Card editor",
+    "tab_station": "Traffic",
+    "editor_hint": "This is the card's own editor, as Home Assistant shows it. Uploaded images stay in your browser.",
+    "wrong": "What is going on",
+    "ha_language": "Home Assistant's language",
+    "tip": "Click a report to find it on the map. In the dropdown at the top, switch to the town or plan a new route – as an address, try “Ferry Hill”, “Station” or “Millbrook”.",
+    "yaml_head": "What the dashboard stores",
+    "reset": "Reset",
+    "copy": "Copy",
+    "yaml_note": "Only what you changed. Everything else follows the card's defaults, so a later version can improve them.",
+    "note": "The card on this page is the file the integration ships. The town, its roads, the traffic and the reports are made up, and the map is drawn in your browser: nothing is asked of TomTom, blitzer.de or Lufop.",
+    "format": "Format",
+    "traffic": "How full the roads are",
+    "sources": "Further sources",
+    "units": "Distances in"
+  },
+  "scenarios": {
+    "rush": [
+      "Morning rush",
+      "A jam and an accident on the motorway. It is still the fastest way."
+    ],
+    "quiet": [
+      "Quiet roads",
+      "Hardly any traffic. Only roadworks and a closed street are left."
+    ],
+    "closure": [
+      "Motorway closed",
+      "The motorway is closed after an accident. The commute takes the way through town."
+    ],
+    "quota": [
+      "Quota used up",
+      "No Incident Details requests are left. The route keeps its reports, without their details; the town shows only the further sources' reports."
+    ],
+    "failed": [
+      "No answer",
+      "The last update failed. The card says so and keeps the reports from before."
+    ]
+  },
+  "install": {
+    "eyebrow": "Install",
+    "title": "Four steps to the card.",
+    "steps": [
+      [
+        "Install the integration",
+        "Through the Marketplace (HACS), where it is in the default list, or by hand."
+      ],
+      [
+        "Get a free API key",
+        "Sign up at developer.tomtom.com. The key is waiting in the dashboard, and no payment method is asked for."
+      ],
+      [
+        "Add an area or a route",
+        "{settings} → {devices_services} → {add_integration}: search for TomTom, paste the key, and pick what to watch."
+      ],
+      [
+        "Put the card on a dashboard",
+        "{add_card} → TomTom. Everything on this page is set in its visual editor."
+      ]
+    ],
+    "docs": "Read the documentation"
+  },
+  "foot": {
+    "unofficial": "Unofficial.",
+    "disclaimer": "Not affiliated with, endorsed by or supported by TomTom, blitzer.de or Lufop. “TomTom” and its logo are trademarks of TomTom International B.V.",
+    "simulated": "The town on this page is made up: its roads, its traffic and its reports are invented. No data leaves your browser.",
+    "more": "More integrations:",
+    "more_text": "Have a look at {hub} to explore my other integrations.",
+    "thanks": "If one of my integrations has helped you, I'd be glad about a coffee or a beer.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copied"
+  },
+  "docs": {
+    "groups": {
+      "start": "Getting started",
+      "features": "Features",
+      "entities": "Entities",
+      "automations": "Automations",
+      "card": "Dashboard card",
+      "help": "Help"
+    },
+    "menu": "Documentation",
+    "on_this_page": "On this page",
+    "prev": "Previous",
+    "next": "Next"
+  }
+}

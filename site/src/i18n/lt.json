@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom, skirta Home Assistant",
+    "description": "Išbandykite Home Assistant integracijos TomTom prietaisų skydelio kortelę: tikrą kortelę išgalvoto miesto keliuose."
+  },
+  "nav": {
+    "label": "Skyriai",
+    "try": "Išbandyti kortelę gyvai",
+    "install": "Diegimas",
+    "theme": "Perjungti šviesų ir tamsų režimą",
+    "language": "Šio puslapio kalba",
+    "docs": "Dokumentacija"
+  },
+  "suggest": {
+    "text": "Šis puslapis yra ir lietuvių kalba.",
+    "go": "Perjungti",
+    "close": "Uždaryti"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant integracija",
+    "title_before": "Kas laukia kelyje, ",
+    "title_em": "dar prieš išvykstant",
+    "title_after": ".",
+    "lede": "TomTom eismo pranešimai ir jūsų kasdienio kelio trukmė programoje Home Assistant: kaip jutikliai, kaip įspėjimai ir kortelėje su žemėlapiu.",
+    "marketplace": "Atidaryti Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Jūsų kasdienis kelias dabar",
+        "TomTom perskaičiuoja jūsų maršrutą per kiekvieną atnaujinimą: greičiausią kelią šią akimirką, kiek minučių jis trunka ir kiek iš jų tenka eismui."
+      ],
+      [
+        "13 rūšių",
+        "Kiekvienas pranešimas pakeliui",
+        "Spūstys, uždaryti keliai, kelio darbai, avarijos, sugedusios transporto priemonės ir oro sąlygos kelyje – kiekviena rūšis turi savo jungiklį."
+      ],
+      [
+        "+9",
+        "Sužinosite, kai atsiras kas nors nauja",
+        "Kartu pateikiamas brėžinys išsiunčia įspėjimą, perskaito jį balsu arba išvardija viską, kas pranešta. YAML nereikia."
+      ],
+      [
+        "A → B",
+        "Planuokite maršrutą kortelėje",
+        "Pasirinkite pradžią, sustojimus ir tikslą, pamatykite kelią su jo eismu ir išsaugokite jį kaip maršrutą."
+      ],
+      [
+        "1 raktas",
+        "Pakanka nemokamo API rakto",
+        "Mokėjimo būdo nereikia. Integracija skaičiuoja kiekvieną užklausą ir įspėja, kol mėnesio kvota dar neišnaudota."
+      ],
+      [
+        "Be YAML",
+        "Pritaikykite kortelę sau",
+        "Kiekviena spalva, šriftas, simbolis ir fonas nustatomi kortelės vizualiajame redaktoriuje. Nereikia nei YAML, nei card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Bandymų aikštelė",
+    "title": "Keiskite ją. Užpildykite kelius. Stebėkite, kaip ji seka.",
+    "text": "Kairėje yra pačios kortelės vizualusis redaktorius su visomis jos parinktimis – be YAML ir be card-mod. Antrasis skirtukas yra eismas: kiek užpildyti keliai, kas trukdo važiuoti ir ką kortelė rodo, kai TomTom neatsako.",
+    "tab_editor": "Kortelės redaktorius",
+    "tab_station": "Eismas",
+    "editor_hint": "Tai pačios kortelės redaktorius, toks, kokį jį rodo Home Assistant. Įkelti paveikslėliai lieka jūsų naršyklėje.",
+    "wrong": "Kas vyksta",
+    "ha_language": "Home Assistant kalba",
+    "tip": "Spustelėkite pranešimą, kad rastumėte jį žemėlapyje. Išskleidžiamajame sąraše viršuje perjunkite į miestą arba suplanuokite naują maršrutą – kaip adresą išbandykite „Ferry Hill“, „Station“ arba „Millbrook“.",
+    "yaml_head": "Ką išsaugo prietaisų skydelis",
+    "reset": "Atkurti",
+    "copy": "Kopijuoti",
+    "yaml_note": "Tik tai, ką pakeitėte. Visa kita atitinka kortelės numatytąsias reikšmes, todėl vėlesnė versija gali jas patobulinti.",
+    "note": "Šio puslapio kortelė yra tas pats failas, kurį pateikia integracija. Miestas, jo keliai, eismas ir pranešimai yra išgalvoti, o žemėlapis piešiamas jūsų naršyklėje: TomTom, blitzer.de ir Lufop nieko neklausiama.",
+    "format": "Formatas",
+    "traffic": "Kiek užpildyti keliai",
+    "sources": "Papildomi šaltiniai",
+    "units": "Atstumo vienetai"
+  },
+  "scenarios": {
+    "rush": [
+      "Rytinis pikas",
+      "Automagistralėje spūstis ir avarija. Ja važiuoti vis tiek greičiausia."
+    ],
+    "quiet": [
+      "Ramūs keliai",
+      "Eismo beveik nėra. Liko tik kelio darbai ir uždaryta gatvė."
+    ],
+    "closure": [
+      "Automagistralė uždaryta",
+      "Po avarijos automagistralė uždaryta. Kasdienis kelias veda per miestą."
+    ],
+    "quota": [
+      "Kvota išnaudota",
+      "Nebeliko Incident Details užklausų. Maršruto pranešimai lieka, tik be išsamios informacijos; miestas rodo tik papildomų šaltinių pranešimus."
+    ],
+    "failed": [
+      "Nėra atsakymo",
+      "Paskutinis atnaujinimas nepavyko. Kortelė tai nurodo ir palieka ankstesnius pranešimus."
+    ]
+  },
+  "install": {
+    "eyebrow": "Diegimas",
+    "title": "Keturi žingsniai iki kortelės.",
+    "steps": [
+      [
+        "Įdiekite integraciją",
+        "Per Marketplace (HACS), kur ji yra numatytajame sąraše, arba rankiniu būdu."
+      ],
+      [
+        "Gaukite nemokamą API raktą",
+        "Užsiregistruokite developer.tomtom.com. Raktas jau laukia valdymo skydelyje, o mokėjimo būdo neprašoma."
+      ],
+      [
+        "Pridėkite sritį arba maršrutą",
+        "{settings} → {devices_services} → {add_integration}: suraskite TomTom, įklijuokite raktą ir pasirinkite, ką stebėti."
+      ],
+      [
+        "Įdėkite kortelę į prietaisų skydelį",
+        "{add_card} → TomTom. Viskas, kas yra šiame puslapyje, nustatoma jos vizualiajame redaktoriuje."
+      ]
+    ],
+    "docs": "Skaityti dokumentaciją"
+  },
+  "foot": {
+    "unofficial": "Neoficialu.",
+    "disclaimer": "Nesusiję su TomTom, blitzer.de ar Lufop, jų nepatvirtinta ir nepalaikoma. „TomTom“ ir jo logotipas yra TomTom International B.V. prekių ženklai.",
+    "simulated": "Šio puslapio miestas yra išgalvotas: jo keliai, eismas ir pranešimai sugalvoti. Jokie duomenys nepalieka jūsų naršyklės.",
+    "more": "Daugiau integracijų:",
+    "more_text": "Užsukite į {hub} ir susipažinkite su kitomis mano integracijomis.",
+    "thanks": "Jei kuri nors mano integracija jums padėjo, džiaugčiausi kava ar alumi.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Nukopijuota"
+  },
+  "docs": {
+    "groups": {
+      "start": "Pradžia",
+      "features": "Funkcijos",
+      "entities": "Subjektai",
+      "automations": "Automatizavimai",
+      "card": "Prietaisų skydelio kortelė",
+      "help": "Pagalba"
+    },
+    "menu": "Dokumentacija",
+    "on_this_page": "Šiame puslapyje",
+    "prev": "Ankstesnis",
+    "next": "Kitas"
+  }
+}

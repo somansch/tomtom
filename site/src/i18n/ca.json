@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom per a Home Assistant",
+    "description": "Prova la targeta de panell de la integració TomTom per a Home Assistant: la targeta real, a les carreteres d'una ciutat inventada."
+  },
+  "nav": {
+    "label": "Seccions",
+    "try": "Prova la targeta en viu",
+    "install": "Instal·lació",
+    "theme": "Canvia entre clar i fosc",
+    "language": "Idioma d'aquesta pàgina",
+    "docs": "Documentació"
+  },
+  "suggest": {
+    "text": "Aquesta pàgina també està disponible en català.",
+    "go": "Canvia",
+    "close": "Tanca"
+  },
+  "hero": {
+    "eyebrow": "Integració per a Home Assistant",
+    "title_before": "El que hi ha a la carretera, ",
+    "title_em": "abans de sortir",
+    "title_after": ".",
+    "lede": "Les incidències de trànsit de TomTom i el temps de viatge del teu trajecte diari a Home Assistant: com a sensors, com a avisos i en una targeta amb mapa.",
+    "marketplace": "Obre al Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "El teu trajecte, ara mateix",
+        "TomTom torna a calcular la teva ruta a cada consulta: el camí més ràpid en aquest moment, els minuts que es triga i quants són de trànsit."
+      ],
+      [
+        "13 tipus",
+        "Totes les incidències del camí",
+        "Embussos, talls, obres, accidents, vehicles avariats i el temps que fa a la carretera: cada tipus té el seu propi interruptor."
+      ],
+      [
+        "+9",
+        "T'avisa quan hi ha novetats",
+        "El blueprint inclòs envia una notificació, la llegeix en veu alta o enumera tot el que hi ha informat. Sense YAML."
+      ],
+      [
+        "A → B",
+        "Planifica una ruta a la targeta",
+        "Tria un origen, parades i una destinació, mira el camí amb el seu trànsit i desa'l com a ruta."
+      ],
+      [
+        "1 clau",
+        "N'hi ha prou amb una clau d'API gratuïta",
+        "No cal cap mètode de pagament. La integració compta cada petició i avisa abans que s'esgoti la quota del mes."
+      ],
+      [
+        "Sense YAML",
+        "Fes-te teva la targeta",
+        "Cada color, lletra, símbol i fons es defineix a l'editor visual de la targeta. Sense YAML ni card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Zona de proves",
+    "title": "Canvia-la. Omple les carreteres. Mira com respon.",
+    "text": "A l'esquerra hi ha l'editor visual de la targeta, amb totes les opcions que té: sense YAML ni card-mod. La segona pestanya és el trànsit: com de plenes van les carreteres, què hi ha pel mig i què mostra la targeta quan TomTom no respon.",
+    "tab_editor": "Editor de la targeta",
+    "tab_station": "Trànsit",
+    "editor_hint": "Aquest és l'editor de la mateixa targeta, tal com el mostra Home Assistant. Les imatges que pugis es queden al teu navegador.",
+    "wrong": "Què passa",
+    "ha_language": "Idioma de Home Assistant",
+    "tip": "Fes clic en una incidència per trobar-la al mapa. Al desplegable de dalt, canvia a la ciutat o planifica una ruta nova; com a adreça, prova «Ferry Hill», «Station» o «Millbrook».",
+    "yaml_head": "Què desa el panell",
+    "reset": "Restableix",
+    "copy": "Copia",
+    "yaml_note": "Només el que has canviat. Tota la resta segueix els valors per defecte de la targeta, de manera que una versió posterior els pot millorar.",
+    "note": "La targeta d'aquesta pàgina és el fitxer que porta la integració. La ciutat, les carreteres, el trànsit i les incidències són inventats, i el mapa es dibuixa al teu navegador: no es demana res a TomTom, blitzer.de ni Lufop.",
+    "format": "Format",
+    "traffic": "Com de plenes van les carreteres",
+    "sources": "Altres fonts",
+    "units": "Distàncies en"
+  },
+  "scenarios": {
+    "rush": [
+      "Hora punta del matí",
+      "Un embús i un accident a l'autopista. Continua sent el camí més ràpid."
+    ],
+    "quiet": [
+      "Carreteres tranquil·les",
+      "Gairebé no hi ha trànsit. Només queden unes obres i un carrer tallat."
+    ],
+    "closure": [
+      "Autopista tallada",
+      "L'autopista està tallada després d'un accident. El trajecte passa per la ciutat."
+    ],
+    "quota": [
+      "Quota esgotada",
+      "No queden peticions a Incident Details. La ruta conserva les seves incidències, sense els detalls; la ciutat només mostra les incidències de les altres fonts."
+    ],
+    "failed": [
+      "Sense resposta",
+      "L'última actualització ha fallat. La targeta ho diu i conserva les incidències d'abans."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instal·lació",
+    "title": "Quatre passos fins a la targeta.",
+    "steps": [
+      [
+        "Instal·la la integració",
+        "Des del Marketplace (HACS), on és a la llista per defecte, o a mà."
+      ],
+      [
+        "Aconsegueix una clau d'API gratuïta",
+        "Registra't a developer.tomtom.com. La clau t'espera al tauler, i no es demana cap mètode de pagament."
+      ],
+      [
+        "Afegeix una àrea o una ruta",
+        "{settings} → {devices_services} → {add_integration}: cerca TomTom, enganxa la clau i tria què vols vigilar."
+      ],
+      [
+        "Posa la targeta en un panell",
+        "{add_card} → TomTom. Tot el que veus en aquesta pàgina es defineix al seu editor visual."
+      ]
+    ],
+    "docs": "Llegeix la documentació"
+  },
+  "foot": {
+    "unofficial": "No oficial.",
+    "disclaimer": "Sense afiliació amb TomTom, blitzer.de ni Lufop, ni aprovació o suport per part seva. «TomTom» i el seu logotip són marques registrades de TomTom International B.V.",
+    "simulated": "La ciutat d'aquesta pàgina és inventada: les carreteres, el trànsit i les incidències són ficticis. Cap dada surt del teu navegador.",
+    "more": "Més integracions:",
+    "more_text": "Fes una ullada a {hub} per descobrir les meves altres integracions.",
+    "thanks": "Si alguna de les meves integracions t'ha ajudat, m'alegraria rebre un cafè o una cervesa.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiat"
+  },
+  "docs": {
+    "groups": {
+      "start": "Primers passos",
+      "features": "Funcions",
+      "entities": "Entitats",
+      "automations": "Automatitzacions",
+      "card": "Targeta de panell",
+      "help": "Ajuda"
+    },
+    "menu": "Documentació",
+    "on_this_page": "En aquesta pàgina",
+    "prev": "Anterior",
+    "next": "Següent"
+  }
+}

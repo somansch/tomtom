@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom a Home Assistanthoz",
+    "description": "Próbáld ki a Home Assistanthoz készült TomTom-integráció irányítópult-kártyáját: az igazi kártyát, egy kitalált város útjain."
+  },
+  "nav": {
+    "label": "Szakaszok",
+    "try": "Próbáld ki élőben a kártyát",
+    "install": "Telepítés",
+    "theme": "Váltás világos és sötét között",
+    "language": "Az oldal nyelve",
+    "docs": "Dokumentáció"
+  },
+  "suggest": {
+    "text": "Ez az oldal magyarul is elérhető.",
+    "go": "Váltás",
+    "close": "Bezárás"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant-integráció",
+    "title_before": "Mi vár rád az úton, ",
+    "title_em": "még indulás előtt",
+    "title_after": ".",
+    "lede": "A TomTom forgalmi jelentései és az ingázásod menetideje a Home Assistantban: érzékelőként, riasztásként és egy térképes kártyán.",
+    "marketplace": "Megnyitás a Marketplace-en",
+    "reasons": [
+      [
+        "38 perc",
+        "Az ingázásod, most",
+        "A TomTom minden lekérdezéskor újraszámolja az útvonaladat: a pillanatnyilag leggyorsabb utat, a hozzá szükséges perceket, és hogy ebből mennyi a forgalom."
+      ],
+      [
+        "13 fajta",
+        "Minden jelentés az úton",
+        "Dugók, lezárások, útmunkák, balesetek, lerobbant járművek és az időjárás az úton – minden fajtának saját kapcsolója van."
+      ],
+      [
+        "+9",
+        "Szól, ha valami új",
+        "A mellékelt sablon-automatizmus értesítést küld, felolvassa, vagy felsorol mindent, ami jelentve van. YAML nem kell hozzá."
+      ],
+      [
+        "A → B",
+        "Útvonaltervezés a kártyán",
+        "Válassz indulást, megállókat és célt, nézd meg az utat a forgalmával, és mentsd el útvonalként."
+      ],
+      [
+        "1 kulcs",
+        "Elég egy ingyenes API-kulcs",
+        "Fizetési mód nem szükséges. Az integráció minden kérést számol, és figyelmeztet, mielőtt a havi kvóta elfogyna."
+      ],
+      [
+        "Nincs YAML",
+        "Szabd magadra a kártyát",
+        "Minden szín, betű, szimbólum és háttér a kártya vizuális szerkesztőjében állítható be. Sem YAML, sem card-mod nem kell."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Kipróbálás",
+    "title": "Változtasd meg. Töltsd meg az utakat. Nézd, ahogy követi.",
+    "text": "Balra a kártya saját vizuális szerkesztője látható, minden beállításával – YAML és card-mod nélkül. A második lap a forgalom: mennyire telítettek az utak, mi áll az útban, és mit mutat a kártya, ha a TomTom nem válaszol.",
+    "tab_editor": "Kártyaszerkesztő",
+    "tab_station": "Forgalom",
+    "editor_hint": "Ez a kártya saját szerkesztője, ahogy a Home Assistant mutatja. A feltöltött képek a böngésződben maradnak.",
+    "wrong": "Mi történik",
+    "ha_language": "A Home Assistant nyelve",
+    "tip": "Kattints egy jelentésre, hogy megtaláld a térképen. A felső legördülő listában válts a városra, vagy tervezz új útvonalat – címként próbáld ki ezeket: „Ferry Hill”, „Station” vagy „Millbrook”.",
+    "yaml_head": "Amit az irányítópult tárol",
+    "reset": "Visszaállítás",
+    "copy": "Másolás",
+    "yaml_note": "Csak az, amit módosítottál. Minden más a kártya alapértelmezéseit követi, így egy későbbi verzió javíthat rajtuk.",
+    "note": "Az ezen az oldalon lévő kártya az integrációval szállított fájl. A város, az utcái, a forgalom és a jelentések kitaláltak, a térkép pedig a böngésződben rajzolódik ki: semmilyen kérés nem megy a TomTomhoz, a blitzer.de-hez vagy a Lufophoz.",
+    "format": "Formátum",
+    "traffic": "Mennyire telítettek az utak",
+    "sources": "További források",
+    "units": "Távolságok egysége"
+  },
+  "scenarios": {
+    "rush": [
+      "Reggeli csúcs",
+      "Dugó és baleset az autópályán. Még így is ez a leggyorsabb út."
+    ],
+    "quiet": [
+      "Csendes utak",
+      "Alig van forgalom. Csak útmunkák és egy lezárt utca maradt."
+    ],
+    "closure": [
+      "Lezárt autópálya",
+      "Az autópálya baleset után le van zárva. Az ingázás a városon át vezet."
+    ],
+    "quota": [
+      "Elfogyott a kvóta",
+      "Nem maradt Incident Details kérés. Az útvonal megtartja a jelentéseit, a részleteik nélkül; a város csak a további források jelentéseit mutatja."
+    ],
+    "failed": [
+      "Nincs válasz",
+      "A legutóbbi frissítés nem sikerült. A kártya ezt jelzi, és megtartja a korábbi jelentéseket."
+    ]
+  },
+  "install": {
+    "eyebrow": "Telepítés",
+    "title": "Négy lépés a kártyáig.",
+    "steps": [
+      [
+        "Telepítsd az integrációt",
+        "A Marketplace-en (HACS) keresztül, ahol az alapértelmezett listában szerepel, vagy kézzel."
+      ],
+      [
+        "Szerezz egy ingyenes API-kulcsot",
+        "Regisztrálj a developer.tomtom.com oldalon. A kulcs már vár az irányítópulton, és fizetési módot nem kérnek."
+      ],
+      [
+        "Adj hozzá egy területet vagy útvonalat",
+        "{settings} → {devices_services} → {add_integration}: keresd meg a TomTomot, illeszd be a kulcsot, és válaszd ki, mit figyeljen."
+      ],
+      [
+        "Tedd a kártyát egy irányítópultra",
+        "{add_card} → TomTom. Minden, ami ezen az oldalon látható, a vizuális szerkesztőjében állítható be."
+      ]
+    ],
+    "docs": "A dokumentáció elolvasása"
+  },
+  "foot": {
+    "unofficial": "Nem hivatalos.",
+    "disclaimer": "Nem áll kapcsolatban a TomTommal, a blitzer.de-vel vagy a Lufoppal, és azok nem hagyták jóvá és nem támogatják. A „TomTom” és a logója a TomTom International B.V. védjegye.",
+    "simulated": "Az ezen az oldalon látható város kitalált: az utcái, a forgalma és a jelentései is. Semmilyen adat nem hagyja el a böngésződet.",
+    "more": "További integrációk:",
+    "more_text": "Nézz be ide: {hub}, és fedezd fel a többi integrációmat.",
+    "thanks": "Ha valamelyik integrációm segített neked, örülnék egy kávénak vagy egy sörnek.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Másolva"
+  },
+  "docs": {
+    "groups": {
+      "start": "Első lépések",
+      "features": "Funkciók",
+      "entities": "Entitások",
+      "automations": "Automatizmusok",
+      "card": "Irányítópult-kártya",
+      "help": "Segítség"
+    },
+    "menu": "Dokumentáció",
+    "on_this_page": "Ezen az oldalon",
+    "prev": "Előző",
+    "next": "Következő"
+  }
+}

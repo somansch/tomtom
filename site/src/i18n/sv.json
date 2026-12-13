@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom för Home Assistant",
+    "description": "Prova dashboardkortet i integrationen TomTom för Home Assistant: det riktiga kortet, på vägarna i en påhittad stad."
+  },
+  "nav": {
+    "label": "Avsnitt",
+    "try": "Prova kortet live",
+    "install": "Installation",
+    "theme": "Växla mellan ljust och mörkt",
+    "language": "Språk på den här sidan",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Den här sidan finns också på svenska.",
+    "go": "Byt",
+    "close": "Stäng"
+  },
+  "hero": {
+    "eyebrow": "Integration för Home Assistant",
+    "title_before": "Vad som väntar på vägen, ",
+    "title_em": "innan du åker",
+    "title_after": ".",
+    "lede": "TomToms trafikrapporter och restiden för din pendling i Home Assistant: som sensorer, som aviseringar och på ett kort med karta.",
+    "marketplace": "Öppna i Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Din pendling, just nu",
+        "TomTom räknar ut din rutt på nytt vid varje hämtning: den snabbaste vägen i det här ögonblicket, hur många minuter den tar och hur många av dem som är trafik."
+      ],
+      [
+        "13 typer",
+        "Varje rapport på vägen",
+        "Köer, avstängningar, vägarbeten, olyckor, stillastående fordon och vädret på vägen – varje typ har sin egen omkopplare."
+      ],
+      [
+        "+9",
+        "Besked när något är nytt",
+        "Den medföljande blueprinten skickar en avisering, läser upp den eller listar allt som rapporteras. Ingen YAML behövs."
+      ],
+      [
+        "A → B",
+        "Planera en rutt på kortet",
+        "Välj en start, stopp och ett mål, se vägen med dess trafik och spara den som en rutt."
+      ],
+      [
+        "1 nyckel",
+        "En gratis API-nyckel räcker",
+        "Ingen betalningsmetod behövs. Integrationen räknar varje förfrågan och varnar innan månadens kvot tar slut."
+      ],
+      [
+        "Ingen YAML",
+        "Gör kortet till ditt eget",
+        "Varje färg, typsnitt, symbol och bakgrund ställs in i kortets visuella redigerare. Ingen YAML och ingen card-mod behövs."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Prova själv",
+    "title": "Ändra det. Fyll vägarna. Se hur det följer med.",
+    "text": "Till vänster finns kortets egen visuella redigerare med alla alternativ den har – utan YAML och utan card-mod. Den andra fliken är trafiken: hur fulla vägarna är, vad som står i vägen, och vad kortet visar när TomTom inte svarar.",
+    "tab_editor": "Kortredigerare",
+    "tab_station": "Trafik",
+    "editor_hint": "Det här är kortets egen redigerare, så som Home Assistant visar den. Uppladdade bilder stannar i din webbläsare.",
+    "wrong": "Vad som händer",
+    "ha_language": "Språk i Home Assistant",
+    "tip": "Klicka på en rapport för att hitta den på kartan. I menyn högst upp byter du till staden eller planerar en ny rutt – prova ”Ferry Hill”, ”Station” eller ”Millbrook” som adress.",
+    "yaml_head": "Vad dashboarden sparar",
+    "reset": "Återställ",
+    "copy": "Kopiera",
+    "yaml_note": "Bara det du har ändrat. Allt annat följer kortets standardvärden, så att en senare version kan förbättra dem.",
+    "note": "Kortet på den här sidan är filen som integrationen levererar. Staden, dess vägar, trafiken och rapporterna är påhittade, och kartan ritas i din webbläsare: inget efterfrågas hos TomTom, blitzer.de eller Lufop.",
+    "format": "Format",
+    "traffic": "Hur fulla vägarna är",
+    "sources": "Ytterligare källor",
+    "units": "Avstånd i"
+  },
+  "scenarios": {
+    "rush": [
+      "Morgonrusning",
+      "En kö och en olycka på motorvägen. Den är ändå den snabbaste vägen."
+    ],
+    "quiet": [
+      "Lugna vägar",
+      "Knappt någon trafik. Bara ett vägarbete och en avstängd gata är kvar."
+    ],
+    "closure": [
+      "Motorvägen avstängd",
+      "Motorvägen är avstängd efter en olycka. Pendlingen tar vägen genom staden."
+    ],
+    "quota": [
+      "Kvoten förbrukad",
+      "Inga Incident Details-förfrågningar är kvar. Rutten behåller sina rapporter, utan deras detaljer; staden visar bara de ytterligare källornas rapporter."
+    ],
+    "failed": [
+      "Inget svar",
+      "Den senaste uppdateringen misslyckades. Kortet säger det och behåller de tidigare rapporterna."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installera",
+    "title": "Fyra steg till kortet.",
+    "steps": [
+      [
+        "Installera integrationen",
+        "Via Marketplace (HACS), där den finns i standardlistan, eller för hand."
+      ],
+      [
+        "Skaffa en gratis API-nyckel",
+        "Registrera dig på developer.tomtom.com. Nyckeln väntar i instrumentpanelen, och ingen betalningsmetod efterfrågas."
+      ],
+      [
+        "Lägg till ett område eller en rutt",
+        "{settings} → {devices_services} → {add_integration}: sök efter TomTom, klistra in nyckeln och välj vad som ska bevakas."
+      ],
+      [
+        "Lägg kortet på en dashboard",
+        "{add_card} → TomTom. Allt på den här sidan ställs in i dess visuella redigerare."
+      ]
+    ],
+    "docs": "Läs dokumentationen"
+  },
+  "foot": {
+    "unofficial": "Inofficiell.",
+    "disclaimer": "Inte knuten till, godkänd av eller stödd av TomTom, blitzer.de eller Lufop. ”TomTom” och dess logotyp är varumärken som tillhör TomTom International B.V.",
+    "simulated": "Staden på den här sidan är påhittad: dess vägar, dess trafik och dess rapporter är uppdiktade. Inga data lämnar din webbläsare.",
+    "more": "Fler integrationer:",
+    "more_text": "Ta en titt på {hub} för att utforska mina andra integrationer.",
+    "thanks": "Om någon av mina integrationer har hjälpt dig blir jag glad för en kaffe eller en öl.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopierat"
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom igång",
+      "features": "Funktioner",
+      "entities": "Entiteter",
+      "automations": "Automationer",
+      "card": "Dashboardkort",
+      "help": "Hjälp"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "På den här sidan",
+    "prev": "Föregående",
+    "next": "Nästa"
+  }
+}

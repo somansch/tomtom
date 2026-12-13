@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom Home Assistantille",
+    "description": "Kokeile Home Assistantin TomTom-integraation kojelautakorttia: oikea kortti keksityn kaupungin teillä."
+  },
+  "nav": {
+    "label": "Osiot",
+    "try": "Kokeile korttia livenä",
+    "install": "Asennus",
+    "theme": "Vaihda vaalean ja tumman välillä",
+    "language": "Tämän sivun kieli",
+    "docs": "Dokumentaatio"
+  },
+  "suggest": {
+    "text": "Tämä sivu on saatavilla myös suomeksi.",
+    "go": "Vaihda",
+    "close": "Sulje"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant -integraatio",
+    "title_before": "Mitä tiellä on edessä, ",
+    "title_em": "ennen kuin lähdet",
+    "title_after": ".",
+    "lede": "TomTomin liikenneilmoitukset ja työmatkasi matka-aika Home Assistantissa: antureina, hälytyksinä ja kortilla, jossa on kartta.",
+    "marketplace": "Avaa Marketplacessa",
+    "reasons": [
+      [
+        "38 min",
+        "Työmatkasi juuri nyt",
+        "TomTom laskee reittisi uudelleen jokaisella haulla: tämän hetken nopeimman tien, sen minuutit ja sen, kuinka moni niistä on liikennettä."
+      ],
+      [
+        "13 tyyppiä",
+        "Jokainen ilmoitus matkalla",
+        "Ruuhkat, sulut, tietyöt, onnettomuudet, rikkoutuneet ajoneuvot ja tiesää – jokaisella tyypillä on oma kytkimensä."
+      ],
+      [
+        "+9",
+        "Tieto, kun jotain uutta ilmenee",
+        "Mukana tuleva mallipohja lähettää viestin puhelimeen, lukee sen ääneen tai luettelee kaiken ilmoitetun. YAMLia ei tarvita."
+      ],
+      [
+        "A → B",
+        "Suunnittele reitti kortilla",
+        "Valitse lähtö, välipisteet ja määränpää, katso matka liikenteineen ja tallenna se reitiksi."
+      ],
+      [
+        "1 avain",
+        "Ilmainen API-avain riittää",
+        "Maksutapaa ei tarvita. Integraatio laskee jokaisen pyynnön ja varoittaa, ennen kuin kuukauden kiintiö loppuu."
+      ],
+      [
+        "Ei YAMLia",
+        "Tee kortista omasi",
+        "Jokainen väri, fontti, symboli ja tausta asetetaan kortin visuaalisessa editorissa. YAMLia tai card-modia ei tarvita."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Kokeilualue",
+    "title": "Muuta sitä. Täytä tiet. Katso, kun se seuraa.",
+    "text": "Vasemmalla on kortin oma visuaalinen editori kaikkine asetuksineen – ilman YAMLia ja card-modia. Toinen välilehti on liikenne: kuinka täynnä tiet ovat, mitä on esteenä ja mitä kortti näyttää, kun TomTom ei vastaa.",
+    "tab_editor": "Kortin editori",
+    "tab_station": "Liikenne",
+    "editor_hint": "Tämä on kortin oma editori sellaisena kuin Home Assistant sen näyttää. Lataamasi kuvat pysyvät selaimessasi.",
+    "wrong": "Mitä on meneillään",
+    "ha_language": "Home Assistantin kieli",
+    "tip": "Napsauta ilmoitusta, niin löydät sen kartalta. Vaihda ylhäällä olevasta pudotusvalikosta kaupunkiin tai suunnittele uusi reitti – kokeile osoitteeksi ”Ferry Hill”, ”Station” tai ”Millbrook”.",
+    "yaml_head": "Mitä kojelauta tallentaa",
+    "reset": "Palauta",
+    "copy": "Kopioi",
+    "yaml_note": "Vain sen, mitä muutit. Kaikki muu seuraa kortin oletuksia, jotta myöhempi versio voi parantaa niitä.",
+    "note": "Tämän sivun kortti on sama tiedosto, joka tulee integraation mukana. Kaupunki, sen tiet, liikenne ja ilmoitukset ovat keksittyjä, ja kartta piirretään selaimessasi: TomTomilta, blitzer.de:ltä tai Lufopilta ei kysytä mitään.",
+    "format": "Muoto",
+    "traffic": "Kuinka täynnä tiet ovat",
+    "sources": "Muut lähteet",
+    "units": "Etäisyyksien yksikkö"
+  },
+  "scenarios": {
+    "rush": [
+      "Aamuruuhka",
+      "Moottoritiellä on ruuhka ja onnettomuus. Se on silti nopein tie."
+    ],
+    "quiet": [
+      "Hiljaiset tiet",
+      "Liikennettä on tuskin lainkaan. Jäljellä on vain tietyö ja suljettu katu."
+    ],
+    "closure": [
+      "Moottoritie suljettu",
+      "Moottoritie on suljettu onnettomuuden vuoksi. Työmatka kulkee kaupungin läpi."
+    ],
+    "quota": [
+      "Kiintiö käytetty",
+      "Incident Details -pyyntöjä ei ole jäljellä. Reitti säilyttää ilmoituksensa ilman lisätietoja; kaupunki näyttää vain muiden lähteiden ilmoitukset."
+    ],
+    "failed": [
+      "Ei vastausta",
+      "Viimeisin päivitys epäonnistui. Kortti kertoo sen ja säilyttää aiemmat ilmoitukset."
+    ]
+  },
+  "install": {
+    "eyebrow": "Asennus",
+    "title": "Neljä askelta korttiin.",
+    "steps": [
+      [
+        "Asenna integraatio",
+        "Marketplacen (HACS) kautta, jonka oletuslistassa se on, tai käsin."
+      ],
+      [
+        "Hanki ilmainen API-avain",
+        "Rekisteröidy osoitteessa developer.tomtom.com. Avain odottaa hallintapaneelissa, eikä maksutapaa kysytä."
+      ],
+      [
+        "Lisää alue tai reitti",
+        "{settings} → {devices_services} → {add_integration}: hae TomTom, liitä avain ja valitse, mitä seurataan."
+      ],
+      [
+        "Lisää kortti kojelautaan",
+        "{add_card} → TomTom. Kaikki tällä sivulla näkyvä asetetaan sen visuaalisessa editorissa."
+      ]
+    ],
+    "docs": "Lue dokumentaatio"
+  },
+  "foot": {
+    "unofficial": "Epävirallinen.",
+    "disclaimer": "Ei sidoksissa TomTomiin, blitzer.de:hen tai Lufopiin eikä niiden hyväksymä tai tukema. ”TomTom” ja sen logo ovat TomTom International B.V:n tavaramerkkejä.",
+    "simulated": "Tämän sivun kaupunki on keksitty: sen tiet, liikenne ja ilmoitukset ovat kuvitteellisia. Mitään tietoja ei lähde selaimestasi.",
+    "more": "Lisää integraatioita:",
+    "more_text": "Käy sivulla {hub} tutustumassa muihin integraatioihini.",
+    "thanks": "Jos jostakin integraatiostani on ollut sinulle apua, ilahtuisin kahvista tai oluesta.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopioitu"
+  },
+  "docs": {
+    "groups": {
+      "start": "Alkuun pääseminen",
+      "features": "Ominaisuudet",
+      "entities": "Entiteetit",
+      "automations": "Automaatiot",
+      "card": "Kojelautakortti",
+      "help": "Ohje"
+    },
+    "menu": "Dokumentaatio",
+    "on_this_page": "Tällä sivulla",
+    "prev": "Edellinen",
+    "next": "Seuraava"
+  }
+}

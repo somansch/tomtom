@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom para Home Assistant",
+    "description": "Prueba la tarjeta de panel de la integración TomTom para Home Assistant: la tarjeta real, en las carreteras de una ciudad inventada."
+  },
+  "nav": {
+    "label": "Secciones",
+    "try": "Probar la tarjeta en vivo",
+    "install": "Instalación",
+    "theme": "Cambiar entre claro y oscuro",
+    "language": "Idioma de esta página",
+    "docs": "Documentación"
+  },
+  "suggest": {
+    "text": "Esta página también está disponible en español.",
+    "go": "Cambiar",
+    "close": "Cerrar"
+  },
+  "hero": {
+    "eyebrow": "Integración para Home Assistant",
+    "title_before": "Lo que hay en la carretera, ",
+    "title_em": "antes de que salgas",
+    "title_after": ".",
+    "lede": "Las incidencias de tráfico de TomTom y el tiempo de viaje de tu trayecto diario en Home Assistant: como sensores, como avisos y en una tarjeta con mapa.",
+    "marketplace": "Abrir en el Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Tu trayecto diario, ahora mismo",
+        "TomTom vuelve a calcular tu ruta en cada consulta: el camino más rápido en este momento, los minutos que lleva y cuántos de ellos son tráfico."
+      ],
+      [
+        "13 tipos",
+        "Cada incidencia del camino",
+        "Atascos, cortes, obras, accidentes, vehículos averiados y el tiempo que hace en la carretera: cada tipo es un interruptor propio."
+      ],
+      [
+        "+9",
+        "Aviso cuando hay algo nuevo",
+        "El plano incluido envía una notificación, la lee en voz alta o enumera todo lo que está notificado. Sin YAML."
+      ],
+      [
+        "A → B",
+        "Planifica una ruta en la tarjeta",
+        "Elige un inicio, paradas y un destino, mira el camino con su tráfico y guárdalo como ruta."
+      ],
+      [
+        "1 clave",
+        "Basta una clave de API gratuita",
+        "Sin método de pago. La integración cuenta cada petición y avisa antes de que se agote la cuota del mes."
+      ],
+      [
+        "Sin YAML",
+        "Haz tuya la tarjeta",
+        "Cada color, fuente, símbolo y fondo se ajusta en el editor visual de la tarjeta. Sin YAML y sin card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Zona de pruebas",
+    "title": "Cámbiala. Llena las carreteras. Mira cómo lo sigue.",
+    "text": "A la izquierda está el editor visual de la propia tarjeta, con todas las opciones que tiene, sin YAML y sin card-mod. La segunda pestaña es el tráfico: lo llenas que están las carreteras, qué hay en el camino y qué muestra la tarjeta cuando TomTom no responde.",
+    "tab_editor": "Editor de la tarjeta",
+    "tab_station": "Tráfico",
+    "editor_hint": "Este es el editor de la propia tarjeta, tal como lo muestra Home Assistant. Las imágenes que subas se quedan en tu navegador.",
+    "wrong": "Qué está pasando",
+    "ha_language": "Idioma de Home Assistant",
+    "tip": "Haz clic en una incidencia para encontrarla en el mapa. En el desplegable de arriba, cambia a la ciudad o planifica una nueva ruta; como dirección, prueba «Ferry Hill», «Station» o «Millbrook».",
+    "yaml_head": "Lo que guarda el panel",
+    "reset": "Restablecer",
+    "copy": "Copiar",
+    "yaml_note": "Solo lo que has cambiado. Todo lo demás sigue los valores predeterminados de la tarjeta, para que una versión posterior pueda mejorarlos.",
+    "note": "La tarjeta de esta página es el archivo que incluye la integración. La ciudad, sus carreteras, el tráfico y las incidencias son inventados, y el mapa se dibuja en tu navegador: no se pide nada a TomTom, blitzer.de ni Lufop.",
+    "format": "Formato",
+    "traffic": "Lo llenas que están las carreteras",
+    "sources": "Otras fuentes",
+    "units": "Distancias en"
+  },
+  "scenarios": {
+    "rush": [
+      "Hora punta de la mañana",
+      "Un atasco y un accidente en la autopista. Sigue siendo el camino más rápido."
+    ],
+    "quiet": [
+      "Carreteras tranquilas",
+      "Apenas hay tráfico. Solo quedan unas obras y una calle cortada."
+    ],
+    "closure": [
+      "Autopista cortada",
+      "La autopista está cortada tras un accidente. El trayecto pasa por la ciudad."
+    ],
+    "quota": [
+      "Cuota agotada",
+      "No quedan peticiones de Incident Details. La ruta conserva sus incidencias, sin sus detalles; la ciudad muestra solo las de las otras fuentes."
+    ],
+    "failed": [
+      "Sin respuesta",
+      "La última actualización ha fallado. La tarjeta lo dice y conserva las incidencias de antes."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalar",
+    "title": "Cuatro pasos hasta la tarjeta.",
+    "steps": [
+      [
+        "Instala la integración",
+        "A través del Marketplace (HACS), donde está en la lista predeterminada, o a mano."
+      ],
+      [
+        "Consigue una clave de API gratuita",
+        "Regístrate en developer.tomtom.com. La clave te espera en el panel de allí, y no se pide ningún método de pago."
+      ],
+      [
+        "Añade un área o una ruta",
+        "{settings} → {devices_services} → {add_integration}: busca TomTom, pega la clave y elige qué vigilar."
+      ],
+      [
+        "Pon la tarjeta en un panel",
+        "{add_card} → TomTom. Todo lo que ves en esta página se ajusta en su editor visual."
+      ]
+    ],
+    "docs": "Leer la documentación"
+  },
+  "foot": {
+    "unofficial": "No oficial.",
+    "disclaimer": "Sin afiliación, aval ni soporte de TomTom, blitzer.de o Lufop. «TomTom» y su logotipo son marcas registradas de TomTom International B.V.",
+    "simulated": "La ciudad de esta página es inventada: sus carreteras, su tráfico y sus incidencias son ficticios. Ningún dato sale de tu navegador.",
+    "more": "Más integraciones:",
+    "more_text": "Echa un vistazo a {hub} para descubrir mis otras integraciones.",
+    "thanks": "Si alguna de mis integraciones te ha ayudado, me alegraría un café o una cerveza.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiado"
+  },
+  "docs": {
+    "groups": {
+      "start": "Primeros pasos",
+      "features": "Funciones",
+      "entities": "Entidades",
+      "automations": "Automatizaciones",
+      "card": "Tarjeta de panel",
+      "help": "Ayuda"
+    },
+    "menu": "Documentación",
+    "on_this_page": "En esta página",
+    "prev": "Anterior",
+    "next": "Siguiente"
+  }
+}

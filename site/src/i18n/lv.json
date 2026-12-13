@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom platformai Home Assistant",
+    "description": "Izmēģini Home Assistant integrācijas TomTom infopaneļa kartīti: īsto kartīti uz izdomātas pilsētas ceļiem."
+  },
+  "nav": {
+    "label": "Sadaļas",
+    "try": "Izmēģināt kartīti",
+    "install": "Instalēšana",
+    "theme": "Pārslēgt gaišo un tumšo režīmu",
+    "language": "Šīs lapas valoda",
+    "docs": "Dokumentācija"
+  },
+  "suggest": {
+    "text": "Šī lapa ir pieejama arī latviešu valodā.",
+    "go": "Pārslēgt",
+    "close": "Aizvērt"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant integrācija",
+    "title_before": "Kas notiek uz ceļa, ",
+    "title_em": "pirms tu izbrauc",
+    "title_after": ".",
+    "lede": "TomTom satiksmes ziņojumi un tava ikdienas ceļa brauciena laiks platformā Home Assistant: kā sensori, kā paziņojumi un kartītē ar karti.",
+    "marketplace": "Atvērt Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Tavs ikdienas ceļš pašlaik",
+        "TomTom katrā vaicājumā aprēķina tavu maršrutu no jauna: šobrīd ātrāko ceļu, cik minūšu tas prasa un cik no tām ir satiksmes dēļ."
+      ],
+      [
+        "13 veidi",
+        "Katrs ziņojums pa ceļam",
+        "Sastrēgumi, slēgti ceļi, ceļa darbi, avārijas, sabojājušies transportlīdzekļi un laikapstākļi uz ceļa – katram veidam ir savs slēdzis."
+      ],
+      [
+        "+9",
+        "Ziņa, kad ir kas jauns",
+        "Komplektā iekļautais projekts (blueprint) nosūta paziņojumu, nolasa to priekšā vai uzskaita visu, kas ir ziņots. YAML nav vajadzīgs."
+      ],
+      [
+        "A → B",
+        "Plāno maršrutu kartītē",
+        "Izvēlies sākumu, pieturas un galamērķi, apskati ceļu ar tā satiksmi un saglabā to kā maršrutu."
+      ],
+      [
+        "1 atslēga",
+        "Pietiek ar bezmaksas API atslēgu",
+        "Maksājuma līdzeklis nav vajadzīgs. Integrācija skaita katru pieprasījumu un brīdina, pirms beidzas mēneša kvota."
+      ],
+      [
+        "Bez YAML",
+        "Pielāgo kartīti sev",
+        "Katra krāsa, fonts, simbols un fons tiek iestatīts kartītes vizuālajā redaktorā. Ne YAML, ne card-mod nav vajadzīgs."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Izmēģinājumu laukums",
+    "title": "Maini to. Piepildi ceļus. Skaties, kā tā seko.",
+    "text": "Kreisajā pusē ir kartītes pašas vizuālais redaktors ar visām tās opcijām – bez YAML un bez card-mod. Otrā cilne ir satiksme: cik pilni ir ceļi, kas traucē un ko kartīte rāda, kad TomTom neatbild.",
+    "tab_editor": "Kartītes redaktors",
+    "tab_station": "Satiksme",
+    "editor_hint": "Šis ir kartītes paša redaktors, kādu to rāda Home Assistant. Augšupielādētie attēli paliek tavā pārlūkā.",
+    "wrong": "Kas notiek",
+    "ha_language": "Home Assistant valoda",
+    "tip": "Noklikšķini uz ziņojuma, lai atrastu to kartē. Izvēlnē augšpusē pārslēdzies uz pilsētu vai plāno jaunu maršrutu – kā adresi izmēģini „Ferry Hill”, „Station” vai „Millbrook”.",
+    "yaml_head": "Ko saglabā infopanelis",
+    "reset": "Atiestatīt",
+    "copy": "Kopēt",
+    "yaml_note": "Tikai to, ko tu mainīji. Viss pārējais seko kartītes noklusējumiem, lai vēlāka versija tos varētu uzlabot.",
+    "note": "Kartīte šajā lapā ir tas pats fails, ko piegādā integrācija. Pilsēta, tās ceļi, satiksme un ziņojumi ir izdomāti, un karte tiek zīmēta tavā pārlūkā: ne TomTom, ne blitzer.de, ne Lufop nekas netiek vaicāts.",
+    "format": "Formāts",
+    "traffic": "Cik pilni ir ceļi",
+    "sources": "Papildu avoti",
+    "units": "Attālumi"
+  },
+  "scenarios": {
+    "rush": [
+      "Rīta sastrēgumstunda",
+      "Sastrēgums un avārija uz šosejas. Tā joprojām ir ātrākais ceļš."
+    ],
+    "quiet": [
+      "Mierīgi ceļi",
+      "Satiksmes gandrīz nav. Palikuši tikai ceļa darbi un viena slēgta iela."
+    ],
+    "closure": [
+      "Šoseja slēgta",
+      "Šoseja pēc avārijas ir slēgta. Ikdienas ceļš ved caur pilsētu."
+    ],
+    "quota": [
+      "Kvota izlietota",
+      "Incident Details pieprasījumu vairs nav. Maršruts patur savus ziņojumus bez to detaļām; pilsēta rāda tikai papildu avotu ziņojumus."
+    ],
+    "failed": [
+      "Nav atbildes",
+      "Pēdējā atjaunināšana neizdevās. Kartīte to pasaka un patur iepriekšējos ziņojumus."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalēšana",
+    "title": "Četri soļi līdz kartītei.",
+    "steps": [
+      [
+        "Instalē integrāciju",
+        "No Marketplace (HACS), kur tā ir noklusējuma sarakstā, vai manuāli."
+      ],
+      [
+        "Iegūsti bezmaksas API atslēgu",
+        "Reģistrējies vietnē developer.tomtom.com. Atslēga jau gaida infopanelī, un maksājuma līdzeklis netiek prasīts."
+      ],
+      [
+        "Pievieno apgabalu vai maršrutu",
+        "{settings} → {devices_services} → {add_integration}: meklē TomTom, ielīmē atslēgu un izvēlies, ko vērot."
+      ],
+      [
+        "Ievieto kartīti infopanelī",
+        "{add_card} → TomTom. Viss šajā lapā redzamais tiek iestatīts tās vizuālajā redaktorā."
+      ]
+    ],
+    "docs": "Lasīt dokumentāciju"
+  },
+  "foot": {
+    "unofficial": "Neoficiāla.",
+    "disclaimer": "Nav saistīta ar TomTom, blitzer.de vai Lufop, un tie to neiesaka un neatbalsta. „TomTom” un tā logotips ir TomTom International B.V. preču zīmes.",
+    "simulated": "Pilsēta šajā lapā ir izdomāta: tās ceļi, satiksme un ziņojumi nav īsti. Nekādi dati neatstāj tavu pārlūku.",
+    "more": "Citas integrācijas:",
+    "more_text": "Ieskaties {hub}, lai iepazītu manas pārējās integrācijas.",
+    "thanks": "Ja kāda no manām integrācijām tev ir palīdzējusi, priecāšos par kafiju vai alu.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Nokopēts"
+  },
+  "docs": {
+    "groups": {
+      "start": "Darba sākšana",
+      "features": "Funkcijas",
+      "entities": "Entītijas",
+      "automations": "Automatizācijas",
+      "card": "Infopaneļa kartīte",
+      "help": "Palīdzība"
+    },
+    "menu": "Dokumentācija",
+    "on_this_page": "Šajā lapā",
+    "prev": "Iepriekšējā",
+    "next": "Nākamā"
+  }
+}

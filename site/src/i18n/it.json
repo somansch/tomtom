@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom per Home Assistant",
+    "description": "Prova la scheda per dashboard dell'integrazione TomTom per Home Assistant: la scheda vera, sulle strade di una città inventata."
+  },
+  "nav": {
+    "label": "Sezioni",
+    "try": "Prova la scheda dal vivo",
+    "install": "Installazione",
+    "theme": "Passa dal tema chiaro a quello scuro",
+    "language": "Lingua di questa pagina",
+    "docs": "Documentazione"
+  },
+  "suggest": {
+    "text": "Questa pagina è disponibile anche in italiano.",
+    "go": "Cambia",
+    "close": "Chiudi"
+  },
+  "hero": {
+    "eyebrow": "Integrazione per Home Assistant",
+    "title_before": "Cosa c'è sulla strada, ",
+    "title_em": "prima di partire",
+    "title_after": ".",
+    "lede": "Le segnalazioni sul traffico di TomTom e il tempo di percorrenza del tuo tragitto in Home Assistant: come sensori, come avvisi e su una scheda con mappa.",
+    "marketplace": "Apri nel Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Il tuo tragitto, adesso",
+        "TomTom ricalcola il tuo percorso a ogni interrogazione: la strada più veloce in questo momento, i minuti che richiede e quanti di questi sono traffico."
+      ],
+      [
+        "13 tipi",
+        "Ogni segnalazione lungo il tragitto",
+        "Code, chiusure, lavori in corso, incidenti, veicoli in panne e il meteo sulla strada – ogni tipo ha il suo interruttore."
+      ],
+      [
+        "+9",
+        "Avvisato quando c'è qualcosa di nuovo",
+        "Il blueprint incluso invia una notifica, la legge ad alta voce o elenca tutto ciò che è segnalato. Senza YAML."
+      ],
+      [
+        "A → B",
+        "Pianifica un percorso sulla scheda",
+        "Scegli partenza, tappe e destinazione, guarda il tragitto con il suo traffico e salvalo come percorso."
+      ],
+      [
+        "1 chiave",
+        "Basta una chiave API gratuita",
+        "Nessun metodo di pagamento. L'integrazione conta ogni richiesta e avvisa prima che la quota del mese si esaurisca."
+      ],
+      [
+        "Niente YAML",
+        "Rendi tua la scheda",
+        "Ogni colore, carattere, simbolo e sfondo si imposta nell'editor visivo della scheda. Senza YAML e senza card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Area di prova",
+    "title": "Cambiala. Riempi le strade. Guarda come ti segue.",
+    "text": "A sinistra c'è l'editor visivo della scheda, con tutte le sue opzioni – senza YAML e senza card-mod. La seconda scheda è il traffico: quanto sono piene le strade, cosa le ostacola e cosa mostra la scheda quando TomTom non risponde.",
+    "tab_editor": "Editor della scheda",
+    "tab_station": "Traffico",
+    "editor_hint": "Questo è l'editor della scheda, così come lo mostra Home Assistant. Le immagini caricate restano nel tuo browser.",
+    "wrong": "Cosa sta succedendo",
+    "ha_language": "Lingua di Home Assistant",
+    "tip": "Fai clic su una segnalazione per trovarla sulla mappa. Nel menu a tendina in alto passa alla città o pianifica un nuovo percorso – come indirizzo prova “Ferry Hill”, “Station” o “Millbrook”.",
+    "yaml_head": "Cosa salva la dashboard",
+    "reset": "Ripristina",
+    "copy": "Copia",
+    "yaml_note": "Solo ciò che hai cambiato. Tutto il resto segue i valori predefiniti della scheda, così una versione successiva può migliorarli.",
+    "note": "La scheda in questa pagina è il file fornito con l'integrazione. La città, le sue strade, il traffico e le segnalazioni sono inventati, e la mappa è disegnata nel tuo browser: non viene chiesto nulla a TomTom, blitzer.de o Lufop.",
+    "format": "Formato",
+    "traffic": "Quanto sono piene le strade",
+    "sources": "Altre fonti",
+    "units": "Distanze in"
+  },
+  "scenarios": {
+    "rush": [
+      "Ora di punta del mattino",
+      "Una coda e un incidente in autostrada. È comunque la strada più veloce."
+    ],
+    "quiet": [
+      "Strade tranquille",
+      "Quasi niente traffico. Restano solo lavori in corso e una strada chiusa."
+    ],
+    "closure": [
+      "Autostrada chiusa",
+      "L'autostrada è chiusa dopo un incidente. Il tragitto passa per la città."
+    ],
+    "quota": [
+      "Quota esaurita",
+      "Non restano richieste Incident Details. Il percorso mantiene le sue segnalazioni, senza i dettagli; la città mostra solo quelle delle altre fonti."
+    ],
+    "failed": [
+      "Nessuna risposta",
+      "L'ultimo aggiornamento non è riuscito. La scheda lo dice e mantiene le segnalazioni di prima."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installazione",
+    "title": "Quattro passi fino alla scheda.",
+    "steps": [
+      [
+        "Installa l'integrazione",
+        "Tramite il Marketplace (HACS), dove si trova nell'elenco predefinito, oppure a mano."
+      ],
+      [
+        "Ottieni una chiave API gratuita",
+        "Registrati su developer.tomtom.com. La chiave ti aspetta nella dashboard, e non viene chiesto alcun metodo di pagamento."
+      ],
+      [
+        "Aggiungi un'area o un percorso",
+        "{settings} → {devices_services} → {add_integration}: cerca TomTom, incolla la chiave e scegli cosa osservare."
+      ],
+      [
+        "Metti la scheda su una dashboard",
+        "{add_card} → TomTom. Tutto ciò che vedi in questa pagina si imposta nel suo editor visivo."
+      ]
+    ],
+    "docs": "Leggi la documentazione"
+  },
+  "foot": {
+    "unofficial": "Non ufficiale.",
+    "disclaimer": "Non affiliato a TomTom, blitzer.de o Lufop, né approvato o supportato da loro. “TomTom” e il suo logo sono marchi di TomTom International B.V.",
+    "simulated": "La città in questa pagina è inventata: le sue strade, il suo traffico e le sue segnalazioni sono di fantasia. Nessun dato lascia il tuo browser.",
+    "more": "Altre integrazioni:",
+    "more_text": "Dai un'occhiata a {hub} per scoprire le mie altre integrazioni.",
+    "thanks": "Se una delle mie integrazioni ti è stata utile, un caffè o una birra mi farebbe piacere.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiato"
+  },
+  "docs": {
+    "groups": {
+      "start": "Per iniziare",
+      "features": "Funzioni",
+      "entities": "Entità",
+      "automations": "Automazioni",
+      "card": "Scheda per dashboard",
+      "help": "Aiuto"
+    },
+    "menu": "Documentazione",
+    "on_this_page": "In questa pagina",
+    "prev": "Precedente",
+    "next": "Successiva"
+  }
+}

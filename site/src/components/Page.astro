@@ -1,0 +1,180 @@
+---
+// The landing page: what the integration gives you, the live demo, the short way in.
+import "@fontsource/roboto/400.css";
+import "@fontsource/roboto/500.css";
+import "@fontsource/roboto/700.css";
+import Base from "../layouts/Base.astro";
+import { SITE } from "../site.config.js";
+import { SCENARIOS, TOWN_DEFAULTS } from "../demo/town.js";
+import { LOCALES, localeUrl, withHaWords } from "../i18n/index.js";
+
+const { lang } = Astro.props;
+const t = LOCALES[lang].strings;
+const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const home = localeUrl(base, lang);
+const marketplace = SITE.marketplace;
+
+// The languages of the card, for the traffic tab's own language field.
+const cardLanguages = Object.entries(LOCALES).map(([code, locale]) => [code, locale.name]);
+
+// What the page's script needs in this language.
+const client = {
+  ...t.client,
+  copy: t.playground.copy,
+  hints: Object.fromEntries(SCENARIOS.map((id) => [id, t.scenarios[id][1]])),
+};
+---
+
+<Base lang={lang} title={t.meta.title} description={t.meta.description}>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">{t.hero.eyebrow}</p>
+          <h1>{t.hero.title_before}<em>{t.hero.title_em}</em>{t.hero.title_after}</h1>
+          <p class="lede">{t.hero.lede}</p>
+          <div class="actions">
+            <a class="button primary" href="#playground">{t.nav.try}</a>
+            <a class="button" href={marketplace}>{t.hero.marketplace}</a>
+          </div>
+        </div>
+        <ol class="reasons">
+          {t.hero.reasons.map(([figure, title, text]) => (
+            <li>
+              <span class="figure"><bdi dir={/\p{L}/u.test(figure) ? "auto" : "ltr"}>{figure}</bdi></span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="playground" class="playground">
+        <div class="section-head">
+          <p class="eyebrow">{t.playground.eyebrow}</p>
+          <h2>{t.playground.title}</h2>
+          <p>{t.playground.text}</p>
+        </div>
+
+        <div class="bench">
+          <div class="controls">
+            <div class="tabs" role="tablist">
+              <button type="button" role="tab" data-tab="editor" aria-selected="true">{t.playground.tab_editor}</button>
+              <button type="button" role="tab" data-tab="station" aria-selected="false">{t.playground.tab_station}</button>
+            </div>
+
+            <div class="panel" data-panel="editor">
+              <fieldset class="chips">
+                <legend>{t.playground.format}</legend>
+                {["portrait", "landscape", "minimal"].map((id) => (
+                  <label>
+                    <input type="radio" name="preset" data-preset value={id} checked={id === "portrait"} />
+                    <span data-preset-name={id}>{id}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <div class="editor-mount ha-theme" data-editor>
+                <div class="card-skeleton"></div>
+              </div>
+              <p class="hint">{t.playground.editor_hint}</p>
+            </div>
+
+            <div class="panel" data-panel="station" hidden>
+              <fieldset class="chips">
+                <legend>{t.playground.wrong}</legend>
+                {SCENARIOS.map((id) => (
+                  <label>
+                    <input type="radio" name="scenario" data-town="scenario" value={id} checked={id === TOWN_DEFAULTS.scenario} />
+                    <span>{t.scenarios[id][0]}</span>
+                  </label>
+                ))}
+                <p id="scenario-hint" class="hint"></p>
+              </fieldset>
+
+              <label class="slider">
+                <span>{t.playground.traffic} <output data-town-output="traffic"></output></span>
+                <input type="range" min="0" max="100" step="5" data-town="traffic" />
+              </label>
+              <fieldset class="chips">
+                <legend>{t.playground.sources}</legend>
+                {[["blitzer", "blitzer.de"], ["lufop", "Lufop"]].map(([id, name]) => (
+                  <label>
+                    <input type="checkbox" data-town={id} checked={TOWN_DEFAULTS[id]} />
+                    <span>{name}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <fieldset class="segments">
+                <legend>{t.playground.units}</legend>
+                {["km", "mi"].map((id) => (
+                  <label>
+                    <input type="radio" name="units" data-town="units" value={id} checked={id === TOWN_DEFAULTS.units} />
+                    <span>{id}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <label class="field">
+                <span>{t.playground.ha_language}</span>
+                <select id="language">
+                  {cardLanguages.map(([code, name]) => <option value={code} selected={code === lang}>{name}</option>)}
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="stage">
+            <div class="stage-card ha-theme">
+              <div class="card-mount" data-card>
+                <div class="card-skeleton"></div>
+              </div>
+            </div>
+            <p class="stage-tip">{t.playground.tip}</p>
+            <p class="note">{t.playground.note}</p>
+            <div class="yaml">
+              <div class="yaml-head">
+                <span>{t.playground.yaml_head}</span>
+                <span class="yaml-actions">
+                  <button id="reset" type="button">{t.playground.reset}</button>
+                  <button id="copy" type="button">{t.playground.copy}</button>
+                </span>
+              </div>
+              <pre><code id="yaml">type: custom:tomtom-card</code></pre>
+              <p class="yaml-note">{t.playground.yaml_note}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="install" class="install">
+        <div class="section-head">
+          <p class="eyebrow">{t.install.eyebrow}</p>
+          <h2>{t.install.title}</h2>
+        </div>
+        <ol class="steps">
+          {t.install.steps.map(([title, text]) => (
+            <li>
+              <h3>{title}</h3>
+              <p>{withHaWords(lang, text)}</p>
+            </li>
+          ))}
+        </ol>
+        <div class="actions">
+          <a class="button primary" href={marketplace}>{t.hero.marketplace}</a>
+          <a class="button" href={`${home}docs/`}>{t.install.docs}</a>
+        </div>
+      </section>
+    </main>
+
+  <p slot="foot">{t.foot.simulated}</p>
+  <Fragment slot="scripts">
+    <script type="application/json" id="i18n" set:html={JSON.stringify(client).replace(/</g, "\\u003c")} />
+    <script>
+      import "../demo/playground.js";
+    </script>
+  </Fragment>
+</Base>
+
+<style>
+  /* Map and list side by side: the stage's whole width, and a height, as a dashboard's section gives the card. */
+  .card-mount.is-wide { max-width: none !important; height: 500px; }
+  .card-mount.is-wide > :global(tomtom-card) { display: block; height: 100%; }
+</style>

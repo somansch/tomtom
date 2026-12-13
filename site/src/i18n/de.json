@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom für Home Assistant",
+    "description": "Die Dashboard-Karte der Integration TomTom für Home Assistant ausprobieren: die echte Karte, auf den Straßen einer erfundenen Stadt."
+  },
+  "nav": {
+    "label": "Abschnitte",
+    "try": "Karte live ausprobieren",
+    "install": "Installation",
+    "theme": "Zwischen hell und dunkel wechseln",
+    "language": "Sprache dieser Seite",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Diese Seite gibt es auch auf Deutsch.",
+    "go": "Wechseln",
+    "close": "Schließen"
+  },
+  "hero": {
+    "eyebrow": "Integration für Home Assistant",
+    "title_before": "Was auf der Strecke los ist, ",
+    "title_em": "bevor du losfährst",
+    "title_after": ".",
+    "lede": "TomToms Verkehrsmeldungen und die Fahrzeit deines Arbeitswegs in Home Assistant: als Sensoren, als Benachrichtigung und auf einer Karte mit Landkarte.",
+    "marketplace": "Im Marketplace öffnen",
+    "reasons": [
+      [
+        "38 Min.",
+        "Dein Arbeitsweg, genau jetzt",
+        "TomTom rechnet deine Route bei jeder Abfrage neu: den in diesem Moment schnellsten Weg, seine Minuten und wie viele davon Verkehr sind."
+      ],
+      [
+        "13 Arten",
+        "Jede Meldung auf dem Weg",
+        "Staus, Sperrungen, Baustellen, Unfälle, liegengebliebene Fahrzeuge und das Wetter auf der Straße – jede Art ist ein eigener Schalter."
+      ],
+      [
+        "+9",
+        "Bescheid, wenn etwas neu ist",
+        "Der mitgelieferte Blueprint schickt eine Benachrichtigung, liest sie vor oder listet alles auf, was gemeldet ist. Ohne YAML."
+      ],
+      [
+        "A → B",
+        "Eine Route auf der Karte planen",
+        "Start, Zwischenziele und Ziel wählen, den Weg mit seinem Verkehr ansehen und ihn als Route speichern."
+      ],
+      [
+        "1 Schlüssel",
+        "Ein kostenloser API-Schlüssel genügt",
+        "Ohne Zahlungsmittel. Die Integration zählt jede Anfrage und warnt, bevor das Kontingent eines Monats ausgeht."
+      ],
+      [
+        "Kein YAML",
+        "Mach die Karte zu deiner",
+        "Jede Farbe, Schrift, jedes Symbol und jeder Hintergrund wird im visuellen Editor der Karte eingestellt. Ohne YAML und ohne card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Spielwiese",
+    "title": "Stell sie um. Füll die Straßen. Sieh zu, wie sie folgt.",
+    "text": "Links steht der eigene visuelle Editor der Karte mit allen Optionen – ohne YAML und ohne card-mod. Der zweite Reiter ist der Verkehr: wie voll die Straßen sind, was im Weg steht und was die Karte zeigt, wenn TomTom nicht antwortet.",
+    "tab_editor": "Karteneditor",
+    "tab_station": "Verkehr",
+    "editor_hint": "Das ist der eigene Editor der Karte, so wie Home Assistant ihn zeigt. Hochgeladene Bilder bleiben in deinem Browser.",
+    "wrong": "Was gerade los ist",
+    "ha_language": "Sprache von Home Assistant",
+    "tip": "Klicke eine Meldung an, um sie auf der Landkarte zu finden. Im Auswahlfeld oben wechselst du zur Stadt oder planst eine neue Route – als Adresse probiere „Ferry Hill“, „Station“ oder „Millbrook“.",
+    "yaml_head": "Was das Dashboard speichert",
+    "reset": "Zurücksetzen",
+    "copy": "Kopieren",
+    "yaml_note": "Nur, was du geändert hast. Alles andere folgt den Vorgaben der Karte, damit eine spätere Version sie verbessern kann.",
+    "note": "Die Karte auf dieser Seite ist die Datei, die die Integration ausliefert. Die Stadt, ihre Straßen, der Verkehr und die Meldungen sind erfunden, und die Landkarte wird in deinem Browser gezeichnet: TomTom, blitzer.de und Lufop werden nicht gefragt.",
+    "format": "Format",
+    "traffic": "Wie voll die Straßen sind",
+    "sources": "Weitere Quellen",
+    "units": "Entfernungen in"
+  },
+  "scenarios": {
+    "rush": [
+      "Berufsverkehr",
+      "Ein Stau und ein Unfall auf der Autobahn. Sie ist trotzdem der schnellste Weg."
+    ],
+    "quiet": [
+      "Freie Straßen",
+      "Kaum Verkehr. Nur eine Baustelle und eine gesperrte Straße sind übrig."
+    ],
+    "closure": [
+      "Autobahn gesperrt",
+      "Die Autobahn ist nach einem Unfall gesperrt. Der Arbeitsweg führt durch die Stadt."
+    ],
+    "quota": [
+      "Kontingent verbraucht",
+      "Es sind keine Incident-Details-Anfragen mehr übrig. Die Route behält ihre Meldungen, ohne deren Details; die Stadt zeigt nur noch die Meldungen der weiteren Quellen."
+    ],
+    "failed": [
+      "Keine Antwort",
+      "Die letzte Aktualisierung ist fehlgeschlagen. Die Karte sagt es und behält die Meldungen von vorher."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installieren",
+    "title": "In vier Schritten zur Karte.",
+    "steps": [
+      [
+        "Integration installieren",
+        "Über den Marketplace (HACS), wo sie in der Standardliste steht, oder von Hand."
+      ],
+      [
+        "Kostenlosen API-Schlüssel holen",
+        "Registriere dich auf developer.tomtom.com. Der Schlüssel liegt im Dashboard bereit, ein Zahlungsmittel wird nicht verlangt."
+      ],
+      [
+        "Bereich oder Route hinzufügen",
+        "{settings} → {devices_services} → {add_integration}: nach TomTom suchen, den Schlüssel einfügen und wählen, was beobachtet wird."
+      ],
+      [
+        "Karte aufs Dashboard legen",
+        "{add_card} → TomTom. Alles auf dieser Seite stellst du in ihrem visuellen Editor ein."
+      ]
+    ],
+    "docs": "Dokumentation lesen"
+  },
+  "foot": {
+    "unofficial": "Inoffiziell.",
+    "disclaimer": "Steht in keiner Verbindung zu TomTom, blitzer.de oder Lufop und wird von ihnen weder empfohlen noch unterstützt. „TomTom“ und das Logo sind Marken der TomTom International B.V.",
+    "simulated": "Die Stadt auf dieser Seite ist erfunden: ihre Straßen, ihr Verkehr und ihre Meldungen sind ausgedacht. Keine Daten verlassen deinen Browser.",
+    "more": "Weitere Integrationen:",
+    "more_text": "Schau auf {hub} vorbei, um meine anderen Integrationen zu erkunden.",
+    "thanks": "Wenn dir eine meiner Integrationen geholfen hat, freue ich mich über einen Kaffee oder ein Bier.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopiert"
+  },
+  "docs": {
+    "groups": {
+      "start": "Erste Schritte",
+      "features": "Funktionen",
+      "entities": "Entitäten",
+      "automations": "Automationen",
+      "card": "Dashboard-Karte",
+      "help": "Hilfe"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "Auf dieser Seite",
+    "prev": "Zurück",
+    "next": "Weiter"
+  }
+}

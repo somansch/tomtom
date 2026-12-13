@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Home Assistant için TomTom",
+    "description": "Home Assistant için TomTom entegrasyonunun kontrol paneli kartını deneyin: gerçek kart, uydurma bir şehrin yollarında."
+  },
+  "nav": {
+    "label": "Bölümler",
+    "try": "Kartı canlı deneyin",
+    "install": "Kurulum",
+    "theme": "Açık ve koyu arasında geçiş yap",
+    "language": "Bu sayfanın dili",
+    "docs": "Belgeler"
+  },
+  "suggest": {
+    "text": "Bu sayfa Türkçe olarak da mevcut.",
+    "go": "Geç",
+    "close": "Kapat"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant entegrasyonu",
+    "title_before": "Yolda sizi ne bekliyor, ",
+    "title_em": "daha yola çıkmadan",
+    "title_after": " bilin.",
+    "lede": "TomTom'un trafik bildirimleri ve işe gidiş yolunuzun süresi Home Assistant'ta: sensör olarak, uyarı olarak ve haritalı bir kartta.",
+    "marketplace": "Marketplace'te aç",
+    "reasons": [
+      [
+        "38 dk",
+        "İşe gidiş yolunuz, şu anda",
+        "TomTom rotanızı her sorguda yeniden hesaplar: o andaki en hızlı yolu, kaç dakika sürdüğünü ve bunun kaçının trafik olduğunu."
+      ],
+      [
+        "13 tür",
+        "Yoldaki her bildirim",
+        "Sıkışıklıklar, kapalı yollar, yol çalışmaları, kazalar, arızalı araçlar ve yoldaki hava durumu – her türün kendi anahtarı vardır."
+      ],
+      [
+        "+9",
+        "Yeni bir şey olunca haberiniz olur",
+        "Birlikte gelen taslak telefonunuza haber gönderir, sesli okur veya bildirilen her şeyi listeler. YAML gerekmez."
+      ],
+      [
+        "A → B",
+        "Kartta rota planlayın",
+        "Başlangıcı, durakları ve varışı seçin, yolu trafiğiyle birlikte görün ve rota olarak kaydedin."
+      ],
+      [
+        "1 anahtar",
+        "Ücretsiz bir API anahtarı yeter",
+        "Ödeme yöntemi gerekmez. Entegrasyon her isteği sayar ve ayın kotası tükenmeden uyarır."
+      ],
+      [
+        "YAML yok",
+        "Kartı kendinize göre düzenleyin",
+        "Her renk, yazı tipi, simge ve arka plan kartın görsel düzenleyicisinde ayarlanır. YAML ve card-mod gerekmez."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Deneme alanı",
+    "title": "Değiştirin. Yolları doldurun. Kartın izlediğini görün.",
+    "text": "Solda kartın kendi görsel düzenleyicisi var, sahip olduğu her seçenekle – YAML ve card-mod olmadan. İkinci sekme trafiktir: yolların ne kadar dolu olduğu, yolda neyin engel olduğu ve TomTom yanıt vermediğinde kartın ne gösterdiği.",
+    "tab_editor": "Kart düzenleyicisi",
+    "tab_station": "Trafik",
+    "editor_hint": "Bu, kartın kendi düzenleyicisidir, Home Assistant'ın gösterdiği gibi. Yüklenen görseller tarayıcınızda kalır.",
+    "wrong": "Neler oluyor",
+    "ha_language": "Home Assistant'ın dili",
+    "tip": "Haritada bulmak için bir bildirime tıklayın. Üstteki açılır listeden şehre geçin veya yeni bir rota planlayın – adres olarak “Ferry Hill”, “Station” veya “Millbrook” deneyin.",
+    "yaml_head": "Kontrol panelinin sakladığı",
+    "reset": "Sıfırla",
+    "copy": "Kopyala",
+    "yaml_note": "Yalnızca değiştirdikleriniz. Geri kalan her şey kartın varsayılanlarını izler; böylece sonraki bir sürüm onları iyileştirebilir.",
+    "note": "Bu sayfadaki kart, entegrasyonla birlikte gelen dosyadır. Şehir, yolları, trafik ve bildirimler uydurmadır; harita tarayıcınızda çizilir: TomTom, blitzer.de veya Lufop'a hiçbir şey sorulmaz.",
+    "format": "Biçim",
+    "traffic": "Yollar ne kadar dolu",
+    "sources": "Ek kaynaklar",
+    "units": "Mesafe birimi"
+  },
+  "scenarios": {
+    "rush": [
+      "Sabah yoğunluğu",
+      "Otoyolda bir sıkışıklık ve bir kaza. Yine de en hızlı yol burası."
+    ],
+    "quiet": [
+      "Sakin yollar",
+      "Neredeyse hiç trafik yok. Geriye yalnızca yol çalışmaları ve kapalı bir sokak kaldı."
+    ],
+    "closure": [
+      "Otoyol kapalı",
+      "Otoyol bir kazadan sonra kapandı. İşe gidiş yolu şehrin içinden geçiyor."
+    ],
+    "quota": [
+      "Kota tükendi",
+      "Incident Details isteği kalmadı. Rota bildirimlerini korur, ama ayrıntıları olmadan; şehir yalnızca ek kaynakların bildirimlerini gösterir."
+    ],
+    "failed": [
+      "Yanıt yok",
+      "Son güncelleme başarısız oldu. Kart bunu belirtir ve önceki bildirimleri korur."
+    ]
+  },
+  "install": {
+    "eyebrow": "Kurulum",
+    "title": "Karta dört adım.",
+    "steps": [
+      [
+        "Entegrasyonu kurun",
+        "Varsayılan listede yer aldığı Marketplace (HACS) üzerinden ya da elle."
+      ],
+      [
+        "Ücretsiz bir API anahtarı alın",
+        "developer.tomtom.com adresinde kaydolun. Anahtar panoda hazır bekler ve ödeme yöntemi istenmez."
+      ],
+      [
+        "Bir alan veya rota ekleyin",
+        "{settings} → {devices_services} → {add_integration}: TomTom'u arayın, anahtarı yapıştırın ve neyin izleneceğini seçin."
+      ],
+      [
+        "Kartı bir kontrol paneline koyun",
+        "{add_card} → TomTom. Bu sayfadaki her şey kartın görsel düzenleyicisinde ayarlanır."
+      ]
+    ],
+    "docs": "Belgeleri okuyun"
+  },
+  "foot": {
+    "unofficial": "Resmi değildir.",
+    "disclaimer": "TomTom, blitzer.de veya Lufop ile bağlantılı değildir; onlar tarafından onaylanmaz veya desteklenmez. “TomTom” ve logosu TomTom International B.V. şirketinin ticari markalarıdır.",
+    "simulated": "Bu sayfadaki şehir uydurmadır: yolları, trafiği ve bildirimleri hayal ürünüdür. Hiçbir veri tarayıcınızdan çıkmaz.",
+    "more": "Diğer entegrasyonlar:",
+    "more_text": "Diğer entegrasyonlarımı keşfetmek için {hub} sayfasına göz atın.",
+    "thanks": "Entegrasyonlarımdan biri işinize yaradıysa bir kahve ya da bira beni sevindirir.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopyalandı"
+  },
+  "docs": {
+    "groups": {
+      "start": "Başlarken",
+      "features": "Özellikler",
+      "entities": "Varlıklar",
+      "automations": "Otomasyonlar",
+      "card": "Kontrol paneli kartı",
+      "help": "Yardım"
+    },
+    "menu": "Belgeler",
+    "on_this_page": "Bu sayfada",
+    "prev": "Önceki",
+    "next": "Sonraki"
+  }
+}

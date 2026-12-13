@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom voor Home Assistant",
+    "description": "Probeer de dashboardkaart van de integratie TomTom voor Home Assistant uit: de echte kaart, op de wegen van een verzonnen stad."
+  },
+  "nav": {
+    "label": "Onderdelen",
+    "try": "Probeer de kaart live",
+    "install": "Installatie",
+    "theme": "Wisselen tussen licht en donker",
+    "language": "Taal van deze pagina",
+    "docs": "Documentatie"
+  },
+  "suggest": {
+    "text": "Deze pagina is er ook in het Nederlands.",
+    "go": "Wisselen",
+    "close": "Sluiten"
+  },
+  "hero": {
+    "eyebrow": "Integratie voor Home Assistant",
+    "title_before": "Wat er op de weg gebeurt, ",
+    "title_em": "voordat je vertrekt",
+    "title_after": ".",
+    "lede": "De verkeersmeldingen van TomTom en de reistijd van je woon-werkrit in Home Assistant: als sensoren, als waarschuwingen en op een kaart met landkaart.",
+    "marketplace": "Openen in de Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Je woon-werkrit, op dit moment",
+        "TomTom berekent je route bij elke opvraging opnieuw: de snelste weg op dit moment, de minuten die hij kost en hoeveel daarvan verkeer is."
+      ],
+      [
+        "13 soorten",
+        "Elke melding onderweg",
+        "Files, afsluitingen, wegwerkzaamheden, ongevallen, pechgevallen en het weer op de weg – elke soort heeft een eigen schakelaar."
+      ],
+      [
+        "+9",
+        "Bericht als er iets nieuws is",
+        "De meegeleverde blueprint stuurt een melding, leest die voor of somt alles op wat er gemeld is. Zonder YAML."
+      ],
+      [
+        "A → B",
+        "Plan een route op de kaart",
+        "Kies een start, tussenstops en een bestemming, bekijk de weg met het verkeer en sla hem op als route."
+      ],
+      [
+        "1 sleutel",
+        "Een gratis API-sleutel is genoeg",
+        "Geen betaalmethode nodig. De integratie telt elke aanvraag en waarschuwt voordat het quotum van een maand op is."
+      ],
+      [
+        "Geen YAML",
+        "Maak de kaart van jou",
+        "Elke kleur, elk lettertype, elk symbool en elke achtergrond stel je in de visuele editor van de kaart in. Zonder YAML en zonder card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Uitproberen",
+    "title": "Verander hem. Vul de wegen. Kijk hoe hij volgt.",
+    "text": "Links staat de eigen visuele editor van de kaart, met elke optie die hij heeft – zonder YAML en zonder card-mod. Het tweede tabblad is het verkeer: hoe vol de wegen zijn, wat er in de weg staat, en wat de kaart toont als TomTom niet antwoordt.",
+    "tab_editor": "Kaarteditor",
+    "tab_station": "Verkeer",
+    "editor_hint": "Dit is de eigen editor van de kaart, zoals Home Assistant hem toont. Geüploade afbeeldingen blijven in je browser.",
+    "wrong": "Wat er aan de hand is",
+    "ha_language": "Taal van Home Assistant",
+    "tip": "Klik op een melding om haar op de landkaart te vinden. Schakel in de keuzelijst bovenaan over naar de stad of plan een nieuwe route – probeer als adres “Ferry Hill”, “Station” of “Millbrook”.",
+    "yaml_head": "Wat het dashboard opslaat",
+    "reset": "Herstellen",
+    "copy": "Kopiëren",
+    "yaml_note": "Alleen wat je hebt gewijzigd. Al het andere volgt de standaardwaarden van de kaart, zodat een latere versie ze kan verbeteren.",
+    "note": "De kaart op deze pagina is het bestand dat de integratie meelevert. De stad, haar wegen, het verkeer en de meldingen zijn verzonnen, en de landkaart wordt in je browser getekend: er wordt niets opgevraagd bij TomTom, blitzer.de of Lufop.",
+    "format": "Formaat",
+    "traffic": "Hoe vol de wegen zijn",
+    "sources": "Extra bronnen",
+    "units": "Afstanden in"
+  },
+  "scenarios": {
+    "rush": [
+      "Ochtendspits",
+      "Een file en een ongeval op de snelweg. Toch is het nog steeds de snelste weg."
+    ],
+    "quiet": [
+      "Rustige wegen",
+      "Nauwelijks verkeer. Alleen wegwerkzaamheden en een afgesloten straat zijn over."
+    ],
+    "closure": [
+      "Snelweg afgesloten",
+      "De snelweg is na een ongeval afgesloten. De woon-werkrit gaat door de stad."
+    ],
+    "quota": [
+      "Quotum op",
+      "Er zijn geen Incident Details-aanvragen meer over. De route houdt haar meldingen, zonder de details; de stad toont alleen de meldingen van de extra bronnen."
+    ],
+    "failed": [
+      "Geen antwoord",
+      "De laatste update is mislukt. De kaart zegt dat en houdt de meldingen van daarvoor."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installeren",
+    "title": "Vier stappen naar de kaart.",
+    "steps": [
+      [
+        "Installeer de integratie",
+        "Via de Marketplace (HACS), waar ze in de standaardlijst staat, of met de hand."
+      ],
+      [
+        "Haal een gratis API-sleutel",
+        "Registreer je op developer.tomtom.com. De sleutel staat klaar in het dashboard, en er wordt niet om een betaalmethode gevraagd."
+      ],
+      [
+        "Voeg een gebied of een route toe",
+        "{settings} → {devices_services} → {add_integration}: zoek naar TomTom, plak de sleutel en kies wat je wilt volgen."
+      ],
+      [
+        "Zet de kaart op een dashboard",
+        "{add_card} → TomTom. Alles op deze pagina stel je in de visuele editor van de kaart in."
+      ]
+    ],
+    "docs": "Lees de documentatie"
+  },
+  "foot": {
+    "unofficial": "Onofficieel.",
+    "disclaimer": "Niet verbonden met, goedgekeurd of ondersteund door TomTom, blitzer.de of Lufop. “TomTom” en het bijbehorende logo zijn handelsmerken van TomTom International B.V.",
+    "simulated": "De stad op deze pagina is verzonnen: haar wegen, haar verkeer en haar meldingen zijn bedacht. Er verlaten geen gegevens je browser.",
+    "more": "Meer integraties:",
+    "more_text": "Kijk op {hub} om mijn andere integraties te ontdekken.",
+    "thanks": "Als een van mijn integraties je heeft geholpen, ben ik blij met een kop koffie of een biertje.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Gekopieerd"
+  },
+  "docs": {
+    "groups": {
+      "start": "Aan de slag",
+      "features": "Functies",
+      "entities": "Entiteiten",
+      "automations": "Automatiseringen",
+      "card": "Dashboardkaart",
+      "help": "Hulp"
+    },
+    "menu": "Documentatie",
+    "on_this_page": "Op deze pagina",
+    "prev": "Vorige",
+    "next": "Volgende"
+  }
+}

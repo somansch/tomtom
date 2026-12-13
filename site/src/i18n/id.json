@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom untuk Home Assistant",
+    "description": "Coba kartu dasbor integrasi TomTom untuk Home Assistant: kartu yang sebenarnya, di jalan-jalan sebuah kota rekaan."
+  },
+  "nav": {
+    "label": "Bagian",
+    "try": "Coba kartu secara langsung",
+    "install": "Instalasi",
+    "theme": "Beralih antara terang dan gelap",
+    "language": "Bahasa halaman ini",
+    "docs": "Dokumentasi"
+  },
+  "suggest": {
+    "text": "Halaman ini juga tersedia dalam bahasa Indonesia.",
+    "go": "Ganti",
+    "close": "Tutup"
+  },
+  "hero": {
+    "eyebrow": "Integrasi Home Assistant",
+    "title_before": "Apa yang ada di jalan di depan, ",
+    "title_em": "sebelum Anda berangkat",
+    "title_after": ".",
+    "lede": "Laporan lalu lintas TomTom dan waktu tempuh perjalanan harian Anda di Home Assistant: sebagai sensor, sebagai pemberitahuan, dan di kartu dengan peta.",
+    "marketplace": "Buka di Marketplace",
+    "reasons": [
+      [
+        "38 mnt",
+        "Perjalanan Anda, saat ini",
+        "TomTom menghitung ulang rute Anda pada setiap pengambilan data: jalan tercepat saat ini, berapa menit lamanya, dan berapa di antaranya karena lalu lintas."
+      ],
+      [
+        "13 jenis",
+        "Setiap laporan di perjalanan",
+        "Kemacetan, penutupan, pekerjaan jalan, kecelakaan, kendaraan mogok, dan cuaca di jalan – setiap jenis punya sakelar sendiri."
+      ],
+      [
+        "+9",
+        "Diberi tahu saat ada yang baru",
+        "Blueprint yang disertakan mengirim notifikasi, membacakannya, atau mencantumkan semua yang dilaporkan. Tanpa YAML."
+      ],
+      [
+        "A → B",
+        "Rencanakan rute di kartu",
+        "Pilih awal, perhentian, dan tujuan, lihat jalannya beserta lalu lintasnya, dan simpan sebagai rute."
+      ],
+      [
+        "1 kunci",
+        "Kunci API gratis sudah cukup",
+        "Tanpa metode pembayaran. Integrasi menghitung setiap permintaan dan memberi peringatan sebelum kuota sebulan habis."
+      ],
+      [
+        "Tanpa YAML",
+        "Jadikan kartu ini milik Anda",
+        "Setiap warna, fon, simbol, dan latar diatur di editor visual kartu. Tanpa YAML dan tanpa card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Area uji coba",
+    "title": "Ubah. Penuhi jalannya. Lihat kartu mengikuti.",
+    "text": "Di sebelah kiri ada editor visual milik kartu itu sendiri, dengan semua opsinya – tanpa YAML dan tanpa card-mod. Tab kedua adalah lalu lintas: seberapa padat jalannya, apa yang menghalangi, dan apa yang ditampilkan kartu saat TomTom tidak menjawab.",
+    "tab_editor": "Editor kartu",
+    "tab_station": "Lalu lintas",
+    "editor_hint": "Ini editor milik kartu itu sendiri, seperti yang ditampilkan Home Assistant. Gambar yang diunggah tetap berada di browser Anda.",
+    "wrong": "Apa yang sedang terjadi",
+    "ha_language": "Bahasa Home Assistant",
+    "tip": "Klik sebuah laporan untuk menemukannya di peta. Di dropdown di atas, beralihlah ke kota atau rencanakan rute baru – sebagai alamat, coba “Ferry Hill”, “Station”, atau “Millbrook”.",
+    "yaml_head": "Yang disimpan dasbor",
+    "reset": "Atur ulang",
+    "copy": "Salin",
+    "yaml_note": "Hanya yang Anda ubah. Selebihnya mengikuti bawaan kartu, sehingga versi berikutnya bisa menyempurnakannya.",
+    "note": "Kartu di halaman ini adalah file yang disertakan integrasi. Kota, jalan, lalu lintas, dan laporannya rekaan, dan petanya digambar di browser Anda: tidak ada yang ditanyakan ke TomTom, blitzer.de, atau Lufop.",
+    "format": "Format",
+    "traffic": "Seberapa padat jalannya",
+    "sources": "Sumber lain",
+    "units": "Jarak dalam"
+  },
+  "scenarios": {
+    "rush": [
+      "Jam sibuk pagi",
+      "Kemacetan dan kecelakaan di jalan tol. Jalan itu tetap yang tercepat."
+    ],
+    "quiet": [
+      "Jalan lengang",
+      "Hampir tidak ada lalu lintas. Hanya tersisa pekerjaan jalan dan satu jalan yang ditutup."
+    ],
+    "closure": [
+      "Jalan tol ditutup",
+      "Jalan tol ditutup setelah kecelakaan. Perjalanan dialihkan lewat kota."
+    ],
+    "quota": [
+      "Kuota habis",
+      "Tidak ada lagi permintaan Incident Details. Rute tetap punya laporannya, tanpa detail; kota hanya menampilkan laporan dari sumber lain."
+    ],
+    "failed": [
+      "Tidak ada jawaban",
+      "Pembaruan terakhir gagal. Kartu memberitahukannya dan mempertahankan laporan sebelumnya."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalasi",
+    "title": "Empat langkah menuju kartu.",
+    "steps": [
+      [
+        "Instal integrasi",
+        "Lewat Marketplace (HACS), tempat integrasi ini ada di daftar bawaan, atau secara manual."
+      ],
+      [
+        "Dapatkan kunci API gratis",
+        "Daftar di developer.tomtom.com. Kuncinya sudah menunggu di dasbor, dan metode pembayaran tidak diminta."
+      ],
+      [
+        "Tambahkan area atau rute",
+        "{settings} → {devices_services} → {add_integration}: cari TomTom, tempel kuncinya, dan pilih apa yang dipantau."
+      ],
+      [
+        "Pasang kartu di dasbor",
+        "{add_card} → TomTom. Semua yang ada di halaman ini diatur di editor visualnya."
+      ]
+    ],
+    "docs": "Baca dokumentasi"
+  },
+  "foot": {
+    "unofficial": "Tidak resmi.",
+    "disclaimer": "Tidak berafiliasi dengan, tidak disokong, dan tidak didukung oleh TomTom, blitzer.de, atau Lufop. “TomTom” dan logonya adalah merek dagang TomTom International B.V.",
+    "simulated": "Kota di halaman ini rekaan: jalan, lalu lintas, dan laporannya dibuat-buat. Tidak ada data yang keluar dari browser Anda.",
+    "more": "Integrasi lainnya:",
+    "more_text": "Kunjungi {hub} untuk menjelajahi integrasi saya yang lain.",
+    "thanks": "Jika salah satu integrasi saya telah membantu Anda, saya akan senang ditraktir kopi atau bir.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Disalin"
+  },
+  "docs": {
+    "groups": {
+      "start": "Memulai",
+      "features": "Fitur",
+      "entities": "Entitas",
+      "automations": "Otomasi",
+      "card": "Kartu dasbor",
+      "help": "Bantuan"
+    },
+    "menu": "Dokumentasi",
+    "on_this_page": "Di halaman ini",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya"
+  }
+}

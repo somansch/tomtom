@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom Home Assistanti jaoks",
+    "description": "Proovi Home Assistanti TomTomi sidumise kaarti: päris kaart väljamõeldud linna teedel."
+  },
+  "nav": {
+    "label": "Jaotised",
+    "try": "Proovi kaarti kohe",
+    "install": "Paigaldamine",
+    "theme": "Vaheta heleda ja tumeda vahel",
+    "language": "Selle lehe keel",
+    "docs": "Dokumentatsioon"
+  },
+  "suggest": {
+    "text": "See leht on saadaval ka eesti keeles.",
+    "go": "Vaheta",
+    "close": "Sulge"
+  },
+  "hero": {
+    "eyebrow": "Home Assistanti sidumine",
+    "title_before": "Mis teel ees ootab, ",
+    "title_em": "enne kui teele asud",
+    "title_after": ".",
+    "lede": "TomTomi liiklusteated ja sinu töötee sõiduaeg Home Assistantis: anduritena, teavitustena ja maakaardiga kaardil.",
+    "marketplace": "Ava Marketplace'is",
+    "reasons": [
+      [
+        "38 min",
+        "Sinu töötee praegu",
+        "TomTom arvutab marsruudi igal uuendusel uuesti: hetkel kiireim tee, mitu minutit see võtab ja kui palju sellest on liiklus."
+      ],
+      [
+        "13 liiki",
+        "Iga teade sinu teel",
+        "Ummikud, sulgemised, teetööd, liiklusõnnetused, rikkis sõidukid ja ilm teel – igal liigil on oma lüliti."
+      ],
+      [
+        "+9",
+        "Saad teada, kui on midagi uut",
+        "Kaasasolev kavand saadab teavituse, loeb selle ette või loetleb kõik teated. YAML-i pole vaja."
+      ],
+      [
+        "A → B",
+        "Planeeri marsruut kaardil",
+        "Vali start, peatused ja sihtkoht, vaata teed koos liiklusega ja salvesta see marsruudina."
+      ],
+      [
+        "1 võti",
+        "Piisab tasuta API võtmest",
+        "Makseviisi pole vaja. Sidumine loeb iga päringut ja hoiatab, enne kui kuu kvoot otsa saab."
+      ],
+      [
+        "YAML-ita",
+        "Kujunda kaart enda järgi",
+        "Iga värv, kiri, sümbol ja taust määratakse kaardi visuaalses redaktoris. YAML-i ega card-modi pole vaja."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Katsetamine",
+    "title": "Muuda seda. Täida teed. Vaata, kuidas kaart järgib.",
+    "text": "Vasakul on kaardi enda visuaalne redaktor kõigi oma valikutega – ilma YAML-i ja card-modita. Teine vahekaart on liiklus: kui täis teed on, mis teel ees seisab ja mida kaart näitab, kui TomTom ei vasta.",
+    "tab_editor": "Kaardi redaktor",
+    "tab_station": "Liiklus",
+    "editor_hint": "See on kaardi enda redaktor, nii nagu Home Assistant seda näitab. Üles laaditud pildid jäävad sinu brauserisse.",
+    "wrong": "Mis toimub",
+    "ha_language": "Home Assistanti keel",
+    "tip": "Klõpsa teatel, et leida see maakaardilt. Ülal olevas rippmenüüs saad lülituda linnale või planeerida uue marsruudi – proovi aadressina „Ferry Hill“, „Station“ või „Millbrook“.",
+    "yaml_head": "Mida vaade salvestab",
+    "reset": "Lähtesta",
+    "copy": "Kopeeri",
+    "yaml_note": "Ainult see, mida muutsid. Kõik muu järgib kaardi vaikeväärtusi, nii et hilisem versioon saab neid parandada.",
+    "note": "Selle lehe kaart on sama fail, mis on sidumisega kaasas. Linn, selle teed, liiklus ja teated on välja mõeldud ning maakaart joonistatakse sinu brauseris: TomTomilt, blitzer.de-lt ega Lufopilt ei küsita midagi.",
+    "format": "Vorming",
+    "traffic": "Kui täis teed on",
+    "sources": "Teised allikad",
+    "units": "Kauguste ühik"
+  },
+  "scenarios": {
+    "rush": [
+      "Hommikune tipptund",
+      "Kiirteel on ummik ja liiklusõnnetus. See on ikkagi kiireim tee."
+    ],
+    "quiet": [
+      "Vaiksed teed",
+      "Liiklust peaaegu pole. Alles on ainult teetööd ja suletud tänav."
+    ],
+    "closure": [
+      "Kiirtee suletud",
+      "Kiirtee on pärast liiklusõnnetust suletud. Töötee läheb läbi linna."
+    ],
+    "quota": [
+      "Kvoot otsas",
+      "Incident Detailsi päringud on otsas. Marsruudi teated jäävad alles, kuid üksikasjadeta; linn näitab ainult teiste allikate teateid."
+    ],
+    "failed": [
+      "Vastust pole",
+      "Viimane uuendus ebaõnnestus. Kaart ütleb seda ja jätab varasemad teated alles."
+    ]
+  },
+  "install": {
+    "eyebrow": "Paigaldamine",
+    "title": "Neli sammu kaardini.",
+    "steps": [
+      [
+        "Paigalda sidumine",
+        "Marketplace'i (HACS) kaudu, kus see on vaikeloendis, või käsitsi."
+      ],
+      [
+        "Hangi tasuta API võti",
+        "Registreeru aadressil developer.tomtom.com. Võti ootab seal töölaual ja makseviisi ei küsita."
+      ],
+      [
+        "Lisa ala või marsruut",
+        "{settings} → {devices_services} → {add_integration}: otsi TomTomi, kleebi võti ja vali, mida jälgida."
+      ],
+      [
+        "Pane kaart vaatesse",
+        "{add_card} → TomTom. Kõike, mida sellel lehel näed, saab seada selle visuaalses redaktoris."
+      ]
+    ],
+    "docs": "Loe dokumentatsiooni"
+  },
+  "foot": {
+    "unofficial": "Mitteametlik.",
+    "disclaimer": "Ei ole TomTomi, blitzer.de ega Lufopiga seotud ega nende heaks kiidetud või toetatud. „TomTom“ ja selle logo on ettevõtte TomTom International B.V. kaubamärgid.",
+    "simulated": "Selle lehe linn on välja mõeldud: selle teed, liiklus ja teated on leiutatud. Sinu brauserist ei lahku mingeid andmeid.",
+    "more": "Veel sidumisi:",
+    "more_text": "Minu teiste sidumistega tutvumiseks vaata lehte {hub}.",
+    "thanks": "Kui mõnest minu sidumisest on sulle abi olnud, rõõmustaksin kohvi või õlle üle.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopeeritud"
+  },
+  "docs": {
+    "groups": {
+      "start": "Alustamine",
+      "features": "Funktsioonid",
+      "entities": "Olemid",
+      "automations": "Automatiseeringud",
+      "card": "Vaate kaart",
+      "help": "Abi"
+    },
+    "menu": "Dokumentatsioon",
+    "on_this_page": "Sellel lehel",
+    "prev": "Eelmine",
+    "next": "Järgmine"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "適用於 Home Assistant 的 TomTom",
+    "description": "試用 Home Assistant 整合 TomTom 的儀表板卡片：真正的卡片，搭配虛構城鎮的道路。"
+  },
+  "nav": {
+    "label": "章節",
+    "try": "即時試用卡片",
+    "install": "安裝",
+    "theme": "切換淺色與深色",
+    "language": "本頁語言",
+    "docs": "說明文件"
+  },
+  "suggest": {
+    "text": "本頁也有繁體中文版。",
+    "go": "切換",
+    "close": "關閉"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant 整合",
+    "title_before": "前方路況，",
+    "title_em": "出門前",
+    "title_after": "就知道。",
+    "lede": "TomTom 的交通通報與你的通勤行車時間，盡在 Home Assistant：以感測器、警示，以及附地圖的卡片呈現。",
+    "marketplace": "在 Marketplace 中開啟",
+    "reasons": [
+      [
+        "38 分鐘",
+        "你的通勤，就在此刻",
+        "TomTom 在每次輪詢時重新計算你的路線：此刻最快的走法、所需的分鐘數，以及其中有多少是交通造成的。"
+      ],
+      [
+        "13 種",
+        "途中的每則通報",
+        "塞車、封閉、施工、事故、故障車輛與路上的天氣——每種類型都有自己的開關。"
+      ],
+      [
+        "+9",
+        "有新狀況就通知你",
+        "隨附的藍圖會傳送通知、朗讀出來，或列出所有通報。不需要 YAML。"
+      ],
+      [
+        "A → B",
+        "在卡片上規劃路線",
+        "選擇起點、途經點與終點，查看這段路及其路況，並儲存為路線。"
+      ],
+      [
+        "1 組金鑰",
+        "免費的 API 金鑰就夠用",
+        "不需付款方式。整合會計算每次請求，並在當月額度用完前發出警告。"
+      ],
+      [
+        "免 YAML",
+        "打造你自己的卡片",
+        "每種顏色、字體、符號與背景都在卡片的視覺化編輯器中設定。不需要 YAML，也不需要 card-mod。"
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "試玩區",
+    "title": "改一改，讓道路塞滿車，看卡片如何跟上。",
+    "text": "左邊是卡片自己的視覺化編輯器，包含它的每一個選項，不需要 YAML，也不需要 card-mod。第二個分頁是交通：道路有多擁擠、有什麼阻礙，以及 TomTom 沒有回應時卡片會顯示什麼。",
+    "tab_editor": "卡片編輯器",
+    "tab_station": "交通",
+    "editor_hint": "這就是卡片自己的編輯器，和 Home Assistant 中顯示的一樣。上傳的圖片只會留在你的瀏覽器裡。",
+    "wrong": "目前狀況",
+    "ha_language": "Home Assistant 的語言",
+    "tip": "點擊通報，就能在地圖上找到它。在上方的下拉選單中，可切換到城鎮或規劃新路線——地址可試試「Ferry Hill」、「Station」或「Millbrook」。",
+    "yaml_head": "儀表板儲存的內容",
+    "reset": "重設",
+    "copy": "複製",
+    "yaml_note": "只有你變更過的部分。其餘一律依照卡片的預設值，日後的版本才能加以改進。",
+    "note": "本頁的卡片就是整合隨附的那個檔案。城鎮、道路、交通與通報都是虛構的，地圖則在你的瀏覽器中繪製：不會向 TomTom、blitzer.de 或 Lufop 查詢任何資料。",
+    "format": "版面",
+    "traffic": "道路有多擁擠",
+    "sources": "其他來源",
+    "units": "距離單位"
+  },
+  "scenarios": {
+    "rush": [
+      "早晨尖峰",
+      "高速公路上有塞車與事故。它仍是最快的走法。"
+    ],
+    "quiet": [
+      "道路暢通",
+      "幾乎沒有車流。只剩施工與一條封閉的街道。"
+    ],
+    "closure": [
+      "高速公路封閉",
+      "高速公路因事故封閉。通勤路線改為穿越市區。"
+    ],
+    "quota": [
+      "額度已用完",
+      "已無 Incident Details 請求可用。路線保留其通報，但不含詳細資料；城鎮只顯示其他來源的通報。"
+    ],
+    "failed": [
+      "沒有回應",
+      "上次更新失敗。卡片會說明，並保留先前的通報。"
+    ]
+  },
+  "install": {
+    "eyebrow": "安裝",
+    "title": "四個步驟就有卡片。",
+    "steps": [
+      [
+        "安裝整合",
+        "透過 Marketplace (HACS) 安裝，它就在預設清單中，或手動安裝。"
+      ],
+      [
+        "取得免費的 API 金鑰",
+        "到 developer.tomtom.com 註冊。金鑰就在儀表板裡等著你，不會要求付款方式。"
+      ],
+      [
+        "加入範圍或路線",
+        "{settings} → {devices_services} → {add_integration}：搜尋 TomTom，貼上金鑰，並選擇要關注的內容。"
+      ],
+      [
+        "把卡片放到儀表板上",
+        "{add_card} → TomTom。本頁上的一切都在它的視覺化編輯器中設定。"
+      ]
+    ],
+    "docs": "閱讀說明文件"
+  },
+  "foot": {
+    "unofficial": "非官方。",
+    "disclaimer": "與 TomTom、blitzer.de 或 Lufop 無關聯，也未獲其認可或支援。「TomTom」及其標誌是 TomTom International B.V. 的商標。",
+    "simulated": "本頁的城鎮是虛構的：其道路、交通與通報都是杜撰的。沒有任何資料會離開你的瀏覽器。",
+    "more": "更多整合：",
+    "more_text": "歡迎到 {hub} 看看我的其他整合。",
+    "thanks": "如果我的某個整合幫到了你，歡迎請我喝杯咖啡或啤酒。",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "已複製"
+  },
+  "docs": {
+    "groups": {
+      "start": "開始使用",
+      "features": "功能",
+      "entities": "實體",
+      "automations": "自動化",
+      "card": "儀表板卡片",
+      "help": "說明"
+    },
+    "menu": "說明文件",
+    "on_this_page": "本頁內容",
+    "prev": "上一頁",
+    "next": "下一頁"
+  }
+}

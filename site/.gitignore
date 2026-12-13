@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+# copied from the integration by scripts/sync-card.mjs
+public/card/
+src/demo/mdi.json
+src/demo/words.json
+src/assets/docs/
+public/docs/

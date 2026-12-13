@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom pour Home Assistant",
+    "description": "Essayez la carte de tableau de bord de l'intégration TomTom pour Home Assistant : la vraie carte, sur les routes d'une ville inventée."
+  },
+  "nav": {
+    "label": "Sections",
+    "try": "Essayer la carte en direct",
+    "install": "Installation",
+    "theme": "Basculer entre clair et sombre",
+    "language": "Langue de cette page",
+    "docs": "Documentation"
+  },
+  "suggest": {
+    "text": "Cette page existe aussi en français.",
+    "go": "Changer",
+    "close": "Fermer"
+  },
+  "hero": {
+    "eyebrow": "Intégration pour Home Assistant",
+    "title_before": "Ce qui vous attend sur la route, ",
+    "title_em": "avant de partir",
+    "title_after": ".",
+    "lede": "Les signalements de trafic de TomTom et le temps de votre trajet quotidien dans Home Assistant : en capteurs, en alertes, et sur une carte de tableau de bord avec un plan.",
+    "marketplace": "Ouvrir dans le Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Votre trajet, en ce moment",
+        "TomTom recalcule votre itinéraire à chaque interrogation : le chemin le plus rapide à cet instant, les minutes qu'il prend et combien d'entre elles sont dues au trafic."
+      ],
+      [
+        "13 types",
+        "Chaque signalement sur le chemin",
+        "Bouchons, fermetures, travaux, accidents, véhicules en panne et météo sur la route – chaque type a son propre interrupteur."
+      ],
+      [
+        "+9",
+        "Prévenu quand il y a du nouveau",
+        "Le blueprint fourni envoie une notification, la lit à voix haute ou liste tout ce qui est signalé. Sans YAML."
+      ],
+      [
+        "A → B",
+        "Planifier un itinéraire sur la carte",
+        "Choisissez un départ, des étapes et une destination, voyez le chemin avec son trafic, et enregistrez-le comme itinéraire."
+      ],
+      [
+        "1 clé",
+        "Une clé API gratuite suffit",
+        "Aucun moyen de paiement nécessaire. L'intégration compte chaque requête et avertit avant que le quota du mois ne soit épuisé."
+      ],
+      [
+        "Sans YAML",
+        "Une carte à votre image",
+        "Chaque couleur, police, symbole et fond se règle dans l'éditeur visuel de la carte. Sans YAML et sans card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Terrain d'essai",
+    "title": "Modifiez-la. Remplissez les routes. Regardez-la suivre.",
+    "text": "À gauche se trouve l'éditeur visuel de la carte, avec toutes ses options – sans YAML et sans card-mod. Le second onglet est le trafic : à quel point les routes sont chargées, ce qui gêne le passage, et ce que la carte affiche quand TomTom ne répond pas.",
+    "tab_editor": "Éditeur de la carte",
+    "tab_station": "Trafic",
+    "editor_hint": "C'est l'éditeur de la carte, tel que Home Assistant l'affiche. Les images téléversées restent dans votre navigateur.",
+    "wrong": "Ce qui se passe",
+    "ha_language": "Langue de Home Assistant",
+    "tip": "Cliquez sur un signalement pour le trouver sur la carte géographique. Dans la liste déroulante en haut, passez à la ville ou planifiez un nouvel itinéraire – comme adresse, essayez « Ferry Hill », « Station » ou « Millbrook ».",
+    "yaml_head": "Ce que le tableau de bord enregistre",
+    "reset": "Réinitialiser",
+    "copy": "Copier",
+    "yaml_note": "Seulement ce que vous avez modifié. Tout le reste suit les valeurs par défaut de la carte, pour qu'une version ultérieure puisse les améliorer.",
+    "note": "La carte de cette page est le fichier livré avec l'intégration. La ville, ses routes, le trafic et les signalements sont inventés, et le plan est dessiné dans votre navigateur : rien n'est demandé à TomTom, blitzer.de ou Lufop.",
+    "format": "Format",
+    "traffic": "À quel point les routes sont chargées",
+    "sources": "Autres sources",
+    "units": "Distances en"
+  },
+  "scenarios": {
+    "rush": [
+      "Heure de pointe du matin",
+      "Un bouchon et un accident sur l'autoroute. C'est tout de même le chemin le plus rapide."
+    ],
+    "quiet": [
+      "Routes calmes",
+      "Presque pas de trafic. Il ne reste que des travaux et une rue barrée."
+    ],
+    "closure": [
+      "Autoroute fermée",
+      "L'autoroute est fermée après un accident. Le trajet passe par la ville."
+    ],
+    "quota": [
+      "Quota épuisé",
+      "Il ne reste plus de requêtes Incident Details. L'itinéraire garde ses signalements, sans leurs détails ; la ville n'affiche que ceux des autres sources."
+    ],
+    "failed": [
+      "Pas de réponse",
+      "La dernière actualisation a échoué. La carte l'indique et garde les signalements d'avant."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Quatre étapes jusqu'à la carte.",
+    "steps": [
+      [
+        "Installer l'intégration",
+        "Via le Marketplace (HACS), où elle figure dans la liste par défaut, ou à la main."
+      ],
+      [
+        "Obtenir une clé API gratuite",
+        "Inscrivez-vous sur developer.tomtom.com. La clé vous attend dans le tableau de bord, et aucun moyen de paiement n'est demandé."
+      ],
+      [
+        "Ajouter un secteur ou un itinéraire",
+        "{settings} → {devices_services} → {add_integration} : recherchez TomTom, collez la clé et choisissez ce qu'il faut surveiller."
+      ],
+      [
+        "Placer la carte sur un tableau de bord",
+        "{add_card} → TomTom. Tout ce que montre cette page se règle dans son éditeur visuel."
+      ]
+    ],
+    "docs": "Lire la documentation"
+  },
+  "foot": {
+    "unofficial": "Non officiel.",
+    "disclaimer": "Sans lien avec TomTom, blitzer.de ou Lufop, ni approuvé ni pris en charge par eux. « TomTom » et son logo sont des marques de TomTom International B.V.",
+    "simulated": "La ville de cette page est inventée : ses routes, son trafic et ses signalements sont fictifs. Aucune donnée ne quitte votre navigateur.",
+    "more": "Autres intégrations :",
+    "more_text": "Rendez-vous sur {hub} pour découvrir mes autres intégrations.",
+    "thanks": "Si l'une de mes intégrations vous a aidé, un café ou une bière me ferait plaisir.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copié"
+  },
+  "docs": {
+    "groups": {
+      "start": "Premiers pas",
+      "features": "Fonctionnalités",
+      "entities": "Entités",
+      "automations": "Automatisations",
+      "card": "Carte de tableau de bord",
+      "help": "Aide"
+    },
+    "menu": "Documentation",
+    "on_this_page": "Sur cette page",
+    "prev": "Précédent",
+    "next": "Suivant"
+  }
+}

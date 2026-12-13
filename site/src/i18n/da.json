@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom til Home Assistant",
+    "description": "Prøv kortet til betjeningspanelet fra integrationen TomTom til Home Assistant: det rigtige kort, på vejene i en opdigtet by."
+  },
+  "nav": {
+    "label": "Afsnit",
+    "try": "Prøv kortet live",
+    "install": "Installation",
+    "theme": "Skift mellem lyst og mørkt",
+    "language": "Sprog på denne side",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Denne side findes også på dansk.",
+    "go": "Skift",
+    "close": "Luk"
+  },
+  "hero": {
+    "eyebrow": "Integration til Home Assistant",
+    "title_before": "Hvad der venter på vejen, ",
+    "title_em": "før du kører",
+    "title_after": ".",
+    "lede": "TomToms trafikmeldinger og din pendlerturs rejsetid i Home Assistant: som sensorer, som beskeder og på et kort til betjeningspanelet med landkort.",
+    "marketplace": "Åbn i Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Din pendlertur, lige nu",
+        "TomTom beregner din rute igen ved hver forespørgsel: den hurtigste vej i dette øjeblik, minutterne den tager, og hvor mange af dem der er trafik."
+      ],
+      [
+        "13 typer",
+        "Hver melding undervejs",
+        "Køer, spærringer, vejarbejde, uheld, havarerede køretøjer og vejret på vejen – hver type har sin egen kontakt."
+      ],
+      [
+        "+9",
+        "Få besked, når der er nyt",
+        "Den medfølgende blueprint sender en notifikation, læser op eller viser en liste over alt, der er meldt. Ingen YAML nødvendig."
+      ],
+      [
+        "A → B",
+        "Planlæg en rute på kortet",
+        "Vælg en start, stop og en destination, se vejen med dens trafik, og gem den som rute."
+      ],
+      [
+        "1 nøgle",
+        "En gratis API-nøgle er nok",
+        "Intet betalingsmiddel nødvendigt. Integrationen tæller hver anmodning og advarer, før månedens kvote slipper op."
+      ],
+      [
+        "Ingen YAML",
+        "Gør kortet til dit eget",
+        "Hver farve, skrift, hvert symbol og hver baggrund indstilles i kortets visuelle editor. Ingen YAML og ingen card-mod nødvendig."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Legeplads",
+    "title": "Lav det om. Fyld vejene. Se det følge med.",
+    "text": "Til venstre er kortets egen visuelle editor med alle dens muligheder – ingen YAML og ingen card-mod. Den anden fane er trafikken: hvor fyldte vejene er, hvad der spærrer, og hvad kortet viser, når TomTom ikke svarer.",
+    "tab_editor": "Korteditor",
+    "tab_station": "Trafik",
+    "editor_hint": "Dette er kortets egen editor, sådan som Home Assistant viser den. Uploadede billeder bliver i din browser.",
+    "wrong": "Hvad der sker",
+    "ha_language": "Home Assistants sprog",
+    "tip": "Klik på en melding for at finde den på landkortet. I rullemenuen øverst kan du skifte til byen eller planlægge en ny rute – prøv “Ferry Hill”, “Station” eller “Millbrook” som adresse.",
+    "yaml_head": "Hvad betjeningspanelet gemmer",
+    "reset": "Nulstil",
+    "copy": "Kopiér",
+    "yaml_note": "Kun det, du har ændret. Alt andet følger kortets standarder, så en senere version kan forbedre dem.",
+    "note": "Kortet på denne side er den fil, integrationen leveres med. Byen, dens veje, trafikken og meldingerne er opdigtede, og landkortet tegnes i din browser: TomTom, blitzer.de og Lufop bliver ikke spurgt om noget.",
+    "format": "Format",
+    "traffic": "Hvor fyldte vejene er",
+    "sources": "Yderligere kilder",
+    "units": "Afstande i"
+  },
+  "scenarios": {
+    "rush": [
+      "Morgentrafik",
+      "En kø og et uheld på motorvejen. Den er stadig den hurtigste vej."
+    ],
+    "quiet": [
+      "Rolige veje",
+      "Næsten ingen trafik. Kun vejarbejde og en spærret gade er tilbage."
+    ],
+    "closure": [
+      "Motorvej spærret",
+      "Motorvejen er spærret efter et uheld. Pendlerturen går gennem byen."
+    ],
+    "quota": [
+      "Kvoten brugt op",
+      "Der er ingen Incident Details-anmodninger tilbage. Ruten beholder sine meldinger, uden deres detaljer; byen viser kun de yderligere kilders meldinger."
+    ],
+    "failed": [
+      "Intet svar",
+      "Den seneste opdatering mislykkedes. Kortet siger det og beholder meldingerne fra før."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Fire trin til kortet.",
+    "steps": [
+      [
+        "Installér integrationen",
+        "Via Marketplace (HACS), hvor den står på standardlisten, eller manuelt."
+      ],
+      [
+        "Få en gratis API-nøgle",
+        "Opret dig på developer.tomtom.com. Nøglen ligger klar i dashboardet, og der spørges ikke om et betalingsmiddel."
+      ],
+      [
+        "Tilføj et område eller en rute",
+        "{settings} → {devices_services} → {add_integration}: søg efter TomTom, indsæt nøglen, og vælg, hvad der skal holdes øje med."
+      ],
+      [
+        "Sæt kortet på et betjeningspanel",
+        "{add_card} → TomTom. Alt på denne side indstilles i dets visuelle editor."
+      ]
+    ],
+    "docs": "Læs dokumentationen"
+  },
+  "foot": {
+    "unofficial": "Uofficiel.",
+    "disclaimer": "Ikke tilknyttet, godkendt eller understøttet af TomTom, blitzer.de eller Lufop. “TomTom” og logoet er varemærker tilhørende TomTom International B.V.",
+    "simulated": "Byen på denne side er opdigtet: dens veje, dens trafik og dens meldinger er opfundne. Ingen data forlader din browser.",
+    "more": "Flere integrationer:",
+    "more_text": "Kig forbi {hub} for at se mine andre integrationer.",
+    "thanks": "Hvis en af mine integrationer har hjulpet dig, bliver jeg glad for en kop kaffe eller en øl.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopieret"
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom godt i gang",
+      "features": "Funktioner",
+      "entities": "Entiteter",
+      "automations": "Automatiseringer",
+      "card": "Kort til betjeningspanelet",
+      "help": "Hjælp"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "På denne side",
+    "prev": "Forrige",
+    "next": "Næste"
+  }
+}

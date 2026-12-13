@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom pro Home Assistant",
+    "description": "Vyzkoušejte kartu pro dashboard z integrace TomTom pro Home Assistant: skutečnou kartu na silnicích vymyšleného města."
+  },
+  "nav": {
+    "label": "Oddíly",
+    "try": "Vyzkoušet kartu naživo",
+    "install": "Instalace",
+    "theme": "Přepnout mezi světlým a tmavým vzhledem",
+    "language": "Jazyk této stránky",
+    "docs": "Dokumentace"
+  },
+  "suggest": {
+    "text": "Tato stránka je k dispozici také v češtině.",
+    "go": "Přepnout",
+    "close": "Zavřít"
+  },
+  "hero": {
+    "eyebrow": "Integrace pro Home Assistant",
+    "title_before": "Co vás čeká na silnici, ",
+    "title_em": "ještě než vyjedete",
+    "title_after": ".",
+    "lede": "Dopravní hlášení TomTomu a doba jízdy vaší cesty do práce v Home Assistantu: jako senzory, jako upozornění a na kartě s mapou.",
+    "marketplace": "Otevřít v Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Vaše cesta do práce právě teď",
+        "TomTom při každém dotazu spočítá vaši trasu znovu: cestu v tuto chvíli nejrychlejší, kolik minut zabere a kolik z nich připadá na provoz."
+      ],
+      [
+        "13 druhů",
+        "Každé hlášení na cestě",
+        "Zácpy, uzavírky, práce na silnici, nehody, porouchaná vozidla a počasí na silnici – každý druh má vlastní přepínač."
+      ],
+      [
+        "+9",
+        "Zpráva, když je něco nového",
+        "Dodávaná šablona pošle oznámení, přečte ho nahlas nebo vypíše vše, co je hlášeno. Bez YAML."
+      ],
+      [
+        "A → B",
+        "Naplánujte trasu na kartě",
+        "Vyberte start, zastávky a cíl, prohlédněte si cestu s jejím provozem a uložte ji jako trasu."
+      ],
+      [
+        "1 klíč",
+        "Stačí bezplatný API klíč",
+        "Bez platební metody. Integrace počítá každý požadavek a varuje, než měsíční kvóta dojde."
+      ],
+      [
+        "Bez YAML",
+        "Přizpůsobte si kartu",
+        "Každá barva, písmo, symbol i pozadí se nastavuje ve vizuálním editoru karty. Bez YAML a bez card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Hřiště",
+    "title": "Změňte ji. Zaplňte silnice. Sledujte, jak je následuje.",
+    "text": "Vlevo je vlastní vizuální editor karty se všemi jejími volbami – bez YAML a bez card-mod. Druhá záložka je provoz: jak plné jsou silnice, co stojí v cestě a co karta ukáže, když TomTom neodpovídá.",
+    "tab_editor": "Editor karty",
+    "tab_station": "Provoz",
+    "editor_hint": "Toto je vlastní editor karty, jak ho zobrazuje Home Assistant. Nahrané obrázky zůstávají ve vašem prohlížeči.",
+    "wrong": "Co se právě děje",
+    "ha_language": "Jazyk Home Assistant",
+    "tip": "Klikněte na hlášení a najdete ho na mapě. V rozbalovací nabídce nahoře přepněte na město nebo naplánujte novou trasu – jako adresu zkuste „Ferry Hill“, „Station“ nebo „Millbrook“.",
+    "yaml_head": "Co si dashboard ukládá",
+    "reset": "Obnovit",
+    "copy": "Kopírovat",
+    "yaml_note": "Jen to, co jste změnili. Vše ostatní se řídí výchozími hodnotami karty, takže je pozdější verze může vylepšit.",
+    "note": "Karta na této stránce je soubor, který integrace dodává. Město, jeho silnice, provoz i hlášení jsou vymyšlené a mapa se kreslí ve vašem prohlížeči: TomTomu, blitzer.de ani Lufopu se nic neptá.",
+    "format": "Formát",
+    "traffic": "Jak plné jsou silnice",
+    "sources": "Další zdroje",
+    "units": "Vzdálenosti v"
+  },
+  "scenarios": {
+    "rush": [
+      "Ranní špička",
+      "Zácpa a nehoda na dálnici. Přesto je to nejrychlejší cesta."
+    ],
+    "quiet": [
+      "Klidné silnice",
+      "Téměř žádný provoz. Zbývají jen práce na silnici a uzavřená ulice."
+    ],
+    "closure": [
+      "Dálnice uzavřena",
+      "Dálnice je po nehodě uzavřená. Cesta do práce vede přes město."
+    ],
+    "quota": [
+      "Kvóta vyčerpána",
+      "Nezbývají žádné požadavky Incident Details. Trase zůstávají její hlášení bez podrobností; město ukazuje jen hlášení dalších zdrojů."
+    ],
+    "failed": [
+      "Bez odpovědi",
+      "Poslední aktualizace selhala. Karta to oznámí a ponechá předchozí hlášení."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalace",
+    "title": "Čtyři kroky ke kartě.",
+    "steps": [
+      [
+        "Nainstalujte integraci",
+        "Přes Marketplace (HACS), kde je ve výchozím seznamu, nebo ručně."
+      ],
+      [
+        "Získejte bezplatný API klíč",
+        "Zaregistrujte se na developer.tomtom.com. Klíč už čeká v dashboardu a platební metoda se nevyžaduje."
+      ],
+      [
+        "Přidejte oblast nebo trasu",
+        "{settings} → {devices_services} → {add_integration}: vyhledejte TomTom, vložte klíč a zvolte, co se má sledovat."
+      ],
+      [
+        "Umístěte kartu na dashboard",
+        "{add_card} → TomTom. Vše na této stránce se nastavuje v jejím vizuálním editoru."
+      ]
+    ],
+    "docs": "Přečíst dokumentaci"
+  },
+  "foot": {
+    "unofficial": "Neoficiální.",
+    "disclaimer": "Není spojeno s TomTomem, blitzer.de ani Lufopem a není jimi schváleno ani podporováno. „TomTom“ a jeho logo jsou ochranné známky společnosti TomTom International B.V.",
+    "simulated": "Město na této stránce je vymyšlené: jeho silnice, provoz i hlášení jsou smyšlené. Žádná data neopouštějí váš prohlížeč.",
+    "more": "Další integrace:",
+    "more_text": "Podívejte se na {hub} a prozkoumejte mé další integrace.",
+    "thanks": "Pokud vám některá z mých integrací pomohla, potěší mě káva nebo pivo.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Zkopírováno"
+  },
+  "docs": {
+    "groups": {
+      "start": "Začínáme",
+      "features": "Funkce",
+      "entities": "Entity",
+      "automations": "Automatizace",
+      "card": "Karta pro dashboard",
+      "help": "Nápověda"
+    },
+    "menu": "Dokumentace",
+    "on_this_page": "Na této stránce",
+    "prev": "Předchozí",
+    "next": "Další"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TomTom pentru Home Assistant",
+    "description": "Încearcă cardul de dashboard al integrării TomTom pentru Home Assistant: cardul real, pe drumurile unui oraș inventat."
+  },
+  "nav": {
+    "label": "Secțiuni",
+    "try": "Încearcă cardul live",
+    "install": "Instalare",
+    "theme": "Comută între deschis și întunecat",
+    "language": "Limba acestei pagini",
+    "docs": "Documentație"
+  },
+  "suggest": {
+    "text": "Această pagină este disponibilă și în română.",
+    "go": "Schimbă",
+    "close": "Închide"
+  },
+  "hero": {
+    "eyebrow": "Integrare pentru Home Assistant",
+    "title_before": "Ce te așteaptă pe drum, ",
+    "title_em": "înainte să pleci",
+    "title_after": ".",
+    "lede": "Rapoartele de trafic TomTom și timpul de călătorie al navetei tale în Home Assistant: ca senzori, ca notificări și pe un card cu hartă.",
+    "marketplace": "Deschide în Marketplace",
+    "reasons": [
+      [
+        "38 min",
+        "Naveta ta, chiar acum",
+        "TomTom recalculează ruta la fiecare interogare: cel mai rapid drum în acest moment, minutele lui și câte dintre ele înseamnă trafic."
+      ],
+      [
+        "13 tipuri",
+        "Fiecare raport de pe drum",
+        "Ambuteiaje, drumuri închise, lucrări, accidente, vehicule în pană și vremea de pe șosea – fiecare tip are propriul comutator."
+      ],
+      [
+        "+9",
+        "Afli când apare ceva nou",
+        "Șablonul inclus trimite o notificare, o citește cu voce tare sau listează tot ce este raportat. Fără YAML."
+      ],
+      [
+        "A → B",
+        "Planifică o rută pe card",
+        "Alege un start, opriri și o destinație, vezi drumul cu traficul lui și salvează-l ca rută."
+      ],
+      [
+        "1 cheie",
+        "O cheie API gratuită este de ajuns",
+        "Nu e nevoie de o metodă de plată. Integrarea numără fiecare cerere și avertizează înainte să se epuizeze cota unei luni."
+      ],
+      [
+        "Fără YAML",
+        "Fă cardul să fie al tău",
+        "Fiecare culoare, font, simbol și fundal se setează în editorul vizual al cardului. Fără YAML și fără card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Teren de joacă",
+    "title": "Schimbă-l. Umple drumurile. Privește cum reacționează.",
+    "text": "În stânga este editorul vizual propriu al cardului, cu toate opțiunile lui – fără YAML și fără card-mod. A doua filă este traficul: cât de pline sunt drumurile, ce stă în cale și ce arată cardul când TomTom nu răspunde.",
+    "tab_editor": "Editorul cardului",
+    "tab_station": "Trafic",
+    "editor_hint": "Acesta este editorul propriu al cardului, așa cum îl afișează Home Assistant. Imaginile încărcate rămân în browserul tău.",
+    "wrong": "Ce se întâmplă",
+    "ha_language": "Limba Home Assistant",
+    "tip": "Apasă pe un raport pentru a-l găsi pe hartă. În lista derulantă de sus, treci la oraș sau planifică o rută nouă – ca adresă, încearcă „Ferry Hill”, „Station” sau „Millbrook”.",
+    "yaml_head": "Ce salvează dashboardul",
+    "reset": "Resetează",
+    "copy": "Copiază",
+    "yaml_note": "Doar ce ai schimbat. Restul urmează valorile implicite ale cardului, astfel încât o versiune ulterioară să le poată îmbunătăți.",
+    "note": "Cardul de pe această pagină este fișierul livrat cu integrarea. Orașul, drumurile lui, traficul și rapoartele sunt inventate, iar harta este desenată în browserul tău: nu se cere nimic de la TomTom, blitzer.de sau Lufop.",
+    "format": "Format",
+    "traffic": "Cât de pline sunt drumurile",
+    "sources": "Alte surse",
+    "units": "Distanțe în"
+  },
+  "scenarios": {
+    "rush": [
+      "Ora de vârf, dimineața",
+      "Un ambuteiaj și un accident pe autostradă. Tot ea este drumul cel mai rapid."
+    ],
+    "quiet": [
+      "Drumuri libere",
+      "Aproape deloc trafic. Au rămas doar niște lucrări și o stradă închisă."
+    ],
+    "closure": [
+      "Autostradă închisă",
+      "Autostrada este închisă după un accident. Naveta trece prin oraș."
+    ],
+    "quota": [
+      "Cotă epuizată",
+      "Nu mai sunt cereri Incident Details. Ruta își păstrează rapoartele, fără detaliile lor; orașul arată doar rapoartele celorlalte surse."
+    ],
+    "failed": [
+      "Niciun răspuns",
+      "Ultima actualizare a eșuat. Cardul o spune și păstrează rapoartele de dinainte."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalare",
+    "title": "Patru pași până la card.",
+    "steps": [
+      [
+        "Instalează integrarea",
+        "Prin Marketplace (HACS), unde se află în lista implicită, sau manual."
+      ],
+      [
+        "Obține o cheie API gratuită",
+        "Înregistrează-te pe developer.tomtom.com. Cheia te așteaptă în panoul de acolo și nu se cere nicio metodă de plată."
+      ],
+      [
+        "Adaugă o zonă sau o rută",
+        "{settings} → {devices_services} → {add_integration}: caută TomTom, lipește cheia și alege ce să fie urmărit."
+      ],
+      [
+        "Pune cardul pe un dashboard",
+        "{add_card} → TomTom. Tot ce vezi pe această pagină se setează în editorul lui vizual."
+      ]
+    ],
+    "docs": "Citește documentația"
+  },
+  "foot": {
+    "unofficial": "Neoficial.",
+    "disclaimer": "Nu este afiliat cu TomTom, blitzer.de sau Lufop și nici aprobat sau susținut de acestea. „TomTom” și logoul său sunt mărci ale TomTom International B.V.",
+    "simulated": "Orașul de pe această pagină este inventat: drumurile, traficul și rapoartele lui sunt născocite. Nicio dată nu părăsește browserul tău.",
+    "more": "Mai multe integrări:",
+    "more_text": "Aruncă o privire pe {hub} pentru a descoperi celelalte integrări ale mele.",
+    "thanks": "Dacă una dintre integrările mele te-a ajutat, m-aș bucura de o cafea sau o bere.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiat"
+  },
+  "docs": {
+    "groups": {
+      "start": "Primii pași",
+      "features": "Funcții",
+      "entities": "Entități",
+      "automations": "Automatizări",
+      "card": "Card de dashboard",
+      "help": "Ajutor"
+    },
+    "menu": "Documentație",
+    "on_this_page": "Pe această pagină",
+    "prev": "Înapoi",
+    "next": "Înainte"
+  }
+}
