@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Radars nous"
             },
+            "last_update": {
+                "name": "Última actualització"
+            },
             "travel_time": {
                 "name": "Temps de viatge"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nova durant"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Actualitza"
             }
         },
         "binary_sensor": {

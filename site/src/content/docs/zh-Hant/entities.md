@@ -10,6 +10,8 @@ description: "整合建立的每個感測器、「TomTom 一般」裝置，以�
 | 數量感測器：**通報** | `sensor.<entry>_reports` | 項目提供多少則通報——最近的那些，以 **通報數量** 為上限；`in_range` 則表示總共有多少則。它的屬性依類型細分數量，帶有 `last_update` 與 `new` ——以同樣提供的通報計算，因此與卡片的徽章一致——也是唯一能讀取項目設定與即時路線數值的地方：`search_mode`、`new_minutes`、`distance_unit`，以及即時路線上的 `travel_time_minutes`、`traffic_delay_minutes`、`route_distance_km` 與 `route_changed`。項目沒有 Incident Details 可用時——TomTom 已無剩餘，或已達每日上限——`incident_details_ok` 為 false，請見[額度用完時](../quota/#額度用完時)。 |
 | 每則通報一個 `geo_location` 實體 | `geo_location.<entry>_road_closed_a8` | 隨通報出現與消失而建立與移除。沒有固定的實體池。以類型與道路命名，或以路段起點的地點命名。 |
 | 數字：**視為新通報** | `number.<entry>_new_for` | 通報在多少分鐘內算是新的。與選項表單中的設定相同，放在受其影響的感測器旁。更改它是唯一 **不會** 重建項目的更改。 |
+| 按鈕：**更新** | `button.<entry>_refresh` | 不論間隔設定為何，立即查詢此項目。與動作 `tomtom.refresh` 相同。 |
+| 診斷感測器：**最後更新** | `sensor.<entry>_last_updated` | 此項目上次查詢通報的時間。 |
 | 數量感測器：**所有測速照相**、**新測速照相** | `sensor.<entry>_all_speed_cameras`, `sensor.<entry>_new_speed_cameras` | 提供的通報中有多少來自 blitzer.de 或 Lufop，其中又有多少是在項目的「新」時間內通報的——與 **通報** 計算、卡片顯示的是同一批通報，因此新的數量就是卡片的徽章。新的數量在兩次輪詢之間也會自行隨時間遞減，每分鐘一次。屬性中有各來源（`blitzer`、`lufop`）與各類型的數量、表示超出上限部分的 `in_range`，以及 `sources_ok`：blitzer.de 或 Lufop 沒有回應時為 false，連續三次這樣的輪詢後，其通報會從數量中消失，直到恢復回應。兩個來源都通報的測速照相只計一次，但同時列在兩者之下。 |
 | 僅限即時路線：**行車時間**、**交通延誤**、**路線長度** | `sensor.<entry>_travel_time`, `..._traffic_delay`, `..._route_length` | 路線此刻需要多久、其中有多少是延誤，以及路線有多長——請見[路線（起點/終點）](../route/)。 |
 | 診斷感測器：**本月 TomTom 請求** | `sensor.<entry>_tomtom_requests_this_month` | 此項目在本曆月送往 TomTom 的每次請求，屬性中有各 API 的數量與上個月的總數。每月從零開始。旁邊每個 API 還各有一個感測器，該來源開啟後也包括 **本月 blitzer.de**。 |

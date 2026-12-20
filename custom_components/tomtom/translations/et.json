@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Uued kiiruskaamerad"
             },
+            "last_update": {
+                "name": "Viimati uuendatud"
+            },
             "travel_time": {
                 "name": "Sõiduaeg"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Uuena loeb"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Värskenda"
             }
         },
         "binary_sensor": {

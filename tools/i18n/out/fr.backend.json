@@ -68,6 +68,7 @@
       "report_count": "Signalements",
       "cameras": "Tous les radars",
       "cameras_new": "Nouveaux radars",
+      "last_update": "Dernière mise à jour",
       "travel_time": "Temps de trajet",
       "traffic_delay": "Retard dû au trafic",
       "route_length": "Longueur de l'itinéraire",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nouveau pendant"
+    },
+    "button": {
+      "refresh": "Actualiser"
     },
     "binary_sensor": {
       "quota_at_risk": "Quota menacé"

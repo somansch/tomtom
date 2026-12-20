@@ -68,6 +68,7 @@
       "report_count": "Reports",
       "cameras": "All speed cameras",
       "cameras_new": "New speed cameras",
+      "last_update": "Last updated",
       "travel_time": "Travel time",
       "traffic_delay": "Traffic delay",
       "route_length": "Route length",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "New for"
+    },
+    "button": {
+      "refresh": "Refresh"
     },
     "binary_sensor": {
       "quota_at_risk": "Quota at risk"

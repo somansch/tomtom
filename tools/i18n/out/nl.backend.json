@@ -68,6 +68,7 @@
       "report_count": "Meldingen",
       "cameras": "Alle flitsers",
       "cameras_new": "Nieuwe flitsers",
+      "last_update": "Laatst bijgewerkt",
       "travel_time": "Reistijd",
       "traffic_delay": "Verkeersvertraging",
       "route_length": "Routelengte",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nieuw gedurende"
+    },
+    "button": {
+      "refresh": "Opnieuw laden"
     },
     "binary_sensor": {
       "quota_at_risk": "Quotum in gevaar"

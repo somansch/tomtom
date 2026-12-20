@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nya fartkameror"
             },
+            "last_update": {
+                "name": "Senast uppdaterad"
+            },
             "travel_time": {
                 "name": "Restid"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Ny i"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Uppdatera"
             }
         },
         "binary_sensor": {

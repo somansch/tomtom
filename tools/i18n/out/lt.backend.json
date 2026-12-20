@@ -68,6 +68,7 @@
       "report_count": "Pranešimai",
       "cameras": "Visi greičio matuokliai",
       "cameras_new": "Nauji greičio matuokliai",
+      "last_update": "Paskutinį kartą atnaujinta",
       "travel_time": "Kelionės laikas",
       "traffic_delay": "Eismo vėlavimas",
       "route_length": "Maršruto ilgis",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Laikoma nauja"
+    },
+    "button": {
+      "refresh": "Atnaujinti"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvota pavojuje"

@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Új traffipaxok"
             },
+            "last_update": {
+                "name": "Utoljára frissítve"
+            },
             "travel_time": {
                 "name": "Menetidő"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Újnak számít"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Frissítés"
             }
         },
         "binary_sensor": {

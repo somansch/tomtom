@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "กล้องจับความเร็วใหม่"
             },
+            "last_update": {
+                "name": "อัปเดตล่าสุด"
+            },
             "travel_time": {
                 "name": "เวลาเดินทาง"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "นับว่าใหม่เป็นเวลา"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "รีเฟรช"
             }
         },
         "binary_sensor": {

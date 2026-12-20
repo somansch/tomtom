@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "新しい速度取締カメラ"
             },
+            "last_update": {
+                "name": "最終更新"
+            },
             "travel_time": {
                 "name": "所要時間"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "新着とみなす時間"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "更新"
             }
         },
         "binary_sensor": {

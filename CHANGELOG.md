@@ -2,6 +2,15 @@
 
 All notable changes to this integration are documented here.
 
+## v1.5.0
+
+### Added
+- **A Refresh button on every entry.** `button.<entry>_refresh` fetches the entry right now, whatever its interval and a live route's hours say - the same fetch the `tomtom.refresh` action starts, without an entry id to look up. For a dashboard, a voice assistant or `button.press` in an automation.
+- **Last updated as a sensor of its own.** `sensor.<entry>_last_updated`, a timestamp under Diagnostics: when the entry last fetched its reports. The `last_update` attribute of the Reports sensor stays as it is.
+
+### Changed
+- **An entry set to manual only no longer fetches when Home Assistant starts.** With the update interval at **0**, an entry still fetched once at every start and at every reload. A route of 300 km with blitzer.de switched on sent 60 requests to it each time, and two restarts within a few minutes ran into blitzer.de's limit (HTTP 429). Such an entry now keeps what it last fetched - its reports, and for a live route its line, travel time and delay - and takes it up again after a restart or a reload, without a request. **Last update** keeps showing when the reports were really fetched. The entry fetches when the **`tomtom.refresh`** action asks, when it is new, and once after its settings, Home Assistant's language or the further sources have changed. The first start after this update fetches once more. Entries with an interval fetch at the start as before.
+
 ## v1.4.0
 
 ### Added

@@ -68,6 +68,7 @@
       "report_count": "Meldungen",
       "cameras": "Alle Blitzer",
       "cameras_new": "Neue Blitzer",
+      "last_update": "Letzte Aktualisierung",
       "travel_time": "Fahrzeit",
       "traffic_delay": "Verzögerung",
       "route_length": "Routenlänge",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Neu für"
+    },
+    "button": {
+      "refresh": "Aktualisieren"
     },
     "binary_sensor": {
       "quota_at_risk": "Kontingent gefährdet"

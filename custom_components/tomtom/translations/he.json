@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "מצלמות מהירות חדשות"
             },
+            "last_update": {
+                "name": "עודכן לאחרונה"
+            },
             "travel_time": {
                 "name": "זמן נסיעה"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "חדש למשך"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "רענן"
             }
         },
         "binary_sensor": {

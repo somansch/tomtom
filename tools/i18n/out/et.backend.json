@@ -68,6 +68,7 @@
       "report_count": "Teated",
       "cameras": "Kõik kiiruskaamerad",
       "cameras_new": "Uued kiiruskaamerad",
+      "last_update": "Viimati uuendatud",
       "travel_time": "Sõiduaeg",
       "traffic_delay": "Liiklusviivitus",
       "route_length": "Marsruudi pikkus",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Uuena loeb"
+    },
+    "button": {
+      "refresh": "Värskenda"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvoot ohus"

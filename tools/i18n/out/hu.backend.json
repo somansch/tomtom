@@ -68,6 +68,7 @@
       "report_count": "Jelentések",
       "cameras": "Összes traffipax",
       "cameras_new": "Új traffipaxok",
+      "last_update": "Utoljára frissítve",
       "travel_time": "Menetidő",
       "traffic_delay": "Forgalmi késés",
       "route_length": "Útvonal hossza",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Újnak számít"
+    },
+    "button": {
+      "refresh": "Frissítés"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvóta veszélyben"

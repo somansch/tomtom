@@ -68,6 +68,7 @@
       "report_count": "Segnalazioni",
       "cameras": "Tutti gli autovelox",
       "cameras_new": "Nuovi autovelox",
+      "last_update": "Ultimo aggiornamento",
       "travel_time": "Tempo di percorrenza",
       "traffic_delay": "Ritardo da traffico",
       "route_length": "Lunghezza del percorso",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nuova per"
+    },
+    "button": {
+      "refresh": "Aggiorna"
     },
     "binary_sensor": {
       "quota_at_risk": "Quota a rischio"

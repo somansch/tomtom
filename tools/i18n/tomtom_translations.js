@@ -128,6 +128,7 @@ function build(s) {
     entity: {
       sensor: Object.fromEntries(Object.entries(s.entities.sensor).map(([k, v]) => [k, { name: v }])),
       number: Object.fromEntries(Object.entries(s.entities.number).map(([k, v]) => [k, { name: v }])),
+      button: Object.fromEntries(Object.entries(s.entities.button).map(([k, v]) => [k, { name: v }])),
       binary_sensor: Object.fromEntries(Object.entries(s.entities.binary_sensor).map(([k, v]) => [k, { name: v }])),
     },
     config,

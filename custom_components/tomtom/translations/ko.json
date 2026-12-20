@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "새 과속 단속 카메라"
             },
+            "last_update": {
+                "name": "마지막 업데이트"
+            },
             "travel_time": {
                 "name": "소요 시간"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "신규 유지 시간"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "새로 고침"
             }
         },
         "binary_sensor": {

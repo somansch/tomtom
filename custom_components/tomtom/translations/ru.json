@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Новые камеры"
             },
+            "last_update": {
+                "name": "Последнее обновление"
+            },
             "travel_time": {
                 "name": "Время в пути"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Новое в течение"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Обновить"
             }
         },
         "binary_sensor": {

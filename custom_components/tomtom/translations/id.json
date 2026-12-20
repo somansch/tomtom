@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Kamera kecepatan baru"
             },
+            "last_update": {
+                "name": "Terakhir diperbarui"
+            },
             "travel_time": {
                 "name": "Waktu tempuh"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Baru selama"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Segarkan"
             }
         },
         "binary_sensor": {

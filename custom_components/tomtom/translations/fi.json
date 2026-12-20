@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Uudet nopeuskamerat"
             },
+            "last_update": {
+                "name": "Viimeksi päivitetty"
+            },
             "travel_time": {
                 "name": "Matka-aika"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Uutena"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Päivitä"
             }
         },
         "binary_sensor": {

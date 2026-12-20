@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Yeni hız kameraları"
             },
+            "last_update": {
+                "name": "Son güncelleme"
+            },
             "travel_time": {
                 "name": "Yolculuk süresi"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Yeni sayılma süresi"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Yenile"
             }
         },
         "binary_sensor": {

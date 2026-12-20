@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nye fotobokser"
             },
+            "last_update": {
+                "name": "Sist oppdatert"
+            },
             "travel_time": {
                 "name": "Reisetid"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Ny i"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Oppdater"
             }
         },
         "binary_sensor": {

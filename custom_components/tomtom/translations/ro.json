@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Radare noi"
             },
+            "last_update": {
+                "name": "Ultima actualizare"
+            },
             "travel_time": {
                 "name": "Timp de călătorie"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nou timp de"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Reîmprospătare"
             }
         },
         "binary_sensor": {

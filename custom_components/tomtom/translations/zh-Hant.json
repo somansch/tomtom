@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "新測速照相"
             },
+            "last_update": {
+                "name": "最後更新"
+            },
             "travel_time": {
                 "name": "行車時間"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "視為新通報"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "更新"
             }
         },
         "binary_sensor": {

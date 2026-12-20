@@ -68,6 +68,7 @@
       "report_count": "Rapporter",
       "cameras": "Alla fartkameror",
       "cameras_new": "Nya fartkameror",
+      "last_update": "Senast uppdaterad",
       "travel_time": "Restid",
       "traffic_delay": "Trafikfördröjning",
       "route_length": "Ruttlängd",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Ny i"
+    },
+    "button": {
+      "refresh": "Uppdatera"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvot i fara"

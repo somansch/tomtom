@@ -68,6 +68,7 @@
       "report_count": "Incidències",
       "cameras": "Tots els radars",
       "cameras_new": "Radars nous",
+      "last_update": "Última actualització",
       "travel_time": "Temps de viatge",
       "traffic_delay": "Retard per trànsit",
       "route_length": "Longitud de la ruta",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nova durant"
+    },
+    "button": {
+      "refresh": "Actualitza"
     },
     "binary_sensor": {
       "quota_at_risk": "Quota en risc"

@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nowe fotoradary"
             },
+            "last_update": {
+                "name": "Ostatnia aktualizacja"
+            },
             "travel_time": {
                 "name": "Czas przejazdu"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nowe przez"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Odśwież"
             }
         },
         "binary_sensor": {

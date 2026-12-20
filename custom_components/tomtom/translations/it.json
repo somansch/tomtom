@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nuovi autovelox"
             },
+            "last_update": {
+                "name": "Ultimo aggiornamento"
+            },
             "travel_time": {
                 "name": "Tempo di percorrenza"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nuova per"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Aggiorna"
             }
         },
         "binary_sensor": {

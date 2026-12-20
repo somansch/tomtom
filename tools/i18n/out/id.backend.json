@@ -68,6 +68,7 @@
       "report_count": "Laporan",
       "cameras": "Semua kamera kecepatan",
       "cameras_new": "Kamera kecepatan baru",
+      "last_update": "Terakhir diperbarui",
       "travel_time": "Waktu tempuh",
       "traffic_delay": "Penundaan lalu lintas",
       "route_length": "Panjang rute",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Baru selama"
+    },
+    "button": {
+      "refresh": "Segarkan"
     },
     "binary_sensor": {
       "quota_at_risk": "Kuota terancam"

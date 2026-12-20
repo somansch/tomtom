@@ -68,6 +68,7 @@
       "report_count": "교통 정보",
       "cameras": "모든 과속 단속 카메라",
       "cameras_new": "새 과속 단속 카메라",
+      "last_update": "마지막 업데이트",
       "travel_time": "소요 시간",
       "traffic_delay": "교통 지연",
       "route_length": "경로 길이",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "신규 유지 시간"
+    },
+    "button": {
+      "refresh": "새로 고침"
     },
     "binary_sensor": {
       "quota_at_risk": "할당량 초과 위험"

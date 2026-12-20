@@ -68,6 +68,7 @@
       "report_count": "البلاغات",
       "cameras": "كل كاميرات السرعة",
       "cameras_new": "كاميرات السرعة الجديدة",
+      "last_update": "وقت آخر تحديث",
       "travel_time": "زمن الرحلة",
       "traffic_delay": "تأخير الازدحام",
       "route_length": "طول المسار",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "جديد لمدة"
+    },
+    "button": {
+      "refresh": "تحديث"
     },
     "binary_sensor": {
       "quota_at_risk": "الحصة في خطر"

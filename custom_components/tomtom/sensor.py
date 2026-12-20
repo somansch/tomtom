@@ -105,6 +105,9 @@ async def async_setup_entry(
         # all of them, and the ones reported inside the "new" window.
         SensorSourceCount(coordinator, fresh=False),
         SensorSourceCount(coordinator, fresh=True),
+        # When the reports were last fetched - the age of what is shown,
+        # which an entry set to manual only keeps over a restart.
+        SensorLastUpdate(coordinator),
         # What this entry asked TomTom this month, under Diagnostics: all
         # of it, and each API this entry is charged with on its own.
         SensorRequests(coordinator, usage),
@@ -286,6 +289,37 @@ class SensorSourceCount(CoordinatorEntity, SensorEntity):
         attrs.update(per_source)
         attrs.update(per_kind)
         return attrs
+
+
+class SensorLastUpdate(CoordinatorEntity, SensorEntity):
+    """When this entry last fetched its reports: the "last_update" of the
+    Reports sensor as a state of its own, for a dashboard and for an
+    automation that asks how old the reports are."""
+
+    _attr_should_poll = False
+    _attr_has_entity_name = True
+    _attr_device_class = SensorDeviceClass.TIMESTAMP
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+    _attr_icon = "mdi:update"
+    _attr_translation_key = "last_update"
+
+    def __init__(self, coordinator: TomTomCoordinator) -> None:
+        super().__init__(coordinator)
+        self._attr_device_info = coordinator.device_info
+        self._attr_unique_id = f"{DOMAIN}-last_update-{coordinator.entry_id}"
+
+    @property
+    def available(self) -> bool:
+        # A fetch that failed does not make the last good one unknown.
+        return True
+
+    @callback
+    def _handle_coordinator_update(self) -> None:
+        self.async_write_ha_state()
+
+    @property
+    def native_value(self):
+        return self.coordinator.last_update
 
 
 class SensorLiveBase(CoordinatorEntity, SensorEntity):

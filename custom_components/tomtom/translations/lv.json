@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Jauni ātruma radari"
             },
+            "last_update": {
+                "name": "Pēdējo reizi atjaunināts"
+            },
             "travel_time": {
                 "name": "Brauciena laiks"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Skaitās jauns"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Atsvaidzināt"
             }
         },
         "binary_sensor": {

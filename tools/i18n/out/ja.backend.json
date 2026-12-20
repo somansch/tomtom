@@ -68,6 +68,7 @@
       "report_count": "報告",
       "cameras": "すべての速度取締カメラ",
       "cameras_new": "新しい速度取締カメラ",
+      "last_update": "最終更新",
       "travel_time": "所要時間",
       "traffic_delay": "渋滞による遅延",
       "route_length": "ルートの長さ",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "新着とみなす時間"
+    },
+    "button": {
+      "refresh": "更新"
     },
     "binary_sensor": {
       "quota_at_risk": "割り当て超過のおそれ"

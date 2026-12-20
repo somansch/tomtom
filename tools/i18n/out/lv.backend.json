@@ -68,6 +68,7 @@
       "report_count": "Ziņojumi",
       "cameras": "Visi ātruma radari",
       "cameras_new": "Jauni ātruma radari",
+      "last_update": "Pēdējo reizi atjaunināts",
       "travel_time": "Brauciena laiks",
       "traffic_delay": "Satiksmes aizkave",
       "route_length": "Maršruta garums",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Skaitās jauns"
+    },
+    "button": {
+      "refresh": "Atsvaidzināt"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvota apdraudēta"

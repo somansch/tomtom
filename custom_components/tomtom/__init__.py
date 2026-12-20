@@ -16,6 +16,7 @@ from homeassistant.const import CONF_LOCATION, Platform
 from homeassistant.core import HomeAssistant, callback, ServiceCall, ServiceResponse, SupportsResponse
 from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
 from homeassistant.helpers import issue_registry as ir
+from homeassistant.helpers.storage import Store
 from homeassistant.helpers.typing import ConfigType
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 import homeassistant.helpers.config_validation as cv
@@ -55,7 +56,7 @@ from .const import (
     SEARCH_MODE_TRACKER,
     SERVICE_REFRESH,
 )
-from .coordinator import TomTomCoordinator, TomTomData, category_key
+from .coordinator import KEPT_STORE_VERSION, TomTomCoordinator, TomTomData, category_key, kept_store_key
 from .geo_location import delay_minutes, summary_text
 from .lovelace_resource import async_unregister as async_unregister_resource
 from .planner import async_register as async_register_planner, route_defaults
@@ -66,7 +67,7 @@ from .units import report_units
 
 _LOGGER = logging.getLogger(__name__)
 
-PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.GEO_LOCATION, Platform.NUMBER]
+PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.GEO_LOCATION, Platform.NUMBER, Platform.BUTTON]
 # The settings entry's own: the totals, and the quota watch's sensor.
 SETTINGS_PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.BINARY_SENSOR]
 
@@ -289,7 +290,10 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> b
     # One fetch right away, whatever the interval and a live route's hours
     # say - a new entry shows something at once. An entry set to manual
     # only, or one outside its hours, is then left alone until the
-    # "refresh" action or its hours come round.
+    # "refresh" action or its hours come round. And an entry set to manual
+    # only that has fetched before does not fetch here either: it takes up
+    # what it last fetched - a restart is not a request for new reports.
+    await coordinator.async_restore()
     await coordinator.async_config_entry_first_refresh()
     if coordinator.attempted_fetch and not coordinator.connected:
         raise ConfigEntryNotReady
@@ -435,6 +439,7 @@ async def async_remove_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> 
             return
     else:
         (await async_get_usage(hass)).forget(config_entry.entry_id)
+        await Store(hass, KEPT_STORE_VERSION, kept_store_key(config_entry.entry_id)).async_remove()
         if any(not is_settings_entry(entry) for entry in remaining):
             return
         for entry in remaining:

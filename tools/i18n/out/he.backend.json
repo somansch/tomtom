@@ -68,6 +68,7 @@
       "report_count": "דיווחים",
       "cameras": "כל מצלמות המהירות",
       "cameras_new": "מצלמות מהירות חדשות",
+      "last_update": "עודכן לאחרונה",
       "travel_time": "זמן נסיעה",
       "traffic_delay": "עיכוב תנועה",
       "route_length": "אורך המסלול",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "חדש למשך"
+    },
+    "button": {
+      "refresh": "רענן"
     },
     "binary_sensor": {
       "quota_at_risk": "המכסה בסכנה"

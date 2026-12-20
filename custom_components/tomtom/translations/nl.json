@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nieuwe flitsers"
             },
+            "last_update": {
+                "name": "Laatst bijgewerkt"
+            },
             "travel_time": {
                 "name": "Reistijd"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nieuw gedurende"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Opnieuw laden"
             }
         },
         "binary_sensor": {

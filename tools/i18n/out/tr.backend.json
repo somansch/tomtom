@@ -68,6 +68,7 @@
       "report_count": "Bildirimler",
       "cameras": "Tüm hız kameraları",
       "cameras_new": "Yeni hız kameraları",
+      "last_update": "Son güncelleme",
       "travel_time": "Yolculuk süresi",
       "traffic_delay": "Trafik gecikmesi",
       "route_length": "Rota uzunluğu",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Yeni sayılma süresi"
+    },
+    "button": {
+      "refresh": "Yenile"
     },
     "binary_sensor": {
       "quota_at_risk": "Kota risk altında"

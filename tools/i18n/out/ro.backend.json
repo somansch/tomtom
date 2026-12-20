@@ -68,6 +68,7 @@
       "report_count": "Rapoarte",
       "cameras": "Toate radarele",
       "cameras_new": "Radare noi",
+      "last_update": "Ultima actualizare",
       "travel_time": "Timp de călătorie",
       "traffic_delay": "Întârziere din trafic",
       "route_length": "Lungimea rutei",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nou timp de"
+    },
+    "button": {
+      "refresh": "Reîmprospătare"
     },
     "binary_sensor": {
       "quota_at_risk": "Cotă în pericol"

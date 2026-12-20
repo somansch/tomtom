@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Νέες κάμερες ταχύτητας"
             },
+            "last_update": {
+                "name": "Τελευταία ενημέρωση"
+            },
             "travel_time": {
                 "name": "Χρόνος διαδρομής"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Νέα για"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Ανανέωση"
             }
         },
         "binary_sensor": {

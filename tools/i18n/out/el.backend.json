@@ -68,6 +68,7 @@
       "report_count": "Αναφορές",
       "cameras": "Όλες οι κάμερες ταχύτητας",
       "cameras_new": "Νέες κάμερες ταχύτητας",
+      "last_update": "Τελευταία ενημέρωση",
       "travel_time": "Χρόνος διαδρομής",
       "traffic_delay": "Καθυστέρηση κίνησης",
       "route_length": "Μήκος διαδρομής",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Νέα για"
+    },
+    "button": {
+      "refresh": "Ανανέωση"
     },
     "binary_sensor": {
       "quota_at_risk": "Όριο σε κίνδυνο"

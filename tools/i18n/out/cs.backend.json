@@ -68,6 +68,7 @@
       "report_count": "Hlášení",
       "cameras": "Všechny radary",
       "cameras_new": "Nové radary",
+      "last_update": "Naposledy aktualizováno",
       "travel_time": "Doba jízdy",
       "traffic_delay": "Zdržení provozem",
       "route_length": "Délka trasy",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nové po dobu"
+    },
+    "button": {
+      "refresh": "Obnovit"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvóta ohrožena"

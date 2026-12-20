@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nauji greičio matuokliai"
             },
+            "last_update": {
+                "name": "Paskutinį kartą atnaujinta"
+            },
             "travel_time": {
                 "name": "Kelionės laikas"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Laikoma nauja"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Atnaujinti"
             }
         },
         "binary_sensor": {

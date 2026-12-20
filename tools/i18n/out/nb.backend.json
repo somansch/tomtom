@@ -68,6 +68,7 @@
       "report_count": "Meldinger",
       "cameras": "Alle fotobokser",
       "cameras_new": "Nye fotobokser",
+      "last_update": "Sist oppdatert",
       "travel_time": "Reisetid",
       "traffic_delay": "Trafikkforsinkelse",
       "route_length": "Rutelengde",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Ny i"
+    },
+    "button": {
+      "refresh": "Oppdater"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvote i fare"

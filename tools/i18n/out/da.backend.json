@@ -68,6 +68,7 @@
       "report_count": "Meldinger",
       "cameras": "Alle fartkameraer",
       "cameras_new": "Nye fartkameraer",
+      "last_update": "Sidst opdateret",
       "travel_time": "Rejsetid",
       "traffic_delay": "Trafikforsinkelse",
       "route_length": "Rutelængde",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Ny i"
+    },
+    "button": {
+      "refresh": "Opdatér"
     },
     "binary_sensor": {
       "quota_at_risk": "Kvote i fare"

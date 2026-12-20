@@ -68,6 +68,7 @@
       "report_count": "Incidencias",
       "cameras": "Todos los radares",
       "cameras_new": "Radares nuevos",
+      "last_update": "Última actualización",
       "travel_time": "Tiempo de viaje",
       "traffic_delay": "Retraso por tráfico",
       "route_length": "Longitud de la ruta",
@@ -84,6 +85,9 @@
     },
     "number": {
       "new_minutes": "Nueva durante"
+    },
+    "button": {
+      "refresh": "Actualizar"
     },
     "binary_sensor": {
       "quota_at_risk": "Cuota en riesgo"

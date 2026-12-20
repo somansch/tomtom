@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nye fartkameraer"
             },
+            "last_update": {
+                "name": "Sidst opdateret"
+            },
             "travel_time": {
                 "name": "Rejsetid"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Ny i"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Opdatér"
             }
         },
         "binary_sensor": {

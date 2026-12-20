@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "New speed cameras"
             },
+            "last_update": {
+                "name": "Last updated"
+            },
             "travel_time": {
                 "name": "Travel time"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "New for"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Refresh"
             }
         },
         "binary_sensor": {

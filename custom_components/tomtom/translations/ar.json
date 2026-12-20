@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "كاميرات السرعة الجديدة"
             },
+            "last_update": {
+                "name": "وقت آخر تحديث"
+            },
             "travel_time": {
                 "name": "زمن الرحلة"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "جديد لمدة"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "تحديث"
             }
         },
         "binary_sensor": {

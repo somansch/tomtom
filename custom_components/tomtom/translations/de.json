@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Neue Blitzer"
             },
+            "last_update": {
+                "name": "Letzte Aktualisierung"
+            },
             "travel_time": {
                 "name": "Fahrzeit"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Neu für"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Aktualisieren"
             }
         },
         "binary_sensor": {

@@ -99,6 +99,9 @@
             "cameras_new": {
                 "name": "Nové radary"
             },
+            "last_update": {
+                "name": "Posledná aktualizácia"
+            },
             "travel_time": {
                 "name": "Čas jazdy"
             },
@@ -142,6 +145,11 @@
         "number": {
             "new_minutes": {
                 "name": "Nové po dobu"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "Obnoviť"
             }
         },
         "binary_sensor": {

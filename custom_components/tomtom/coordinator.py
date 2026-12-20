@@ -8,6 +8,8 @@ import asyncio
 from copy import deepcopy
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
+import hashlib
+import json
 import logging
 from time import monotonic
 
@@ -16,6 +18,7 @@ from homeassistant.const import CONF_COUNT, CONF_LOCATION, CONF_NAME
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import issue_registry as ir
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
+from homeassistant.helpers.storage import Store
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 from homeassistant.util import dt as dt_util
 from homeassistant.util import location as location_util
@@ -100,6 +103,28 @@ FAILURES_FOR_REPAIR = 3
 # so - one per source, whichever entry gets there first.
 SOURCE_FAILURES_FOR_REPAIR = 3
 SOURCE_NAMES = {SOURCE_BLITZER: "blitzer.de", SOURCE_LUFOP: "Lufop"}
+
+
+# What an entry set to manual only last fetched, kept over a restart: such
+# an entry asks nobody when Home Assistant starts (see async_restore).
+KEPT_STORE_VERSION = 1
+KEPT_SAVE_DELAY = 5
+
+
+def kept_store_key(entry_id: str) -> str:
+    return f"{DOMAIN}.kept.{entry_id}"
+
+
+def _kept_items(items) -> list[dict]:
+    """Reports as they were before they were written down: a line's
+    points are pairs again, not lists."""
+    out = []
+    for item in items or []:
+        item = dict(item)
+        if item.get("points"):
+            item["points"] = [(float(lat), float(lon)) for lat, lon in item["points"]]
+        out.append(item)
+    return out
 
 
 def source_issue_id(key: str) -> str:
@@ -298,8 +323,11 @@ class TomTomCoordinator(DataUpdateCoordinator):
         self.last_update: datetime | None = None
         # The first pass fetches whatever the interval and a live route's
         # hours say: a new entry should show something right away, and a
-        # restart should not leave it empty until its hours come round.
+        # restart should not leave it empty until its hours come round. An
+        # entry set to manual only is the exception once it has fetched:
+        # see async_restore.
         self._forced = True
+        self._kept: Store = Store(hass, KEPT_STORE_VERSION, kept_store_key(config_entry.entry_id), atomic_writes=True)
         self._client: TomTomClient | None = None
         # Reports TomTom has handed back since the entry was set up, before
         # this entry's own filters thin them out.
@@ -345,6 +373,102 @@ class TomTomCoordinator(DataUpdateCoordinator):
         """Fetch right now, whatever the interval and the hours say."""
         self._forced = True
         await self.async_refresh()
+
+    # --- kept over a restart ----------------------------------------------
+
+    @property
+    def manual(self) -> bool:
+        """Set to manual only: fetched by the refresh action, nothing else."""
+        return self.update_minutes == UPDATE_INTERVAL_MANUAL
+
+    def _kept_signature(self) -> str:
+        """What the kept reports were fetched for: the entry's settings,
+        the language of their texts and the further sources asked. Kept
+        reports of another signature are not this entry's any more."""
+        data = {k: v for k, v in self._entry_data.items() if k != CONF_NEW_MINUTES}
+        raw = json.dumps(
+            [data, self.hass.config.language, sorted(enabled_source_keys(self.hass))], sort_keys=True, default=str
+        )
+        return hashlib.sha1(raw.encode()).hexdigest()
+
+    def _kept_snapshot(self) -> dict:
+        live = dict(self.live) if self.live else None
+        if live:
+            live["at"] = live["at"].isoformat() if live.get("at") else None
+        return {
+            "signature": self._kept_signature(),
+            "last_update": self.last_update.isoformat() if self.last_update else None,
+            "tomtom": self._tomtom_items,
+            "sources": self._source_reports,
+            "source_items": self._source_items,
+            "live": live,
+            "route_points": self._route_points if self._route_signature is not None else None,
+            "route_changed_at": self.route_changed_at.isoformat() if self.route_changed_at else None,
+        }
+
+    @callback
+    def _remember(self) -> None:
+        """Write down what was just fetched - for an entry set to manual
+        only, the one kind that reads it back."""
+        if self.manual:
+            self._kept.async_delay_save(self._kept_snapshot, KEPT_SAVE_DELAY)
+
+    async def async_restore(self) -> bool:
+        """An entry set to manual only takes up what it last fetched instead
+        of fetching when Home Assistant starts or the entry is reloaded: its
+        reports, and a live route with its travel time. True when it did.
+        A new entry, and one whose settings changed since, has nothing kept
+        that fits - it fetches once, as every other entry does."""
+        if not self.manual:
+            # Whatever a manual past left behind is nobody's any more.
+            await self._kept.async_remove()
+            return False
+        try:
+            kept = await self._kept.async_load()
+        except Exception as err:  # noqa: BLE001 - an unreadable file is no file
+            _LOGGER.debug("%s: what was kept could not be read: %s", self.displayname, err)
+            return False
+        if not isinstance(kept, dict) or not kept.get("last_update") or kept.get("signature") != self._kept_signature():
+            return False
+        try:
+            last_update = dt_util.parse_datetime(kept["last_update"])
+            tomtom = _kept_items(kept.get("tomtom"))
+            sources = _kept_items(kept.get("sources"))
+            source_items = {str(key): _kept_items(items) for key, items in (kept.get("source_items") or {}).items()}
+            live = dict(kept["live"]) if kept.get("live") else None
+            if live:
+                live["at"] = dt_util.parse_datetime(live["at"]) if live.get("at") else None
+            points = [(float(lat), float(lon)) for lat, lon in kept.get("route_points") or []]
+            changed = dt_util.parse_datetime(kept["route_changed_at"]) if kept.get("route_changed_at") else None
+            line = RouteLine(points) if points else None
+        except (AttributeError, KeyError, TypeError, ValueError) as err:
+            _LOGGER.debug("%s: what was kept does not read as reports: %s", self.displayname, err)
+            return False
+        if last_update is None or (self.is_live and (live is None or line is None)):
+            return False
+        self._tomtom_items = tomtom
+        self._source_reports = sources
+        self._source_items = source_items
+        self.last_update = last_update
+        if self.is_live:
+            self.live = live
+            self._route_points = points
+            self._route_signature = tuple((round(lat, 4), round(lon, 4)) for lat, lon in points)
+            self.waypoints = [{"latitude": lat, "longitude": lon} for lat, lon in points]
+            self._route_line = line
+            self.route_changed_at = changed
+        else:
+            try:
+                self._resolve_centre()
+            except UpdateFailed:
+                # A tracker that has no position yet: the reports stand
+                # without their distances until the next refresh.
+                pass
+        self.sources_settled = True
+        self._forced = False
+        self.data = TomTomData(reports=self._with_sources(tomtom))
+        _LOGGER.debug("%s: manual only - %d reports of %s taken up, nothing fetched", self.displayname, len(self.data.reports), kept["last_update"])
+        return True
 
     async def client(self) -> TomTomClient:
         """The client, with the installation's key."""
@@ -433,6 +557,7 @@ class TomTomCoordinator(DataUpdateCoordinator):
             self._source_reports = []
             self.sources_settled = True
             self._forget_sources(set())
+        self._remember()
         return TomTomData(reports=self._with_sources(items))
 
     @property
@@ -541,6 +666,7 @@ class TomTomCoordinator(DataUpdateCoordinator):
         self._source_reports = reports
         self.sources_settled = True
         self.async_set_updated_data(TomTomData(reports=self._with_sources(self._tomtom_items)))
+        self._remember()
 
     def _in_live_window(self, now: datetime) -> bool:
         data = self.entry.data
