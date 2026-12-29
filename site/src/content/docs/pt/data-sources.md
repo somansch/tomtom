@@ -25,7 +25,7 @@ Uma palavra sobre a origem: a blitzer.de não publicou nenhuma API. A integraç�
 
 ## Lufop
 
-Radares, fixos, móveis (entre eles as unidades em obras) e de semáforo, e controlos de velocidade média, da base de dados de radares em [lufop.net](https://lufop.net): uma API documentada com uma chave pessoal gratuita de [api.lufop.net](https://api.lufop.net/), introduzida em **Fontes de dados** com o único país que cada entrada pede - um pedido limita-se a um país, e o plano gratuito responde por França, Bélgica e Suíça, com 200 pedidos por dia, 10 por minuto e 200 radares por pedido.
+Radares, fixos, móveis (entre eles as unidades em obras) e de semáforo, e controlos de velocidade média, da base de dados de radares em [lufop.net](https://lufop.net): uma API documentada com uma chave pessoal gratuita de [api.lufop.net](https://api.lufop.net/), introduzida em **Fontes de dados** com o único país que cada entrada pede - um pedido limita-se a um país, e o plano gratuito responde por França, Bélgica e Suíça, com 200 pedidos por dia, 10 por minuto e 200 radares por pedido. Com uma chave guardada, a lista oferece os países que o seu plano permite.
 
 A integração mantém cada pedido da instalação a pelo menos 6,5 s do anterior e consulta uma rota em círculos de 5 km a cada 8 km, no máximo 12 por consulta; uma rota longa e um intervalo curto são, por isso, o que há a vigiar em relação aos 200 do dia.
 

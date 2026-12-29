@@ -25,7 +25,7 @@ Paar sõna selle kohta, kust see tuleb: blitzer.de pole API-t avaldanud. Sidumin
 
 ## Lufop
 
-Kiiruskaamerad, statsionaarsed, mobiilsed (nende seas seadmed teetööde juures) ja punase tule kaamerad, ning keskmise kiiruse mõõtmised radariandmebaasist [lufop.net](https://lufop.net): dokumenteeritud API tasuta isikliku võtmega aadressilt [api.lufop.net](https://api.lufop.net/), mis sisestatakse jaotises **Andmeallikad** koos ühe riigiga, mille kohta iga kirje küsib – päring kehtib ühe riigi kohta ja tasuta pakett vastab Prantsusmaa, Belgia ja Šveitsi kohta, 200 päringut päevas, 10 minutis ja 200 radarit päringu kohta.
+Kiiruskaamerad, statsionaarsed, mobiilsed (nende seas seadmed teetööde juures) ja punase tule kaamerad, ning keskmise kiiruse mõõtmised radariandmebaasist [lufop.net](https://lufop.net): dokumenteeritud API tasuta isikliku võtmega aadressilt [api.lufop.net](https://api.lufop.net/), mis sisestatakse jaotises **Andmeallikad** koos ühe riigiga, mille kohta iga kirje küsib – päring kehtib ühe riigi kohta ja tasuta pakett vastab Prantsusmaa, Belgia ja Šveitsi kohta, 200 päringut päevas, 10 minutis ja 200 radarit päringu kohta. Salvestatud võtme korral pakub loend riike, mida selle pakett lubab.
 
 Sidumine hoiab paigalduse iga päringu eelmisest vähemalt 6,5 s kaugusel ja küsib marsruudi kohta 5 km ringidena iga 8 km järel, kõige rohkem 12 uuenduse kohta, seega tasub päeva 200 päringu juures silmas pidada pikka marsruuti ja lühikest intervalli.
 

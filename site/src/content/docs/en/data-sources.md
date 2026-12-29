@@ -25,7 +25,7 @@ A word on where it comes from: blitzer.de has not published an API. The integrat
 
 ## Lufop
 
-Speed cameras, fixed, mobile (the units at roadworks among them) and red-light, and section controls, from the radar database at [lufop.net](https://lufop.net): a documented API with a free personal key from [api.lufop.net](https://api.lufop.net/), entered under **Data sources** with the one country every entry asks for - a request is scoped to a country, and the free plan answers France, Belgium and Switzerland, 200 requests a day, 10 a minute and 200 radars a request.
+Speed cameras, fixed, mobile (the units at roadworks among them) and red-light, and section controls, from the radar database at [lufop.net](https://lufop.net): a documented API with a free personal key from [api.lufop.net](https://api.lufop.net/), entered under **Data sources** with the one country every entry asks for - a request is scoped to a country, and the free plan answers France, Belgium and Switzerland, 200 requests a day, 10 a minute and 200 radars a request. With a key saved, the country field offers the countries that key's plan allows.
 
 The integration keeps every request of the installation at least 6.5 s from the last and asks a route in circles of 5 km every 8 km, at most 12 a poll, so a long route and a short interval are what to watch against the day's 200.
 

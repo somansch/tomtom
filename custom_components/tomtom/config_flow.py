@@ -31,7 +31,7 @@ from .api import (
     async_save_key,
 )
 from .planner import route_defaults
-from .sources import LufopKeyError, async_check_lufop_key
+from .sources import LufopKeyError, async_check_lufop_key, lufop_allowed_countries
 from .units import report_units
 from .const import (
     CONF_DISTANCE_UNIT,
@@ -1088,6 +1088,8 @@ class TomTomOptionsFlow(_KeyStep, _LiveRouteSteps, OptionsFlow):
         at once: blitzer.de, and Lufop with its key and its country."""
         options = dict(self.config_entry.options)
         errors = {}
+        # What the key's plan allows, once Lufop has said so - see below.
+        allowed: list[str] = []
         if user_input is not None:
             lufop_on = bool(user_input.get(CONF_SOURCE_LUFOP))
             # The key field is never filled in: a key already saved is kept
@@ -1105,23 +1107,38 @@ class TomTomOptionsFlow(_KeyStep, _LiveRouteSteps, OptionsFlow):
                 errors["base"] = "lufop_key_required"
             elif lufop_on and (not was_on or key != options.get(CONF_LUFOP_API_KEY)):
                 try:
-                    await async_check_lufop_key(self.hass, key)
+                    allowed = lufop_allowed_countries(await async_check_lufop_key(self.hass, key))
                 except LufopKeyError as err:
                     _LOGGER.warning("Lufop key check: %s", err)
                     errors["base"] = err.reason
+                # The list the form showed belongs to the key saved before,
+                # so a new key may not allow what was picked from it.
+                if not errors and allowed and user_input.get(CONF_LUFOP_COUNTRY) not in allowed:
+                    errors["base"] = "lufop_country_not_allowed"
             if not errors:
                 options[CONF_SOURCE_BLITZER] = bool(user_input.get(CONF_SOURCE_BLITZER))
                 options[CONF_SOURCE_LUFOP] = lufop_on
                 options[CONF_LUFOP_API_KEY] = key
                 options[CONF_LUFOP_COUNTRY] = user_input.get(CONF_LUFOP_COUNTRY) or options.get(CONF_LUFOP_COUNTRY) or ""
                 return self.async_create_entry(title="", data=options)
-        country = options.get(CONF_LUFOP_COUNTRY) or (
-            str(self.hass.config.country or "").lower() if str(self.hass.config.country or "").lower() in LUFOP_COUNTRIES else "fr"
-        )
+        # The countries on offer are the ones the saved key's plan allows -
+        # Lufop's key document names them, and asking for it costs no
+        # request of the day. Without a key, or without an answer, it is
+        # every country Lufop has.
+        if not allowed and options.get(CONF_LUFOP_API_KEY):
+            try:
+                allowed = lufop_allowed_countries(await async_check_lufop_key(self.hass, options[CONF_LUFOP_API_KEY]))
+            except LufopKeyError as err:
+                _LOGGER.debug("Lufop countries: %s", err)
+        countries = allowed or LUFOP_COUNTRIES
         # Shown again after an error with what was just chosen - see _echo.
         # The key is not echoed: it is never shown, saved or not.
         chosen = user_input or {}
-        country = chosen.get(CONF_LUFOP_COUNTRY) or country
+        home = str(self.hass.config.country or "").lower()
+        country = next(
+            (c for c in (chosen.get(CONF_LUFOP_COUNTRY), options.get(CONF_LUFOP_COUNTRY), home, "fr") if c in countries),
+            countries[0],
+        )
         schema = vol.Schema(
             {
                 vol.Required(
@@ -1132,7 +1149,7 @@ class TomTomOptionsFlow(_KeyStep, _LiveRouteSteps, OptionsFlow):
                 ): bool,
                 vol.Optional(CONF_LUFOP_API_KEY): selector({"text": {"type": "password"}}),
                 vol.Required(CONF_LUFOP_COUNTRY, default=country): selector(
-                    {"select": {"options": LUFOP_COUNTRIES, "translation_key": "lufop_country", "mode": "dropdown"}}
+                    {"select": {"options": countries, "translation_key": "lufop_country", "mode": "dropdown", "sort": True}}
                 ),
             }
         )

@@ -25,7 +25,7 @@ Slovo o tom, odkiaľ to pochádza: blitzer.de nezverejnil API. Integrácia čít
 
 ## Lufop
 
-Radary pevné, mobilné (medzi nimi zariadenia pri prácach na ceste) a na červenú a úsekové merania rýchlosti z databázy radarov na [lufop.net](https://lufop.net): zdokumentované API s bezplatným osobným kľúčom z [api.lufop.net](https://api.lufop.net/), ktorý sa zadáva v **Zdroje údajov** spolu s jednou krajinou, na ktorú sa pýta každý záznam - požiadavka platí pre jednu krajinu a bezplatný plán odpovedá pre Francúzsko, Belgicko a Švajčiarsko, 200 požiadaviek denne, 10 za minútu a 200 radarov na požiadavku.
+Radary pevné, mobilné (medzi nimi zariadenia pri prácach na ceste) a na červenú a úsekové merania rýchlosti z databázy radarov na [lufop.net](https://lufop.net): zdokumentované API s bezplatným osobným kľúčom z [api.lufop.net](https://api.lufop.net/), ktorý sa zadáva v **Zdroje údajov** spolu s jednou krajinou, na ktorú sa pýta každý záznam - požiadavka platí pre jednu krajinu a bezplatný plán odpovedá pre Francúzsko, Belgicko a Švajčiarsko, 200 požiadaviek denne, 10 za minútu a 200 radarov na požiadavku. S uloženým kľúčom zoznam ponúka krajiny, ktoré povoľuje jeho plán.
 
 Integrácia drží medzi jednotlivými požiadavkami inštalácie odstup najmenej 6,5 s a trasu prechádza v kruhoch s polomerom 5 km každých 8 km, najviac 12 za dopyt, takže voči denným 200 treba dávať pozor na dlhú trasu a krátky interval.
 

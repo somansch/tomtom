@@ -25,7 +25,7 @@ Par izcelsmi: blitzer.de nav publicējis API. Integrācija lasa to, ko lasa viet
 
 ## Lufop
 
-Ātruma radari – stacionāri, mobilie (to vidū iekārtas pie ceļa darbiem) un sarkanās gaismas – un vidējā ātruma kontrole no radaru datubāzes [lufop.net](https://lufop.net): dokumentēts API ar bezmaksas personīgo atslēgu no [api.lufop.net](https://api.lufop.net/), ko ievada sadaļā **Datu avoti** kopā ar vienu valsti, par kuru vaicā katrs ieraksts – pieprasījums attiecas uz vienu valsti, un bezmaksas plāns atbild par Franciju, Beļģiju un Šveici, 200 pieprasījumi dienā, 10 minūtē un 200 radari pieprasījumā.
+Ātruma radari – stacionāri, mobilie (to vidū iekārtas pie ceļa darbiem) un sarkanās gaismas – un vidējā ātruma kontrole no radaru datubāzes [lufop.net](https://lufop.net): dokumentēts API ar bezmaksas personīgo atslēgu no [api.lufop.net](https://api.lufop.net/), ko ievada sadaļā **Datu avoti** kopā ar vienu valsti, par kuru vaicā katrs ieraksts – pieprasījums attiecas uz vienu valsti, un bezmaksas plāns atbild par Franciju, Beļģiju un Šveici, 200 pieprasījumi dienā, 10 minūtē un 200 radari pieprasījumā. Ja atslēga ir saglabāta, saraksts piedāvā valstis, kuras atļauj tās plāns.
 
 Integrācija ietur vismaz 6,5 s starp visiem instalācijas pieprasījumiem un maršrutam vaicā 5 km apļos ik pēc 8 km, ne vairāk kā 12 vienā vaicājumā, tāpēc, ņemot vērā 200 pieprasījumus dienā, jāuzmanās ar garu maršrutu un īsu intervālu.
 

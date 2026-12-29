@@ -25,7 +25,7 @@ Keli žodžiai apie tai, iš kur tai gaunama: blitzer.de nėra paskelbusi API. I
 
 ## Lufop
 
-Greičio matuokliai – stacionarūs, mobilieji (tarp jų ir įrenginiai prie kelio darbų) ir raudonos šviesos – bei vidutinio greičio matavimas iš radarų duomenų bazės [lufop.net](https://lufop.net): dokumentuota API su nemokamu asmeniniu raktu iš [api.lufop.net](https://api.lufop.net/), kuris įvedamas skiltyje **Duomenų šaltiniai** kartu su viena šalimi, kurios klausia kiekvienas įrašas – užklausa apima vieną šalį, o nemokamas planas atsako apie Prancūziją, Belgiją ir Šveicariją, 200 užklausų per dieną, 10 per minutę ir 200 radarų per užklausą.
+Greičio matuokliai – stacionarūs, mobilieji (tarp jų ir įrenginiai prie kelio darbų) ir raudonos šviesos – bei vidutinio greičio matavimas iš radarų duomenų bazės [lufop.net](https://lufop.net): dokumentuota API su nemokamu asmeniniu raktu iš [api.lufop.net](https://api.lufop.net/), kuris įvedamas skiltyje **Duomenų šaltiniai** kartu su viena šalimi, kurios klausia kiekvienas įrašas – užklausa apima vieną šalį, o nemokamas planas atsako apie Prancūziją, Belgiją ir Šveicariją, 200 užklausų per dieną, 10 per minutę ir 200 radarų per užklausą. Kai raktas išsaugotas, sąraše siūlomos šalys, kurias leidžia jo planas.
 
 Integracija tarp visų įdiegties užklausų išlaiko bent 6,5 s tarpą ir maršruto klausia 5 km apskritimais kas 8 km, daugiausia 12 per atnaujinimą, todėl dėl dienos 200 užklausų stebėti verta ilgą maršrutą ir trumpą intervalą.
 

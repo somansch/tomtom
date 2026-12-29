@@ -2,6 +2,14 @@
 
 All notable changes to this integration are documented here.
 
+## v1.5.1
+
+### Changed
+- **Lufop: the country list is the one your key's plan allows.** Under **Data sources**, the country field now offers the countries Lufop names for the saved key - France, Belgium and Switzerland on the free plan, more on a paid one - out of all 94 Lufop lists, instead of a fixed list of 24. Without a saved key, or while Lufop cannot be asked, it shows them all. A new key that does not allow the chosen country is refused with a message of its own.
+
+### Fixed
+- **Lufop's refusals are read by what Lufop says.** Lufop now answers with a reason: the minute's cap, the day's cap, or a country the key's plan does not include. The integration waits a minute after the first and a quarter of an hour after the other two, and the log names the real reason - a country outside the plan was reported as the day's cap before.
+
 ## v1.5.0
 
 ### Added

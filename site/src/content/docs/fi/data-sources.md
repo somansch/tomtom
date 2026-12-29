@@ -25,7 +25,7 @@ Sana siitä, mistä tiedot tulevat: blitzer.de ei ole julkaissut API:a. Integraa
 
 ## Lufop
 
-Nopeusvalvontakamerat, kiinteät, liikkuvat (mukaan lukien tietyömaiden laitteet) ja punaisen valon kamerat, sekä keskinopeusvalvonnat [lufop.netin](https://lufop.net) kameratietokannasta: dokumentoitu API, jonka ilmainen henkilökohtainen avain saadaan osoitteesta [api.lufop.net](https://api.lufop.net/). Avain annetaan kohdassa **Tietolähteet** yhdessä sen ainoan maan kanssa, jota jokainen merkintä kysyy - pyyntö rajataan yhteen maahan, ja ilmaispaketti vastaa Ranskasta, Belgiasta ja Sveitsistä, 200 pyyntöä päivässä, 10 minuutissa ja 200 kameraa pyyntöä kohti.
+Nopeusvalvontakamerat, kiinteät, liikkuvat (mukaan lukien tietyömaiden laitteet) ja punaisen valon kamerat, sekä keskinopeusvalvonnat [lufop.netin](https://lufop.net) kameratietokannasta: dokumentoitu API, jonka ilmainen henkilökohtainen avain saadaan osoitteesta [api.lufop.net](https://api.lufop.net/). Avain annetaan kohdassa **Tietolähteet** yhdessä sen ainoan maan kanssa, jota jokainen merkintä kysyy - pyyntö rajataan yhteen maahan, ja ilmaispaketti vastaa Ranskasta, Belgiasta ja Sveitsistä, 200 pyyntöä päivässä, 10 minuutissa ja 200 kameraa pyyntöä kohti. Kun avain on tallennettu, luettelo tarjoaa maat, jotka sen paketti sallii.
 
 Integraatio pitää asennuksen jokaisen pyynnön vähintään 6,5 sekunnin päässä edellisestä ja kysyy reitin 5 km:n ympyröinä 8 km:n välein, enintään 12 hakua kohti, joten päivän 200 pyynnön kannalta on varottava pitkää reittiä ja lyhyttä väliä.
 

@@ -339,8 +339,12 @@ LUFOP_BACKOFF_MINUTE = 60.0
 LUFOP_BACKOFF_DAY = 900.0
 _lufop_blocked_until = 0.0
 
-# What a Lufop radar is, read off its name - the one field that says: the
-# read API's "type" is an internal model number with no published meaning.
+# What a Lufop radar is, read off its name - the one field that says. The
+# name is Lufop's own label for the type ("Radar Fixe FR 50", "Radar Feu
+# Rouge FR"). The "type" number beside it is no help: the numbers in the
+# data are not the ones "showTypes=true" lists (measured 2026-12-29: 40 in
+# the data and 41 in the list for a red-light camera), and "typeradar"
+# holds words like "ancienne" or nothing.
 # "Chantier" is a mobile unit in a roadwork zone, "tronçon" a section
 # control; a carpool-lane camera measures no speed and is left out.
 LUFOP_KIND_LABELS = {
@@ -432,6 +436,39 @@ async def _lufop_wait() -> None:
         if wait > 0:
             await asyncio.sleep(wait)
         _lufop_last = loop.time()
+
+
+# Lufop's own words for a refusal, in the "error" of its JSON answer
+# (openapi.yaml): 429 is a cap - the minute's or the day's - and 403 a
+# request the key's plan does not allow. Measured on 2026-12-29: a free
+# key asking for Germany gets 403 "country_not_allowed", and the refused
+# request counts against the day.
+LUFOP_ERROR_MINUTE = "quota_rate"
+LUFOP_ERROR_DAY = "quota_daily"
+LUFOP_ERRORS_PLAN = ("country_not_allowed", "pays_all", "format_jsonc", "since_param")
+
+
+async def _lufop_error(response) -> str:
+    """What Lufop calls the refusal, or "" where it does not say."""
+    try:
+        data = await response.json(content_type=None)
+    except (ClientError, asyncio.TimeoutError, ValueError):
+        return ""
+    return str(data.get("error") or "") if isinstance(data, dict) else ""
+
+
+def lufop_allowed_countries(meta: dict) -> list[str]:
+    """The countries the key's plan may ask for, lower case, out of the key
+    document's "pays" - empty where the document does not say. "ALL", the
+    paid plans' every-country request, is not a country and is left out."""
+    countries = meta.get("pays") if isinstance(meta, dict) else None
+    if not isinstance(countries, list):
+        return []
+    return [
+        str(country["code"]).lower()
+        for country in countries
+        if isinstance(country, dict) and country.get("accessible") and country.get("code") and str(country["code"]).lower() != "all"
+    ]
 
 
 async def async_check_lufop_key(hass: HomeAssistant, api_key: str) -> dict:
@@ -541,12 +578,30 @@ class LufopSource:
         self._usage.count(entry_id, PRODUCT_LUFOP)
         try:
             async with self._session.get(LUFOP_URL, params=params, timeout=LUFOP_TIMEOUT) as response:
-                if response.status == 429:
-                    _lufop_blocked_until = loop.time() + LUFOP_BACKOFF_MINUTE
-                    raise SourceError("Lufop answered HTTP 429 - its cap of 10 requests a minute; asked again in a minute")
-                if response.status == 403:
+                if response.status in (403, 429):
+                    # Lufop's own word decides; the status only where it
+                    # says nothing - 429 then reads as the minute's cap and
+                    # 403 as the day's, which is what each once was.
+                    error = await _lufop_error(response)
+                    if error == LUFOP_ERROR_MINUTE or (not error and response.status == 429):
+                        _lufop_blocked_until = loop.time() + LUFOP_BACKOFF_MINUTE
+                        raise SourceError(
+                            f"Lufop answered HTTP {response.status} - its cap of requests a minute; asked again in a minute"
+                        )
                     _lufop_blocked_until = loop.time() + LUFOP_BACKOFF_DAY
-                    raise SourceError("Lufop answered HTTP 403 - its cap for the day, or a key it refuses; asked again in 15 minutes")
+                    if error == LUFOP_ERROR_DAY:
+                        raise SourceError(
+                            f"Lufop answered HTTP {response.status} - the day's requests are used up; asked again in 15 minutes"
+                        )
+                    if error in LUFOP_ERRORS_PLAN:
+                        raise SourceError(
+                            f"Lufop answered HTTP {response.status} ({error}) - the key's plan does not allow the country "
+                            f"{self._country.upper()}; choose another under Data sources. Asked again in 15 minutes"
+                        )
+                    raise SourceError(
+                        f"Lufop answered HTTP {response.status}{f' ({error})' if error else ''} - its cap for the day, "
+                        "or a key it refuses; asked again in 15 minutes"
+                    )
                 if response.status >= 400:
                     raise SourceError(f"Lufop answered HTTP {response.status}")
                 data = await response.json(content_type=None)

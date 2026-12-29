@@ -25,7 +25,7 @@ Unes paraules sobre d'on ve: blitzer.de no ha publicat cap API. La integració l
 
 ## Lufop
 
-Radars fixos, mòbils (inclosos els de les obres) i de semàfor, i radars de tram, de la base de dades de radars de [lufop.net](https://lufop.net): una API documentada amb una clau personal gratuïta d'[api.lufop.net](https://api.lufop.net/), que s'introdueix a **Fonts de dades** amb l'únic país pel qual pregunten totes les entrades - una petició es limita a un país, i el pla gratuït respon per a França, Bèlgica i Suïssa, amb 200 peticions al dia, 10 per minut i 200 radars per petició.
+Radars fixos, mòbils (inclosos els de les obres) i de semàfor, i radars de tram, de la base de dades de radars de [lufop.net](https://lufop.net): una API documentada amb una clau personal gratuïta d'[api.lufop.net](https://api.lufop.net/), que s'introdueix a **Fonts de dades** amb l'únic país pel qual pregunten totes les entrades - una petició es limita a un país, i el pla gratuït respon per a França, Bèlgica i Suïssa, amb 200 peticions al dia, 10 per minut i 200 radars per petició. Amb una clau desada, la llista ofereix els països que permet el seu pla.
 
 La integració deixa com a mínim 6,5 s entre una petició i la següent a tota la instal·lació, i pregunta per una ruta en cercles de 5 km cada 8 km, com a màxim 12 per consulta, de manera que una ruta llarga i un interval curt són el que cal vigilar davant de les 200 del dia.
 

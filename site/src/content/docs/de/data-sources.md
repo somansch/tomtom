@@ -25,7 +25,7 @@ Ein Wort dazu, woher das kommt: blitzer.de hat keine API veröffentlicht. Die In
 
 ## Lufop
 
-Blitzer, fest, mobil (darunter die an Baustellen) und an Ampeln, sowie Abschnittskontrollen, aus der Radar-Datenbank von [lufop.net](https://lufop.net): eine dokumentierte API mit einem kostenlosen persönlichen Schlüssel von [api.lufop.net](https://api.lufop.net/), eingetragen unter **Datenquellen** zusammen mit dem einen Land, für das jeder Eintrag fragt – eine Anfrage gilt einem Land, und der kostenlose Tarif beantwortet Frankreich, Belgien und die Schweiz, 200 Anfragen am Tag, 10 pro Minute und 200 Radare je Anfrage.
+Blitzer, fest, mobil (darunter die an Baustellen) und an Ampeln, sowie Abschnittskontrollen, aus der Radar-Datenbank von [lufop.net](https://lufop.net): eine dokumentierte API mit einem kostenlosen persönlichen Schlüssel von [api.lufop.net](https://api.lufop.net/), eingetragen unter **Datenquellen** zusammen mit dem einen Land, für das jeder Eintrag fragt – eine Anfrage gilt einem Land, und der kostenlose Tarif beantwortet Frankreich, Belgien und die Schweiz, 200 Anfragen am Tag, 10 pro Minute und 200 Radare je Anfrage. Ist ein Schlüssel gespeichert, bietet das Länderfeld die Länder an, die sein Tarif erlaubt.
 
 Die Integration lässt zwischen allen Anfragen der Installation mindestens 6,5 s und fragt eine Route in Kreisen von 5 km alle 8 km ab, höchstens 12 je Abfrage; eine lange Route und ein kurzes Intervall sind also das, worauf du bei den 200 des Tages achten musst.
 

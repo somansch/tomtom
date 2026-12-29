@@ -25,7 +25,7 @@ Egy szó arról, honnan jön: a blitzer.de nem tett közzé API-t. Az integráci
 
 ## Lufop
 
-Traffipaxok, fixek, mobilok (köztük az útmunkáknál lévő egységek) és piroslámpa-kamerák, valamint szakaszos sebességmérések a [lufop.net](https://lufop.net) radaradatbázisából: dokumentált API, ingyenes személyes kulccsal az [api.lufop.net](https://api.lufop.net/) oldalról, amelyet az **Adatforrások** alatt kell megadni azzal az egy országgal együtt, amelyre minden bejegyzés kérdez - egy kérés egy országra szól, az ingyenes csomag pedig Franciaországra, Belgiumra és Svájcra válaszol, napi 200 kéréssel, percenként 10-zel és kérésenként 200 radarral.
+Traffipaxok, fixek, mobilok (köztük az útmunkáknál lévő egységek) és piroslámpa-kamerák, valamint szakaszos sebességmérések a [lufop.net](https://lufop.net) radaradatbázisából: dokumentált API, ingyenes személyes kulccsal az [api.lufop.net](https://api.lufop.net/) oldalról, amelyet az **Adatforrások** alatt kell megadni azzal az egy országgal együtt, amelyre minden bejegyzés kérdez - egy kérés egy országra szól, az ingyenes csomag pedig Franciaországra, Belgiumra és Svájcra válaszol, napi 200 kéréssel, percenként 10-zel és kérésenként 200 radarral. Mentett kulcs esetén a lista azokat az országokat kínálja, amelyeket a csomagja enged.
 
 Az integráció a telepítés minden kérése között legalább 6,5 s-ot tart, egy útvonalat pedig 8 km-enként 5 km-es körökben kérdez le, lekérdezésenként legfeljebb 12-vel, ezért a napi 200-hoz képest a hosszú útvonalra és a rövid időközre kell figyelni.
 

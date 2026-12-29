@@ -25,7 +25,7 @@ Słowo o pochodzeniu: blitzer.de nie opublikował API. Integracja czyta to, co c
 
 ## Lufop
 
-Fotoradary stacjonarne, mobilne (w tym urządzenia przy robotach drogowych) i na czerwone światło oraz odcinkowe pomiary prędkości, z bazy radarów [lufop.net](https://lufop.net): udokumentowane API z darmowym osobistym kluczem z [api.lufop.net](https://api.lufop.net/), wpisywanym w **Źródła danych** razem z jednym krajem, o który pyta każdy wpis – zapytanie dotyczy jednego kraju, a darmowy plan odpowiada dla Francji, Belgii i Szwajcarii: 200 zapytań dziennie, 10 na minutę i 200 radarów na zapytanie.
+Fotoradary stacjonarne, mobilne (w tym urządzenia przy robotach drogowych) i na czerwone światło oraz odcinkowe pomiary prędkości, z bazy radarów [lufop.net](https://lufop.net): udokumentowane API z darmowym osobistym kluczem z [api.lufop.net](https://api.lufop.net/), wpisywanym w **Źródła danych** razem z jednym krajem, o który pyta każdy wpis – zapytanie dotyczy jednego kraju, a darmowy plan odpowiada dla Francji, Belgii i Szwajcarii: 200 zapytań dziennie, 10 na minutę i 200 radarów na zapytanie. Przy zapisanym kluczu lista zawiera kraje, na które pozwala jego plan.
 
 Integracja zachowuje co najmniej 6,5 s odstępu między kolejnymi zapytaniami całej instalacji i pyta o trasę okręgami 5 km co 8 km, najwyżej 12 na pobranie, więc przy dziennych 200 trzeba uważać na długą trasę i krótki interwał.
 

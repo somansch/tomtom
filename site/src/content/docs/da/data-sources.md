@@ -25,7 +25,7 @@ Et ord om, hvor det kommer fra: blitzer.de har ikke offentliggjort et API. Integ
 
 ## Lufop
 
-Fartkameraer, faste, mobile (heriblandt enhederne ved vejarbejde) og rødlyskameraer, samt strækningskontroller, fra radardatabasen på [lufop.net](https://lufop.net): et dokumenteret API med en gratis personlig nøgle fra [api.lufop.net](https://api.lufop.net/), der indtastes under **Datakilder** sammen med det ene land, hver post spørger om - en anmodning gælder ét land, og den gratis plan svarer for Frankrig, Belgien og Schweiz, 200 anmodninger om dagen, 10 i minuttet og 200 fartkontroller pr. anmodning.
+Fartkameraer, faste, mobile (heriblandt enhederne ved vejarbejde) og rødlyskameraer, samt strækningskontroller, fra radardatabasen på [lufop.net](https://lufop.net): et dokumenteret API med en gratis personlig nøgle fra [api.lufop.net](https://api.lufop.net/), der indtastes under **Datakilder** sammen med det ene land, hver post spørger om - en anmodning gælder ét land, og den gratis plan svarer for Frankrig, Belgien og Schweiz, 200 anmodninger om dagen, 10 i minuttet og 200 fartkontroller pr. anmodning. Med en gemt nøgle viser listen de lande, som dens plan tillader.
 
 Integrationen holder hver anmodning i installationen mindst 6,5 s fra den forrige og spørger om en rute i cirkler på 5 km for hver 8 km, højst 12 pr. forespørgsel, så det er en lang rute og et kort interval, du skal holde op imod dagens 200.
 

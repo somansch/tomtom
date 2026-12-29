@@ -108,7 +108,9 @@ CATEGORY_ICONS = {
 SOURCE_BLITZER = "blitzer"
 CONF_SOURCE_BLITZER = "source_blitzer"
 # Lufop: a documented API with a free personal key, scoped to one country
-# a request - the free plan answers France, Belgium and Switzerland.
+# a request - the free plan answers France, Belgium and Switzerland. The
+# list below is every country Lufop named on 2026-12-29; the form offers
+# the ones the saved key's plan allows, and this list while that is unknown.
 SOURCE_LUFOP = "lufop"
 CONF_SOURCE_LUFOP = "source_lufop"
 CONF_LUFOP_API_KEY = "lufop_api_key"
@@ -139,9 +141,16 @@ for _kind in CATEGORIES:
 # when either of its sources is.
 LIST_KIND_DEFAULTS = {key: True for key in CATEGORIES if key not in SHARED_SOURCE_KINDS}
 LUFOP_COUNTRIES = [
-    "ad", "au", "be", "bg", "ca", "cz", "fi", "fr", "de", "ie",
-    "it", "lv", "lu", "ma", "nl", "nz", "no", "pl", "pt", "es",
-    "se", "ch", "ae", "gb",
+    "ad", "ae", "al", "am", "ao", "ar", "at", "au", "az", "ba",
+    "be", "bg", "bo", "br", "by", "ca", "ch", "ci", "cl", "cn",
+    "co", "cr", "cu", "cy", "cz", "de", "dk", "dz", "ec", "ee",
+    "eg", "es", "fi", "fj", "fr", "gb", "gg", "gi", "gr", "gt",
+    "hk", "hr", "hu", "ie", "il", "in", "ir", "is", "it", "jp",
+    "kr", "kz", "lb", "li", "lt", "lu", "lv", "ma", "mc", "md",
+    "me", "mk", "mt", "mu", "mx", "my", "nl", "no", "nz", "om",
+    "pa", "pe", "ph", "pl", "pt", "py", "qa", "ro", "rs", "ru",
+    "sa", "se", "sg", "si", "sk", "sn", "sv", "tn", "tw", "us",
+    "uy", "ve", "vn", "za",
 ]
 
 # How a route's traffic sections name what they run through, and the

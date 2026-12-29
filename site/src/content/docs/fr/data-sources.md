@@ -25,7 +25,7 @@ Un mot sur leur provenance : blitzer.de n'a pas publié d'API. L'intégration li
 
 ## Lufop
 
-Radars, fixes, mobiles (y compris ceux des chantiers) et feu rouge, ainsi que les radars tronçon, depuis la base de données de radars de [lufop.net](https://lufop.net) : une API documentée avec une clé personnelle gratuite d'[api.lufop.net](https://api.lufop.net/), saisie sous **Sources de données** avec le seul pays que chaque entrée interroge - une requête porte sur un pays, et l'offre gratuite répond pour la France, la Belgique et la Suisse, 200 requêtes par jour, 10 par minute et 200 radars par requête.
+Radars, fixes, mobiles (y compris ceux des chantiers) et feu rouge, ainsi que les radars tronçon, depuis la base de données de radars de [lufop.net](https://lufop.net) : une API documentée avec une clé personnelle gratuite d'[api.lufop.net](https://api.lufop.net/), saisie sous **Sources de données** avec le seul pays que chaque entrée interroge - une requête porte sur un pays, et l'offre gratuite répond pour la France, la Belgique et la Suisse, 200 requêtes par jour, 10 par minute et 200 radars par requête. Avec une clé enregistrée, la liste propose les pays que son offre permet.
 
 L'intégration espace toutes les requêtes de l'installation d'au moins 6,5 s et interroge un itinéraire par cercles de 5 km tous les 8 km, au plus 12 par interrogation : un long itinéraire et un intervalle court sont donc ce qu'il faut surveiller face aux 200 du jour.
 

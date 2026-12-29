@@ -25,7 +25,7 @@ Slovo k tomu, odkud to pochází: blitzer.de žádné API nezveřejnil. Integrac
 
 ## Lufop
 
-Radary, pevné, mobilní (včetně těch u prací na silnici) a na červenou, a úsekové měření rychlosti z databáze radarů na [lufop.net](https://lufop.net): zdokumentované API s bezplatným osobním klíčem z [api.lufop.net](https://api.lufop.net/), zadaným pod **Zdroje dat** spolu s jedinou zemí, na kterou se každý záznam ptá – požadavek platí pro jednu zemi a bezplatný tarif odpovídá pro Francii, Belgii a Švýcarsko, 200 požadavků denně, 10 za minutu a 200 radarů na požadavek.
+Radary, pevné, mobilní (včetně těch u prací na silnici) a na červenou, a úsekové měření rychlosti z databáze radarů na [lufop.net](https://lufop.net): zdokumentované API s bezplatným osobním klíčem z [api.lufop.net](https://api.lufop.net/), zadaným pod **Zdroje dat** spolu s jedinou zemí, na kterou se každý záznam ptá – požadavek platí pro jednu zemi a bezplatný tarif odpovídá pro Francii, Belgii a Švýcarsko, 200 požadavků denně, 10 za minutu a 200 radarů na požadavek. S uloženým klíčem seznam nabízí země, které umožňuje jeho tarif.
 
 Integrace drží každý požadavek instalace nejméně 6,5 s od předchozího a na trasu se ptá v kruzích o 5 km každých 8 km, nejvýše 12 za dotaz, takže s ohledem na denních 200 je třeba hlídat dlouhou trasu a krátký interval.
 

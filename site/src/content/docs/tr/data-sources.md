@@ -25,7 +25,7 @@ Nereden geldiğine dair bir söz: blitzer.de bir API yayımlamamıştır. Entegr
 
 ## Lufop
 
-[lufop.net](https://lufop.net) radar veritabanından sabit, mobil (yol çalışmalarındaki birimler dahil) ve kırmızı ışık kameraları ile ortalama hız denetimleri: [api.lufop.net](https://api.lufop.net/) adresinden alınan ücretsiz kişisel anahtarlı, belgelenmiş bir API. Anahtar, her girdinin sorduğu tek ülkeyle birlikte **Veri kaynakları** altında girilir - bir istek tek bir ülkeyle sınırlıdır ve ücretsiz plan Fransa, Belçika ve İsviçre için yanıt verir: günde 200 istek, dakikada 10 ve istek başına 200 radar.
+[lufop.net](https://lufop.net) radar veritabanından sabit, mobil (yol çalışmalarındaki birimler dahil) ve kırmızı ışık kameraları ile ortalama hız denetimleri: [api.lufop.net](https://api.lufop.net/) adresinden alınan ücretsiz kişisel anahtarlı, belgelenmiş bir API. Anahtar, her girdinin sorduğu tek ülkeyle birlikte **Veri kaynakları** altında girilir - bir istek tek bir ülkeyle sınırlıdır ve ücretsiz plan Fransa, Belçika ve İsviçre için yanıt verir: günde 200 istek, dakikada 10 ve istek başına 200 radar. Kayıtlı bir anahtarla liste, planının izin verdiği ülkeleri sunar.
 
 Entegrasyon, kurulumun her isteğini bir öncekinden en az 6,5 sn ayrı tutar ve bir rotayı her 8 km'de 5 km'lik dairelerle, sorgu başına en fazla 12 olmak üzere sorar; bu yüzden günün 200 isteği karşısında dikkat edilecek olan uzun bir rota ile kısa bir aralıktır.
 

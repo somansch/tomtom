@@ -25,7 +25,7 @@ Et ord om hvor det kommer fra: blitzer.de har ikke publisert noe API. Integrasjo
 
 ## Lufop
 
-Fotobokser, faste, mobile (også enhetene ved veiarbeid) og for rødt lys, og strekningsmålinger, fra radardatabasen på [lufop.net](https://lufop.net): et dokumentert API med en gratis personlig nøkkel fra [api.lufop.net](https://api.lufop.net/), som legges inn under **Datakilder** sammen med det ene landet alle oppføringer spør om – en forespørsel gjelder ett land, og gratisplanen svarer for Frankrike, Belgia og Sveits, 200 forespørsler om dagen, 10 i minuttet og 200 fotobokser per forespørsel.
+Fotobokser, faste, mobile (også enhetene ved veiarbeid) og for rødt lys, og strekningsmålinger, fra radardatabasen på [lufop.net](https://lufop.net): et dokumentert API med en gratis personlig nøkkel fra [api.lufop.net](https://api.lufop.net/), som legges inn under **Datakilder** sammen med det ene landet alle oppføringer spør om – en forespørsel gjelder ett land, og gratisplanen svarer for Frankrike, Belgia og Sveits, 200 forespørsler om dagen, 10 i minuttet og 200 fotobokser per forespørsel. Med en lagret nøkkel viser listen landene planen dens tillater.
 
 Integrasjonen holder hver forespørsel i installasjonen minst 6,5 s unna den forrige og spør om en rute i sirkler på 5 km hver 8. km, høyst 12 per henting, så en lang rute og et kort intervall er det du må holde øye med opp mot dagens 200.
 

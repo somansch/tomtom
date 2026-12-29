@@ -25,7 +25,7 @@ Een woord over de herkomst: blitzer.de heeft geen API gepubliceerd. De integrati
 
 ## Lufop
 
-Flitsers, vast, mobiel (waaronder die bij wegwerkzaamheden) en roodlicht, en trajectcontroles, uit de radardatabase van [lufop.net](https://lufop.net): een gedocumenteerde API met een gratis persoonlijke sleutel van [api.lufop.net](https://api.lufop.net/), in te voeren onder **Gegevensbronnen** met het ene land waarnaar elk item vraagt - een aanvraag geldt voor één land, en het gratis abonnement beantwoordt Frankrijk, België en Zwitserland, 200 aanvragen per dag, 10 per minuut en 200 radars per aanvraag.
+Flitsers, vast, mobiel (waaronder die bij wegwerkzaamheden) en roodlicht, en trajectcontroles, uit de radardatabase van [lufop.net](https://lufop.net): een gedocumenteerde API met een gratis persoonlijke sleutel van [api.lufop.net](https://api.lufop.net/), in te voeren onder **Gegevensbronnen** met het ene land waarnaar elk item vraagt - een aanvraag geldt voor één land, en het gratis abonnement beantwoordt Frankrijk, België en Zwitserland, 200 aanvragen per dag, 10 per minuut en 200 radars per aanvraag. Met een opgeslagen sleutel biedt de lijst de landen die het abonnement ervan toestaat.
 
 De integratie houdt elke aanvraag van de installatie minstens 6,5 s na de vorige en bevraagt een route in cirkels van 5 km om de 8 km, hoogstens 12 per opvraging, dus een lange route en een kort interval zijn waar je op moet letten bij de 200 van de dag.
 

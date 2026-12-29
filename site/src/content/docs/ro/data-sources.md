@@ -25,7 +25,7 @@ Un cuvânt despre proveniență: blitzer.de nu a publicat un API. Integrarea cit
 
 ## Lufop
 
-Radare fixe, mobile (inclusiv cele de la lucrări) și camere de semafor, precum și controale de viteză medie, din baza de date de la [lufop.net](https://lufop.net): un API documentat, cu o cheie personală gratuită de la [api.lufop.net](https://api.lufop.net/), introdusă în **Surse de date** împreună cu singura țară pentru care întreabă fiecare intrare - o cerere este limitată la o țară, iar planul gratuit răspunde pentru Franța, Belgia și Elveția, 200 de cereri pe zi, 10 pe minut și 200 de radare pe cerere.
+Radare fixe, mobile (inclusiv cele de la lucrări) și camere de semafor, precum și controale de viteză medie, din baza de date de la [lufop.net](https://lufop.net): un API documentat, cu o cheie personală gratuită de la [api.lufop.net](https://api.lufop.net/), introdusă în **Surse de date** împreună cu singura țară pentru care întreabă fiecare intrare - o cerere este limitată la o țară, iar planul gratuit răspunde pentru Franța, Belgia și Elveția, 200 de cereri pe zi, 10 pe minut și 200 de radare pe cerere. Cu o cheie salvată, lista oferă țările pe care le permite planul ei.
 
 Integrarea păstrează fiecare cerere a instalării la cel puțin 6,5 s de precedenta și întreabă pentru o rută în cercuri de 5 km la fiecare 8 km, cel mult 12 pe interogare, deci o rută lungă și un interval scurt sunt de urmărit față de cele 200 ale zilei.
 

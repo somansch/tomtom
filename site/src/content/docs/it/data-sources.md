@@ -25,7 +25,7 @@ Due parole sulla provenienza: blitzer.de non ha pubblicato un'API. L'integrazion
 
 ## Lufop
 
-Autovelox, fissi, mobili (compresi quelli nei cantieri) e semaforici, e controlli della velocità media, dalla banca dati radar di [lufop.net](https://lufop.net): un'API documentata con una chiave personale gratuita da [api.lufop.net](https://api.lufop.net/), inserita in **Fonti di dati** con l'unico paese che ogni voce richiede - una richiesta è limitata a un paese, e il piano gratuito risponde per Francia, Belgio e Svizzera, 200 richieste al giorno, 10 al minuto e 200 radar per richiesta.
+Autovelox, fissi, mobili (compresi quelli nei cantieri) e semaforici, e controlli della velocità media, dalla banca dati radar di [lufop.net](https://lufop.net): un'API documentata con una chiave personale gratuita da [api.lufop.net](https://api.lufop.net/), inserita in **Fonti di dati** con l'unico paese che ogni voce richiede - una richiesta è limitata a un paese, e il piano gratuito risponde per Francia, Belgio e Svizzera, 200 richieste al giorno, 10 al minuto e 200 radar per richiesta. Con una chiave salvata, l'elenco propone i paesi consentiti dal suo piano.
 
 L'integrazione distanzia ogni richiesta dell'installazione di almeno 6,5 s dalla precedente e interroga un percorso in cerchi di 5 km ogni 8 km, al massimo 12 per interrogazione, quindi un percorso lungo e un intervallo breve sono ciò a cui fare attenzione rispetto alle 200 del giorno.
 

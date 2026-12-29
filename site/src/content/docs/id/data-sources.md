@@ -25,7 +25,7 @@ Sepatah kata tentang asalnya: blitzer.de belum menerbitkan API. Integrasi membac
 
 ## Lufop
 
-Kamera kecepatan, tetap, bergerak (termasuk unit di pekerjaan jalan), dan lampu merah, serta kontrol kecepatan ruas, dari basis data radar di [lufop.net](https://lufop.net): API terdokumentasi dengan kunci pribadi gratis dari [api.lufop.net](https://api.lufop.net/), dimasukkan di **Sumber data** bersama satu negara yang ditanyakan setiap entri - sebuah permintaan terbatas pada satu negara, dan paket gratis menjawab untuk Prancis, Belgia, dan Swiss, 200 permintaan per hari, 10 per menit, dan 200 radar per permintaan.
+Kamera kecepatan, tetap, bergerak (termasuk unit di pekerjaan jalan), dan lampu merah, serta kontrol kecepatan ruas, dari basis data radar di [lufop.net](https://lufop.net): API terdokumentasi dengan kunci pribadi gratis dari [api.lufop.net](https://api.lufop.net/), dimasukkan di **Sumber data** bersama satu negara yang ditanyakan setiap entri - sebuah permintaan terbatas pada satu negara, dan paket gratis menjawab untuk Prancis, Belgia, dan Swiss, 200 permintaan per hari, 10 per menit, dan 200 radar per permintaan. Dengan kunci yang tersimpan, daftar menawarkan negara yang diizinkan paketnya.
 
 Integrasi menjaga setiap permintaan instalasi setidaknya 6,5 s dari yang terakhir dan menanyakan rute dalam lingkaran 5 km setiap 8 km, paling banyak 12 per pengambilan data, jadi rute yang panjang dan interval yang pendek adalah hal yang perlu diperhatikan terhadap 200 permintaan per hari.
 

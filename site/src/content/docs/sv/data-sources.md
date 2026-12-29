@@ -25,7 +25,7 @@ Några ord om varifrån det kommer: blitzer.de har inte publicerat något API. I
 
 ## Lufop
 
-Fartkameror, fasta, mobila (bland dem enheterna vid vägarbeten) och rödljuskameror, samt sträckmätningar, från radardatabasen på [lufop.net](https://lufop.net): ett dokumenterat API med en gratis personlig nyckel från [api.lufop.net](https://api.lufop.net/), som anges under **Datakällor** med det enda land som varje post frågar om - en förfrågan gäller ett land, och gratisplanen svarar för Frankrike, Belgien och Schweiz, 200 förfrågningar per dag, 10 per minut och 200 fartkameror per förfrågan.
+Fartkameror, fasta, mobila (bland dem enheterna vid vägarbeten) och rödljuskameror, samt sträckmätningar, från radardatabasen på [lufop.net](https://lufop.net): ett dokumenterat API med en gratis personlig nyckel från [api.lufop.net](https://api.lufop.net/), som anges under **Datakällor** med det enda land som varje post frågar om - en förfrågan gäller ett land, och gratisplanen svarar för Frankrike, Belgien och Schweiz, 200 förfrågningar per dag, 10 per minut och 200 fartkameror per förfrågan. Med en sparad nyckel visar listan de länder som dess plan tillåter.
 
 Integrationen håller varje förfrågan i installationen minst 6,5 s från den förra och frågar av en rutt i cirklar på 5 km var 8:e km, högst 12 per hämtning, så en lång rutt och ett kort intervall är det att hålla ögonen på mot dagens 200.
 
